@@ -5,8 +5,8 @@ metadata:
   name: InfluxDB
   description: Scalable datastore for metrics, events, and real-time analytics
 release:
-  revision: "5"
-  version: "1.11.7"
+  revision: "6"
+  version: "1.11.8"
 deployment:
   compose: compose.yaml
   multiInstance: true
