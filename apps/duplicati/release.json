@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "duplicati",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "965157322cfd293dfc436dd9b50528ef03c6d97cee60b0cded1b1144f9b531b1"
+      "sha256": "b5be19df579d61d138972071058f4b8377fc33dd0e08b9d601a8982586df9d3a"
     },
     "compose.yaml": {
-      "sha256": "6c245e2055f86d3b887cb7725d12d40a3880ea352d461d5bf99184d813d5d3e9"
+      "sha256": "84df13bd47eb72a10a0cdf70fb00ab6a0ae8280274bd904ba2975782f2e82680"
     },
     "README.md": {
       "sha256": "d079551c837f3143e359ef70b67ae0572ff3d5fb13525d81c75f12e99bbc75a3"
@@ -17,29 +17,29 @@
   },
   "images": {
     "duplicati": {
-      "reference": "duplicati/duplicati@sha256:5df64d95abd79ddaa41897a6c234c956d6de03df767a1b8eb8c5baecf3162bbf",
+      "reference": "duplicati/duplicati@sha256:ba89a7c571e8c35ef0b98d3c64d4eea7b66be35a4eeeb19db51849e3ac00d9e1",
       "repository": "duplicati/duplicati",
-      "tag": "2.4.1.0",
+      "tag": "2.4.1.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:6b5b090c9486b46db73bf42604a302e337a90c31498cbf3eab07f6215cef534b",
-      "appVersion": "2.4.1.0",
-      "imageCreated": "2026-10-29T14:48:38Z",
+      "platformDigest": "sha256:3d7fa5bc0fefbde5d776377c4f07a4bb4496a08b4ecebe5a887ab1140c490ae5",
+      "appVersion": "2.4.1.1",
+      "imageCreated": "2026-11-25T15:43:51Z",
       "source": "https://hub.docker.com/r/duplicati/duplicati"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-01",
-    "node": "v24.22.1",
+    "date": "2026-11-28",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "duplicati": "2.4.1.0"
+      "duplicati": "2.4.1.1"
     },
     "notes": [
-      "Digest of duplicati resolved 2026-11-01 via registry API (scripts/catalog-pin.mjs; duplicati/duplicati:2.4.1.0); image config: ExposedPorts 8200/tcp, Volumes /data, User root.",
-      "Smoke run 2026-11-01T05:28:53.682Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (2.4.0.1_stable_2026-10-07) healthy after 4 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 3 healthy after 4 s, still healthy 60 s later."
+      "Digest of duplicati resolved 2026-11-28 via registry API (scripts/catalog-pin.mjs; duplicati/duplicati:2.4.1.1); image config: ExposedPorts 8200/tcp, Volumes /data, User root.",
+      "Smoke run 2026-11-28T14:22:34.879Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2.4.1.0) healthy after 7 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 4 healthy after 4 s, still healthy 60 s later."
     ]
   },
   "assets": {
