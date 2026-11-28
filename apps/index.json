@@ -238,7 +238,7 @@
       "dir": "influxdb2"
     },
     "invio": {
-      "revision": "7",
+      "revision": "8",
       "dir": "invio"
     },
     "ip-lookup": {

@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "invio",
-    "revision": "7"
+    "revision": "8"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "69ffe3d7575630d4b158ef6797d65a5ba427f942396954ff5ac9e6abe8d78a3f"
+      "sha256": "2220e612b1b3ec4290542c535d8588227ad86f8e94b536d74a2bea86a8c6697b"
     },
     "compose.yaml": {
-      "sha256": "6ca8256a6f06acbd814abf034021192c7869740f0f86bd8228faf3c7a04ddfe9"
+      "sha256": "a69bb83f1c4e6fae8dd91d1891f275f8d30bbadf4a102547ff974f8f4095c7fc"
     },
     "README.md": {
       "sha256": "7e421446aa09af2af5eba950db88c3ac65eb9c4f56f658910b75e8ffde9b1413"
@@ -17,41 +17,41 @@
   },
   "images": {
     "backend": {
-      "reference": "ghcr.io/kittendevv/invio-backend@sha256:723f780c2704739d5ab8ee5fd67444619854b8de0cb4b4513dbbb19a840af793",
+      "reference": "ghcr.io/kittendevv/invio-backend@sha256:a0ae57f5f60f1ea0b465e0cc716f1e741de308f15a1c9dad4560d2039d946114",
       "repository": "ghcr.io/kittendevv/invio-backend",
-      "tag": "v2.5.0",
+      "tag": "v2.6.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:9b37a4f97e531fcd71f74206771d9e0856bb7acfddf038c975fa2ed942dbf894",
-      "appVersion": "2.5.0",
-      "imageCreated": "2026-11-20T10:54:57Z",
+      "platformDigest": "sha256:bada8a25819d519c20ad346f3d0a3328a70f92db1641a1c1770d7584d0fdb4a3",
+      "appVersion": "2.6.0",
+      "imageCreated": "2026-11-25T19:12:41Z",
       "source": "https://ghcr.io/kittendevv/invio-backend"
     },
     "frontend": {
-      "reference": "ghcr.io/kittendevv/invio-frontend@sha256:400e8ddc16f84e0ede35e2097b58c7171492aeda56edb769abaebf0406fabef7",
+      "reference": "ghcr.io/kittendevv/invio-frontend@sha256:1586dae95f8fc132f23cd1b7cad1760bf1059b16d2d70d61d195c20d9aa26782",
       "repository": "ghcr.io/kittendevv/invio-frontend",
-      "tag": "v2.5.0",
+      "tag": "v2.6.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:8ad09dac1164f39e61f16e631f3f61c7dd95db2a6708819ce88c867564224219",
-      "appVersion": "2.5.0",
-      "imageCreated": "2026-11-20T10:56:53Z",
+      "platformDigest": "sha256:e66a8535b98d679a612bfaf9f0566491743ac9db67b19e4c2e25c796d39d8ade",
+      "appVersion": "2.6.0",
+      "imageCreated": "2026-11-25T19:12:05Z",
       "source": "https://ghcr.io/kittendevv/invio-frontend"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-22",
+    "date": "2026-11-28",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "backend": "2.5.0",
-      "frontend": "2.5.0"
+      "backend": "2.6.0",
+      "frontend": "2.6.0"
     },
     "notes": [
-      "Digest of backend resolved 2026-11-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/kittendevv/invio-backend:v2.5.0); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Digest of frontend resolved 2026-11-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/kittendevv/invio-frontend:v2.5.0); image config: ExposedPorts 8000/tcp, Volumes none, User root.",
-      "Smoke run 2026-11-22T13:37:45.161Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (2.4.1-patch.1) healthy after 8 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 7 healthy after 5 s, still healthy 60 s later."
+      "Digest of backend resolved 2026-11-28 via registry API (scripts/catalog-pin.mjs; ghcr.io/kittendevv/invio-backend:v2.6.0); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Digest of frontend resolved 2026-11-28 via registry API (scripts/catalog-pin.mjs; ghcr.io/kittendevv/invio-frontend:v2.6.0); image config: ExposedPorts 8000/tcp, Volumes none, User root.",
+      "Smoke run 2026-11-28T14:28:05.332Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (2.5.0-patch.1) healthy after 7 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 8 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
