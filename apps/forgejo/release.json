@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "forgejo",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c49a1c4ae185ba6c643ffa7ac600bb13dff29fd3ae008c6475ce78acb0e17ea9"
+      "sha256": "c6972b391f8f7a356e9c44d9360c52a1055dfd8f3fc831c9fcf3fce93b66ad3a"
     },
     "compose.yaml": {
-      "sha256": "1c9242cc801328164aa172b60c2be5841ca8f916404c74a7f7b1159e9d1a6c0f"
+      "sha256": "c1e9a59e9fc411b46a35c65a01319ad51e804303f5c481c3e78c6728ddcb61dd"
     },
     "README.md": {
       "sha256": "4fb816b7fa568b6b2c43d1b3a0ea7f7280b101d6e4f373a80fd8239a3f694b7a"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "codeberg.org/forgejo/forgejo@sha256:e2c34a699543ca8a00217ee9ab2bea5feedc98bd6d0ea95ec287d3b7ae1355c6",
+      "reference": "codeberg.org/forgejo/forgejo@sha256:879f4f10a98e3e167b32cde5f7ae3af0163d50bfacf567559a27a0e95a95670c",
       "repository": "codeberg.org/forgejo/forgejo",
-      "tag": "16.0.6",
+      "tag": "17.0.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:399e23d193f079b9402d883b504770cacfd1b1099dd49bc44819f663c5f413e3",
-      "appVersion": "16.0.6",
-      "imageCreated": "2026-10-12T09:44:48Z",
+      "platformDigest": "sha256:b0a270dd6dc15c48c8845d40ea2d4320ce4443fbf9cb95efaf18fc85c527e40b",
+      "appVersion": "17.0.2",
+      "imageCreated": "2026-11-18T13:17:51Z",
       "source": "https://codeberg.org/forgejo/forgejo"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-15",
-    "node": "v24.21.0",
+    "date": "2026-11-28",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "16.0.6"
+      "web": "17.0.2"
     },
     "notes": [
-      "Digest of web resolved 2026-10-15 via registry API (scripts/catalog-pin.mjs; codeberg.org/forgejo/forgejo:16.0.6); image config: ExposedPorts 22/tcp,3000/tcp, Volumes /data, User root.",
-      "Smoke run 2026-10-15T05:36:47.285Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (16.0.5) healthy after 3 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 3 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-11-28 via registry API (scripts/catalog-pin.mjs; codeberg.org/forgejo/forgejo:17.0.2); image config: ExposedPorts 22/tcp,3000/tcp, Volumes /data, User root.",
+      "Smoke run 2026-11-28T14:28:53.340Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (16.0.6) healthy after 2 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 4 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
