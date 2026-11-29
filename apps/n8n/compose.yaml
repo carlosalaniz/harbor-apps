@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres@sha256:9e2cf6287f25c3151f4c9421ccce2b17f3e60061c111a29165e0d2cdd9ff0a97 # tag: 16.15
+    image: postgres@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a # tag: 16.16
     environment:
       POSTGRES_USER: n8n
       POSTGRES_DB: n8n
@@ -12,7 +12,7 @@ services:
     volumes:
       - {type: volume, source: database, target: /var/lib/postgresql/data}
   web:
-    image: n8nio/n8n@sha256:bf88c3783fc4b2a90a007bb99b04ad2f6a9627f41499baf72ca67559c51c7f4c # tag: 2.45.3
+    image: n8nio/n8n@sha256:95f4fabd308669b35761ccf5b0d0a63526da06135e7e44d19d14694dbfd340be # tag: 3.4.1
     environment:
       DB_TYPE: postgresdb
       DB_POSTGRESDB_HOST: postgres
