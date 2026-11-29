@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "libreoffice",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "29666272817035e0bec318ef16fb9ffe68316da4dece76d2961c258656ab7727"
+      "sha256": "a7508e96e05620ebec9da8cfc25cfe2dd5da10f1f0d98aa217f48d4e01f95d85"
     },
     "compose.yaml": {
-      "sha256": "1477ce57313c794fecf24e42dddcc707e342b799059bd110102e1b21d94d0906"
+      "sha256": "901526e35474bb0cacb6cce037abec6ec515251d0763032fd5bb63d245e92828"
     },
     "README.md": {
       "sha256": "5e576bc80c0210412cfc16312b7770bd2836c4fffdd1afbb8c6109d011cbd1e0"
@@ -17,32 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/libreoffice@sha256:a62c7f094f2a7ed8145983d04f54ca80d85b557bbdda0f9aa784ccb6267b70e8",
+      "reference": "linuxserver/libreoffice@sha256:2c7371433a759d1e76e785e57c7aa4b8230fa9b6b46e42e9318b158cd81a93d1",
       "repository": "linuxserver/libreoffice",
-      "tag": "7.6.7",
+      "tag": "25.8.7",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f1ee53a1b88c81d9175995b39b89b9e17df37a60ba69b13130bc74ec7b39a1a2",
-      "appVersion": "7.6.7",
-      "imageCreated": "2024-08-05T22:55:41Z",
+      "platformDigest": "sha256:970bc6baf82eec1d8bc183ce004b309d7edbe437024a187664447dc0035e2183",
+      "appVersion": "25.8.7",
+      "imageCreated": "2026-11-18T21:21:07Z",
       "source": "https://hub.docker.com/r/linuxserver/libreoffice"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-12",
-    "node": "v24.12.0",
-    "dockerEngine": "29.9.0",
-    "dockerCompose": "5.6.0",
+    "date": "2026-11-29",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "7.6.7"
+      "server": "25.8.7"
     },
     "notes": [
-      "Drafted by scripts/umbrel-import.mjs from the Umbrel package libreoffice (umbrel-apps 8c0026e); not yet run on a real Harbor host.",
-      "service server: stop_grace_period 1m dropped (Docker's default applies)",
-      "Digest of server resolved 2026-10-12 via registry API (scripts/catalog-pin.mjs; linuxserver/libreoffice@sha256:a62c7f094f2a7ed8145983d04f54ca80d85b557bbdda0f9aa784ccb6267b70e8); image config: ExposedPorts 3000/tcp,3001/tcp, Volumes /config, User root.",
-      "Live catalog run catalog-2026-10-12T18-21-36-harbor-q07: passed (healthy after 63s; page title \"LibreOffice\"; health 200)",
-      "Revision 2 adds the app icon only (icon.png, presentation.icon); compose.yaml is byte-identical to the qualified revision 1."
+      "Digest of server resolved 2026-11-29 via registry API (scripts/catalog-pin.mjs; linuxserver/libreoffice:25.8.7); image config: ExposedPorts 3000/tcp,3001/tcp, Volumes /config, User root.",
+      "Smoke run 2026-11-29T14:31:41.982Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (7.6.7-patch.1) healthy after 4 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 3 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {

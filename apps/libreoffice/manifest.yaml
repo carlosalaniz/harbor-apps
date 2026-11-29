@@ -5,8 +5,8 @@ metadata:
   name: LibreOffice
   description: Do more - easier, quicker, smarter
 release:
-  revision: "2"
-  version: 7.6.7-patch.1
+  revision: "3"
+  version: "25.8.7-patch.1"
 deployment:
   compose: compose.yaml
   multiInstance: true
