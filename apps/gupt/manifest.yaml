@@ -5,8 +5,8 @@ metadata:
   name: Gupt
   description: Self-hosted, end-to-end encrypted messenger. A privacy-first alternative to Telegram, Signal, WhatsApp & Discord.
 release:
-  revision: "5"
-  version: "5.2.1"
+  revision: "6"
+  version: "6.2.5"
 deployment:
   compose: compose.yaml
   multiInstance: true

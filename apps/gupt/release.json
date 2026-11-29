@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "gupt",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cda34936a93c33bc8b672269e03f29bdd64b4b635e7cbb2b7ae5124c9c7ba63a"
+      "sha256": "bae5933d439eb2e56654de677fc9a74c91553dd49b6dcd371a55ae34aacea25e"
     },
     "compose.yaml": {
-      "sha256": "fe9ef9477e037bb6c9aa243f7fdc36166e2d3293ec43879dbd5c7508714d5d32"
+      "sha256": "3586d620ceba893c27273980df38830173b3c1cca44534fc46eefda39c4a2228"
     },
     "README.md": {
       "sha256": "8e5da33410944d0e77f5def5945d217802afa3fa025b74f1600d81a88678066e"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/besoeasy/gupt@sha256:70a0b8f812000ddaec345419bde1cbf64e86c14fde2e0654909396a73e958790",
+      "reference": "ghcr.io/besoeasy/gupt@sha256:6f239f1b39074e821aa2c643a84693f68f494b4174cf6040cfe704340e41d654",
       "repository": "ghcr.io/besoeasy/gupt",
-      "tag": "5.2.1",
+      "tag": "6.2.5",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:5c0192598308d7d32320b4119da0da263993c8098f53c4954290e722b0ba35ed",
-      "appVersion": "5.2.1",
-      "imageCreated": "2026-11-04T13:09:11Z",
+      "platformDigest": "sha256:71a9221cc5d9d0c11c5b12ae12b3aa42542fec78e65054048a26ae7b1c072c1b",
+      "appVersion": "6.2.5",
+      "imageCreated": "2026-11-20T00:19:59Z",
       "source": "https://ghcr.io/besoeasy/gupt"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-07",
-    "node": "v24.22.2",
+    "date": "2026-11-29",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.7.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "5.2.1"
+      "web": "6.2.5"
     },
     "notes": [
-      "Digest of web resolved 2026-11-07 via registry API (scripts/catalog-pin.mjs; ghcr.io/besoeasy/gupt:5.2.1); image config: ExposedPorts 2019/tcp,443/tcp,443/udp,80/tcp,8000/tcp, Volumes none, User root.",
-      "Smoke run 2026-11-07T11:57:18.316Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (5.2.0) healthy after 1 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 5 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2026-11-29 via registry API (scripts/catalog-pin.mjs; ghcr.io/besoeasy/gupt:6.2.5); image config: ExposedPorts 2019/tcp,443/tcp,443/udp,80/tcp,8000/tcp, Volumes none, User root.",
+      "Smoke run 2026-11-29T14:26:05.180Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (5.2.1) healthy after 2 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 6 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {

@@ -1,3 +1,3 @@
 services:
   web:
-    image: ghcr.io/besoeasy/gupt@sha256:70a0b8f812000ddaec345419bde1cbf64e86c14fde2e0654909396a73e958790 # tag: 5.2.1
+    image: ghcr.io/besoeasy/gupt@sha256:6f239f1b39074e821aa2c643a84693f68f494b4174cf6040cfe704340e41d654 # tag: 6.2.5
