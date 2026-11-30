@@ -16,7 +16,7 @@ services:
       - {type: volume, source: library, target: /romm/library}
       - {type: volume, source: cache, target: /redis-data}
   db:
-    image: mariadb@sha256:c4124d1afa875e47f2892edf26b482fa54f796e2f342d3717a04ca091a22a9bd # tag: 11.8.9
+    image: mariadb@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088 # tag: 11.8.10
     environment:
       MARIADB_DATABASE: "romm"
       MARIADB_USER: "romm"

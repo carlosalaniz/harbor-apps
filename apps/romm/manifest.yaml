@@ -5,7 +5,7 @@ metadata:
   name: "RomM"
   description: "Turns a folder of your own game backups into a library with covers and descriptions, and plays most classic consoles right in the browser, with saves kept for each player."
 release:
-  revision: "2"
+  revision: "3"
   minHarbor: "0.30.0"
 deployment:
   compose: compose.yaml
