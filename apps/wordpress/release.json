@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "wordpress",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "d881609b77b9846c9725cf65e72fb97bf75cb936ab4e7f1be48850ecba580af0"
+      "sha256": "a7cd88e55ec77a18ba22b962cbbcda7cc6cf321dfc5a7cdfa70a4efb03498668"
     },
     "compose.yaml": {
-      "sha256": "f2848bc90abe77261438650666a47afd37329a95a4f6eee5c237aeafd03b6b8c"
+      "sha256": "aa50909ab8d7b4646b71ff552859b5596ac6574089e4e50d54000800090f7a0c"
     },
     "README.md": {
       "sha256": "e4b0ef1235b9863816f8599fd6bd32d0f22e9042cd8a213b6da7e8dca04b960c"
@@ -17,41 +17,41 @@
   },
   "images": {
     "app": {
-      "reference": "wordpress@sha256:2e5145737f46b8fd53f333a05eb3a4f21321c90e20475b7827082dd5f75b62b0",
+      "reference": "wordpress@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5",
       "repository": "wordpress",
       "tag": "7.1.5",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:abe34a6e9d4436ca0e1649c4babbe1f1b6cc4a86364acd98707d97a5e89139e4",
+      "platformDigest": "sha256:c0e9307f299de9b16f1054f7b7b85a5e7d11aacde727252d2a0eb41f7210a3c3",
       "appVersion": "7.1.5",
-      "imageCreated": "2026-11-19T14:53:40Z",
+      "imageCreated": "2026-11-24T05:18:16Z",
       "source": "https://hub.docker.com/_/wordpress"
     },
     "db": {
-      "reference": "mariadb@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc",
+      "reference": "mariadb@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088",
       "repository": "mariadb",
-      "tag": "11.8.9",
+      "tag": "11.8.10",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:6e562000e74ce36a9c7cc1302e462c271e3e3a5e0e7ae0ec2ab5f71f0f586f02",
-      "appVersion": "11.8.9",
-      "imageCreated": "2026-11-20T03:29:08Z",
+      "platformDigest": "sha256:476959c621613b7c7802c3911cf2112bb79f7420b923ecc521fea83a5d3189d5",
+      "appVersion": "11.8.10",
+      "imageCreated": "2026-11-28T06:00:46Z",
       "source": "https://hub.docker.com/_/mariadb"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-22",
+    "date": "2026-11-30",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "app": "7.1.5",
-      "db": "11.8.9"
+      "db": "11.8.10"
     },
     "notes": [
-      "Digest of app resolved 2026-11-22 via registry API (scripts/catalog-pin.mjs; wordpress:7.1.5); image config: ExposedPorts 80/tcp, Volumes /var/www/html, User root.",
-      "Digest of db resolved 2026-11-22 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.9); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
-      "Smoke run 2026-11-22T13:35:56.395Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (7.1.4) healthy after 12 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 6 healthy after 5 s, still healthy 60 s later."
+      "Digest of app resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; wordpress:7.1.5); image config: ExposedPorts 80/tcp, Volumes /var/www/html, User root.",
+      "Digest of db resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.10); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
+      "Smoke run 2026-11-30T17:13:22.849Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (7.1.5) healthy after 11 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 7 healthy after 5 s, still healthy 60 s later."
     ]
   },
   "assets": {

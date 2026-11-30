@@ -1,6 +1,6 @@
 services:
   app:
-    image: wordpress@sha256:2e5145737f46b8fd53f333a05eb3a4f21321c90e20475b7827082dd5f75b62b0 # tag: 7.1.5
+    image: wordpress@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5 # tag: 7.1.5
     environment:
       WORDPRESS_DB_HOST: db
       WORDPRESS_DB_NAME: wordpress
@@ -12,7 +12,7 @@ services:
       db:
         condition: service_started
   db:
-    image: mariadb@sha256:e1d5495f445654134f226f55a41ce0da227116f6f27f283101f405c794d841fc # tag: 11.8.9
+    image: mariadb@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088 # tag: 11.8.10
     environment:
       MYSQL_ROOT_PASSWORD: umbrelwordpressroot
       MYSQL_DATABASE: wordpress
