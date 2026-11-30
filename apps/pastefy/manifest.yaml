@@ -5,7 +5,7 @@ metadata:
   name: Pastefy
   description: Pastefy is an feature-rich Open Source self-hostable Pastebin.
 release:
-  revision: "5"
+  revision: "6"
   version: "7.2.7-patch.1"
 deployment:
   compose: compose.yaml

@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "pastefy",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "3a3f251c5f8a77676d729c4a3aadf97e37769ee9162b25c520ce04d564cc1aac"
+      "sha256": "e4a56ae219935a88d6c829a36d04d364b95c19143723f3eb54d56261b62dbc6e"
     },
     "compose.yaml": {
-      "sha256": "dcdf3b2d6c72a04aec5358357aab25bf867c6aa3ebfdc507d0c7dc477d1f9ae5"
+      "sha256": "20fd4a8798b048f7131793e5e34d69ed860b0c4460dd8690d47a2a64b98170c1"
     },
     "README.md": {
       "sha256": "e04d76fcc6354938af1ed9bf4628f80da5b088009376077064068fe1b384d194"
@@ -17,13 +17,13 @@
   },
   "images": {
     "db": {
-      "reference": "mariadb@sha256:d36f18d65a0459510b8b0f643b226a6d299e3206486e2b64ff20754a6d291707",
+      "reference": "mariadb@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088",
       "repository": "mariadb",
-      "tag": "11.8.9",
+      "tag": "11.8.10",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:75b300c790eec33cd4386d80fc1a938e27604ba70f3eeda25e52874be2aae424",
-      "appVersion": "11.8.9",
-      "imageCreated": "2026-11-11T23:30:28Z",
+      "platformDigest": "sha256:476959c621613b7c7802c3911cf2112bb79f7420b923ecc521fea83a5d3189d5",
+      "appVersion": "11.8.10",
+      "imageCreated": "2026-11-28T06:00:46Z",
       "source": "https://hub.docker.com/_/mariadb"
     },
     "app": {
@@ -39,19 +39,19 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-19",
-    "node": "v24.22.2",
+    "date": "2026-11-30",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "db": "11.8.9",
+      "db": "11.8.10",
       "app": "7.2.7"
     },
     "notes": [
-      "Digest of db resolved 2026-11-19 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.9); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
-      "Digest of app resolved 2026-11-19 via registry API (scripts/catalog-pin.mjs; interaapps/pastefy:7.2.7); image config: ExposedPorts 1337/tcp, Volumes none, User root.",
-      "Smoke run 2026-11-19T14:35:39.726Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (7.2.6-patch.1) healthy after 9 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 10 s, still healthy 60 s later; fresh install of revision 5 healthy after 14 s, still healthy 60 s later."
+      "Digest of db resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.10); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
+      "Digest of app resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; interaapps/pastefy:7.2.7); image config: ExposedPorts 1337/tcp, Volumes none, User root.",
+      "Smoke run 2026-11-30T17:11:56.405Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (7.2.7-patch.1) healthy after 11 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 9 s, still healthy 60 s later; fresh install of revision 6 healthy after 14 s, still healthy 60 s later."
     ]
   },
   "assets": {
