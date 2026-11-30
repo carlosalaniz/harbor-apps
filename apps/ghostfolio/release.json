@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "ghostfolio",
-    "revision": "10"
+    "revision": "11"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e1d73bdf11d0b387f147cfd7752ec85462d9606b4c65766fec1cbb90efb7da7f"
+      "sha256": "bf92452287722ad587416b5c6026dcbf77918e1e9b94a21287d9386493c91efc"
     },
     "compose.yaml": {
-      "sha256": "6c5947bb4c145c3eb2f69060e546f91c0261c642add46f74d152c8e1263cab78"
+      "sha256": "e12bbd83982ead80c17848200a5ef6275d524eaef421d18aa763963030d40e3d"
     },
     "README.md": {
       "sha256": "a05027ee4e6d6e419e88a4520106ff3ab792251f1081626a9956489147449d85"
@@ -17,7 +17,7 @@
   },
   "images": {
     "db": {
-      "reference": "postgres@sha256:e18480a22d6e48f4d816a6696769b1ec09ac73a824c5649e49c7d8b684913f3d",
+      "reference": "postgres@sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875",
       "repository": "postgres",
       "tag": "15.20-alpine",
       "platform": "linux/amd64",
@@ -37,33 +37,33 @@
       "source": "https://hub.docker.com/_/redis"
     },
     "web": {
-      "reference": "ghostfolio/ghostfolio@sha256:1bc2ff4740410dd2c3bdde95738268f4c619cf4eeec491e3967bec18c95130b1",
+      "reference": "ghostfolio/ghostfolio@sha256:e23dd1e608986e23365a5e6a357c3ad049c8e11343390449f6798dd54704cb2e",
       "repository": "ghostfolio/ghostfolio",
-      "tag": "3.100.0",
+      "tag": "3.101.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f5ad4909a82e55580ba582c2f5f5abeef002a27e9b8303362631f756895c61b2",
-      "appVersion": "3.100.0",
-      "imageCreated": "2026-11-15T03:48:44Z",
+      "platformDigest": "sha256:7c8a09bcc87094504021b0f19c1298a9627fb77be1ba3c82eb88d9990889be4a",
+      "appVersion": "3.101.0",
+      "imageCreated": "2026-11-28T11:23:14Z",
       "source": "https://hub.docker.com/r/ghostfolio/ghostfolio"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "db": "15.20-alpine",
       "redis": "8.12.0-alpine",
-      "web": "3.100.0"
+      "web": "3.101.0"
     },
     "notes": [
-      "Digest of db resolved 2026-11-26 via registry API (scripts/catalog-pin.mjs; postgres:15.20-alpine); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-11-26 via registry API (scripts/catalog-pin.mjs; redis:8.12.0-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Digest of web resolved 2026-11-26 via registry API (scripts/catalog-pin.mjs; ghostfolio/ghostfolio:3.100.0); image config: ExposedPorts 3333/tcp, Volumes none, User node.",
-      "Smoke run 2026-11-26T15:35:32.248Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (3.100.0) healthy after 15 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 10 healthy after 15 s, still healthy 60 s later."
+      "Digest of db resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; postgres:15.20-alpine); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; redis:8.12.0-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Digest of web resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; ghostfolio/ghostfolio:3.101.0); image config: ExposedPorts 3333/tcp, Volumes none, User node.",
+      "Smoke run 2026-11-30T17:13:24.129Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 10 (3.100.0) healthy after 15 s, still healthy 60 s later; updated to revision 11 without a rollback, healthy after 14 s, still healthy 60 s later; fresh install of revision 11 healthy after 15 s, still healthy 60 s later."
     ]
   },
   "assets": {
