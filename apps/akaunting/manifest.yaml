@@ -9,7 +9,7 @@ provisionedCredentials:
   passwordEnv: ADMIN_PASSWORD
   username: umbrel@umbrel.local
 release:
-  revision: "7"
+  revision: "8"
   version: "3.3.2"
 deployment:
   compose: compose.yaml
