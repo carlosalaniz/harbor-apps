@@ -186,7 +186,7 @@
       "dir": "ghostfolio"
     },
     "gitea-mirror": {
-      "revision": "19",
+      "revision": "20",
       "dir": "gitea-mirror"
     },
     "grafana": {
