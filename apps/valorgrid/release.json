@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "valorgrid",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "36dd50acad4064990de9b8124b0e4948e02fff80849889e7203dca905f9dd133"
+      "sha256": "795024635134dca942aec71ec15deb19822c6ebc310ae4f9e233ba7cdf56734b"
     },
     "compose.yaml": {
-      "sha256": "efe548837324ff36342a3a501078c8fa8792f4a81ce46a23dd66b5f1e725bf66"
+      "sha256": "dbe3e1f03701fd68980addd4df0b52b1d40bdbe84b7d83b6e84763b9ef98c776"
     },
     "README.md": {
       "sha256": "6e6a54c942799de8e3508c347a99b129fe6e950203b6b2d3408cd68f29fffe46"
@@ -17,32 +17,29 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/aivm23/valorgrid@sha256:e02967996cee5376e71578d8e97d6d756a48f7cf9c30e3548bad8396f95bd3c6",
+      "reference": "ghcr.io/aivm23/valorgrid@sha256:c0fa8af8f3704d8792646989c9467ad743538006be33e5570b3601151bb33add",
       "repository": "ghcr.io/aivm23/valorgrid",
-      "tag": "v3.36.3",
+      "tag": "v3.36.4",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:cfcd801cd22fd813bae8b43408c357ba5f064dc9ab747a798120c03f584b717d",
-      "appVersion": "3.36.3",
-      "imageCreated": "2026-09-24T23:34:44Z",
+      "platformDigest": "sha256:1d2681a3e3d39132f7a317acd3001bbadbd0e6fe2e427a3c0d3eb09dfd5e7f6e",
+      "appVersion": "3.36.4",
+      "imageCreated": "2026-11-30T11:11:57Z",
       "source": "https://ghcr.io/aivm23/valorgrid"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-12",
-    "node": "v24.12.0",
-    "dockerEngine": "29.9.0",
-    "dockerCompose": "5.6.0",
+    "date": "2026-12-03",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "3.36.3"
+      "app": "3.36.4"
     },
     "notes": [
-      "Drafted by scripts/umbrel-import.mjs from the Umbrel package valorgrid (umbrel-apps 8c0026e); not yet run on a real Harbor host.",
-      "service app: the image's own healthcheck switched off (nothing waits for it; Umbrel never acts on it)",
-      "Digest of app resolved 2026-10-12 via registry API (scripts/catalog-pin.mjs; ghcr.io/aivm23/valorgrid@sha256:e02967996cee5376e71578d8e97d6d756a48f7cf9c30e3548bad8396f95bd3c6); image config: ExposedPorts 1325/tcp, Volumes /app/.backups,/data, User node.",
-      "Live catalog run catalog-2026-10-12T18-22-00-harbor-q11: passed (healthy after 48s; page title \"ValorGrid\"; health 200)",
-      "Revision 2 adds the app icon only (icon.png, presentation.icon); compose.yaml is byte-identical to the qualified revision 1."
+      "Digest of app resolved 2026-12-03 via registry API (scripts/catalog-pin.mjs; ghcr.io/aivm23/valorgrid:v3.36.4); image config: ExposedPorts 1325/tcp, Volumes /app/.backups,/data, User node.",
+      "Smoke run 2026-12-03T05:14:38.496Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (3.36.3) healthy after 4 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 3 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {

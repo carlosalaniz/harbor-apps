@@ -5,8 +5,8 @@ metadata:
   name: ValorGrid
   description: App local y privada para controlar, importar y visualizar tu cartera con Windows, Excel, SQLite y Docker.
 release:
-  revision: "2"
-  version: 3.36.3
+  revision: "3"
+  version: "3.36.4"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml
