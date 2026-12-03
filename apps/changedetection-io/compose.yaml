@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/dgtlmoon/changedetection.io@sha256:72f97681f390e4d6ae3e6585e1e0036449910f347144b766fc23910458566a1a # tag: 0.60.10
+    image: ghcr.io/dgtlmoon/changedetection.io@sha256:abac7e59b7dd891e25b4f9aba264335fc382c4bfd0fea57c33b0aca336784351 # tag: 0.71.1
     environment:
       USE_X_SETTINGS: "1"
       HIDE_REFERER: "true"
