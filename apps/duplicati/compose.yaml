@@ -1,6 +1,6 @@
 services:
   duplicati:
-    image: duplicati/duplicati@sha256:ba89a7c571e8c35ef0b98d3c64d4eea7b66be35a4eeeb19db51849e3ac00d9e1 # tag: 2.4.1.1
+    image: duplicati/duplicati@sha256:c0bd06e8175b40ace43c3bfe1a4ba3e2f4e37127a27bd91a1b92846a35946937 # tag: 2.4.1.2
     environment:
       DUPLICATI__WEBSERVICE_PORT: "8200"
       DUPLICATI__WEBSERVICE_INTERFACE: any

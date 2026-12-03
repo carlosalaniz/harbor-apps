@@ -5,8 +5,8 @@ metadata:
   name: Duplicati
   description: Store securely encrypted backups in the cloud!
 release:
-  revision: "4"
-  version: "2.4.1.1"
+  revision: "5"
+  version: "2.4.1.2"
 deployment:
   compose: compose.yaml
   multiInstance: true
