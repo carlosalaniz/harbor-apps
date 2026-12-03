@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "docuseal",
-    "revision": "11"
+    "revision": "12"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ba9dbf99c72596daf51ac55dc994785381827c50ae0061f819279daaf2a779e3"
+      "sha256": "07f424705ba1d9dec1d3d5206693c00b1eba5a36109db949c54535688ffdfb09"
     },
     "compose.yaml": {
-      "sha256": "3c3ed671b80ed976fa2c2a35cf8e4cae87474ca230e627783c826ddde38d9d7c"
+      "sha256": "81b2a4622fff533fc9ac6eebe4b3d47b6cb0d2c1ff7494f04e731829f3d14890"
     },
     "README.md": {
       "sha256": "76b59fad36b1e941f4ef438f71c1c1f460a4b281af6491185876b0803ded6d7e"
@@ -17,17 +17,17 @@
   },
   "images": {
     "server": {
-      "reference": "docuseal/docuseal@sha256:b664cc84014f607f090140973f2e082cc551954d42f6f17e07fdd54dee6fdc08",
+      "reference": "docuseal/docuseal@sha256:a04d43bf6367d92f4e056c5fa289d315170f48cf48e1066979e0b12d4085188d",
       "repository": "docuseal/docuseal",
-      "tag": "3.4.0",
+      "tag": "3.4.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:561914098de73be46cec5cdd9ee639aba29bdc3ade6d0df06be645723fc81482",
-      "appVersion": "3.4.0",
-      "imageCreated": "2026-11-23T11:51:25Z",
+      "platformDigest": "sha256:9d2c4032a45d982ea32d45e8cc7ce97e36d3552bc7d3f37f8f43ae65f3bf1d2e",
+      "appVersion": "3.4.1",
+      "imageCreated": "2026-11-30T13:32:44Z",
       "source": "https://hub.docker.com/r/docuseal/docuseal"
     },
     "db": {
-      "reference": "postgres@sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf",
+      "reference": "postgres@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9",
       "repository": "postgres",
       "tag": "17.12",
       "platform": "linux/amd64",
@@ -39,19 +39,19 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-25",
+    "date": "2026-12-03",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "3.4.0",
+      "server": "3.4.1",
       "db": "17.12"
     },
     "notes": [
-      "Digest of server resolved 2026-11-25 via registry API (scripts/catalog-pin.mjs; docuseal/docuseal:3.4.0); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Digest of db resolved 2026-11-25 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Smoke run 2026-11-25T15:54:08.016Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 10 (3.3.8) healthy after 8 s, still healthy 60 s later; updated to revision 11 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 11 healthy after 3 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-03 via registry API (scripts/catalog-pin.mjs; docuseal/docuseal:3.4.1); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Digest of db resolved 2026-12-03 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Smoke run 2026-12-03T05:14:54.907Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 11 (3.4.0) healthy after 9 s, still healthy 60 s later; updated to revision 12 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 12 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
