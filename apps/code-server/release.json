@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "id": "code-server",
+    "revision": "1"
+  },
+  "files": {
+    "manifest.yaml": {
+      "sha256": "cebe515f375445b6b5fe71a4a578277f78f57d728a5243fa3ab71db119bf28b7"
+    },
+    "compose.yaml": {
+      "sha256": "32329a7243111d7af24940664a55d504af5bc8a3d36049f9865ee737fb392d78"
+    },
+    "README.md": {
+      "sha256": "460d8670de80a30efeed7fe2c9daaf5a9e548fc9d79dcb0366d54a4688d4fb50"
+    }
+  },
+  "images": {
+    "code": {
+      "reference": "codercom/code-server@sha256:fc708b18f6c613b5a9d00f1d1801e58376d3df9c5b5de77f5c02d67b711f99c9",
+      "repository": "codercom/code-server",
+      "tag": "4.146.0",
+      "platform": "linux/amd64",
+      "platformDigest": "sha256:d79d40986afbbfc859d9879536f3e22f03135b69886d378b54067ab3a5d50d1f",
+      "appVersion": "4.146.0",
+      "imageCreated": "2026-11-20T20:01:08Z",
+      "source": "https://hub.docker.com/r/codercom/code-server"
+    }
+  },
+  "qualification": {
+    "status": "pending",
+    "date": "2026-12-04",
+    "notes": [
+      "Digest of code resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; codercom/code-server:4.146.0); image config: ExposedPorts 8080/tcp, Volumes none, User 1000."
+    ]
+  },
+  "assets": {
+    "icon.png": {
+      "sha256": "9ef8a51c271346d64da715b49f5f6850354bc8507622a3563c2c8b6c59141d3e"
+    }
+  }
+}
