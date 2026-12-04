@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "langflow",
-    "revision": "11"
+    "revision": "12"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "30bec158741372fc281a0b32373d93665bc579678323bf4736da7977713de19c"
+      "sha256": "141565c980ee85210b0acb48426ee6f25150a52ebf2cabc9d21a1a84b669c7fb"
     },
     "compose.yaml": {
-      "sha256": "88e8b4d5bec09beae7ab999f645dcf603f96ecefb445ee46e752ab4173cf4611"
+      "sha256": "bd3b0042bb0635771118e3a001ebbac43c678526c493497baec19fd516977185"
     },
     "README.md": {
       "sha256": "1e3834cb647655023f7f385126d308f6ff625c4e2e0c6bd7e82a94ea00db8834"
@@ -17,13 +17,13 @@
   },
   "images": {
     "app": {
-      "reference": "langflowai/langflow@sha256:f5a4fbf51ad51dfcc1f93b238ef58de6578daf64342c0270ebc09c24c50cf70e",
+      "reference": "langflowai/langflow@sha256:9d27b8a0020b9220185abf1d521213616d0aef8fae6cc79dafbcd0fa93fead9e",
       "repository": "langflowai/langflow",
-      "tag": "1.13.4",
+      "tag": "1.13.5",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:266a12cdb0d871addb4248589dee60d5eeb91692fefebb46880ee2e6a34bfd8f",
-      "appVersion": "1.13.4",
-      "imageCreated": "2026-11-24T18:08:07Z",
+      "platformDigest": "sha256:b199f02915addac2a835e9cd43a2f3e8d384380bc8a4b2e24bb9bb7e63be326a",
+      "appVersion": "1.13.5",
+      "imageCreated": "2026-12-01T17:33:25Z",
       "source": "https://hub.docker.com/r/langflowai/langflow"
     },
     "db": {
@@ -39,19 +39,19 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "1.13.4",
+      "app": "1.13.5",
       "db": "16.16-trixie"
     },
     "notes": [
-      "Digest of app resolved 2026-11-27 via registry API (scripts/catalog-pin.mjs; langflowai/langflow:1.13.4); image config: ExposedPorts 8080/tcp, Volumes none, User user.",
-      "Digest of db resolved 2026-11-27 via registry API (scripts/catalog-pin.mjs; postgres:16.16-trixie); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Smoke run 2026-11-27T15:17:25.501Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 10 (1.13.3) healthy after 24 s, still healthy 60 s later; updated to revision 11 without a rollback, healthy after 21 s, still healthy 60 s later; fresh install of revision 11 healthy after 18 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; langflowai/langflow:1.13.5); image config: ExposedPorts 8080/tcp, Volumes none, User user.",
+      "Digest of db resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; postgres:16.16-trixie); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Smoke run 2026-12-04T06:08:26.782Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 11 (1.13.4) healthy after 21 s, still healthy 60 s later; updated to revision 12 without a rollback, healthy after 19 s, still healthy 60 s later; fresh install of revision 12 healthy after 18 s, still healthy 60 s later."
     ]
   },
   "assets": {
