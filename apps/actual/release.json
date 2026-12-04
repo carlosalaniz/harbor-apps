@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "actual",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "9c70a272efcfe2579f5ff17b4f36ceadbca2cdb36d335fded31951fb1ce807fc"
+      "sha256": "733922a61b9ebfee4782e9114ff8fd3aac99167adc9da2ec0b98e1b5a5ae1197"
     },
     "compose.yaml": {
-      "sha256": "e5b448ca0dad521edb3c06e9b56f8220c832f75357187a7f0ba5ed4dd13a6d98"
+      "sha256": "2c71414888453fd4b9cd0899a4e79229b799ff64600459a53eb6899287b02b7a"
     },
     "README.md": {
       "sha256": "417bc15ec6341c7aa1c7132f5ac880d161d3f1a8fb6fd9842d7790d8c43d5439"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "actualbudget/actual-server@sha256:06cf186569cf58d93e12659ff1a517b65b5b0ebee7050a3991d4bd8a1d398da6",
+      "reference": "actualbudget/actual-server@sha256:8d54b6672b0f006b24280899baa16feb84f68b4e79b14040aaaed4227ebe3316",
       "repository": "actualbudget/actual-server",
-      "tag": "26.11.0",
+      "tag": "26.12.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c56adb686c5b72d755a4958905a27212edc6be27d065ebe3cb470c95c552df89",
-      "appVersion": "26.11.0",
-      "imageCreated": "2026-11-02T00:40:38Z",
+      "platformDigest": "sha256:01c6e43e806705c96289b46b8ce91cfc1536766585483d4240517906dea5a366",
+      "appVersion": "26.12.0",
+      "imageCreated": "2026-12-01T16:57:01Z",
       "source": "https://hub.docker.com/r/actualbudget/actual-server"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-04",
-    "node": "v24.22.1",
+    "date": "2026-12-04",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.7.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "26.11.0"
+      "web": "26.12.0"
     },
     "notes": [
-      "Digest of web resolved 2026-11-04 via registry API (scripts/catalog-pin.mjs; actualbudget/actual-server:26.11.0); image config: ExposedPorts 5006/tcp, Volumes none, User root.",
-      "Smoke run 2026-11-04T13:13:57.167Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (26.10.0) healthy after 3 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 4 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; actualbudget/actual-server:26.12.0); image config: ExposedPorts 5006/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-04T06:14:08.388Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (26.11.0) healthy after 4 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 5 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {

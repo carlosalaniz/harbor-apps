@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packages": {
     "actual": {
-      "revision": "4",
+      "revision": "5",
       "dir": "actual"
     },
     "akaunting": {
