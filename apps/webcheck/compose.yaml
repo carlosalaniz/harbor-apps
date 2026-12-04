@@ -1,6 +1,6 @@
 services:
   server:
-    image: ghcr.io/lissy93/web-check@sha256:502b8b604c1e03beac766cce7b07db7f8faf7acd03a5be732563279237a6943d # tag: 2.4.5
+    image: ghcr.io/lissy93/web-check@sha256:a2aa15afe297a6bca07f14e6a5c1a8635611949c08f000030a1f6d7dffaa2ec2 # tag: 2.4.6
     volumes:
       - {type: volume, source: data, target: "/app/data"}
     healthcheck:
