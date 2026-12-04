@@ -81,6 +81,10 @@
       "revision": "2",
       "dir": "chatpad-ai"
     },
+    "code-server": {
+      "revision": "1",
+      "dir": "code-server"
+    },
     "comfyui": {
       "revision": "6",
       "dir": "comfyui"
