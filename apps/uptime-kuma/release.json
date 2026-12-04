@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "uptime-kuma",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "a9ba2541245c1d9eaa78ea8d7d7cdec4cd598a8248bb73551ae6f6b68c217fb5"
+      "sha256": "00bbc3b68556f7b5506a6d11e53c13d21a398fb1947c6e33b53f656d38ee4c4e"
     },
     "compose.yaml": {
-      "sha256": "7a16175abffce4af965ac6ba68692fa28b735d2fb9bdfa6b7afb058b0beb2960"
+      "sha256": "0e4842f70c7bd89c11a7d805b1872aea86dbc72d560ed2c238fe59b1d7902adf"
     },
     "README.md": {
       "sha256": "805276192b82b95ca6be9fe43ca7a686d1eca873d87af3887325f6e8cade3101"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "louislam/uptime-kuma@sha256:8e4b6bef96417ec98a35dc103c99cc64fc229a01e584e56d95d9004d2003c02a",
+      "reference": "louislam/uptime-kuma@sha256:d4cc60d8f4f2b103425ae4206ddbb2f2cc8f01b3280c7b9f9b4f1a5dc9eb279e",
       "repository": "louislam/uptime-kuma",
-      "tag": "2.5.12",
+      "tag": "2.5.13",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:bc81e600a1b18824e7eaecbb0167c2a1c732475fc499c1e3253752b965946036",
-      "appVersion": "2.5.12",
-      "imageCreated": "2026-11-17T15:22:03Z",
+      "platformDigest": "sha256:42cb991ea7745dfe700576731794746bc625b7a694ebd2eb0c7e75cd3c120a2f",
+      "appVersion": "2.5.13",
+      "imageCreated": "2026-12-01T06:36:05Z",
       "source": "https://hub.docker.com/r/louislam/uptime-kuma"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-20",
+    "date": "2026-12-04",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.5.12"
+      "web": "2.5.13"
     },
     "notes": [
-      "Digest of web resolved 2026-11-20 via registry API (scripts/catalog-pin.mjs; louislam/uptime-kuma:2.5.12); image config: ExposedPorts 3001/tcp, Volumes none, User root.",
-      "Smoke run 2026-11-20T14:11:57.056Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (2.5.11) healthy after 8 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 8 healthy after 6 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; louislam/uptime-kuma:2.5.13); image config: ExposedPorts 3001/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-04T06:06:56.539Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (2.5.12) healthy after 10 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 9 healthy after 6 s, still healthy 60 s later."
     ]
   },
   "assets": {
