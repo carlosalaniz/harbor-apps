@@ -28,10 +28,18 @@
     }
   },
   "qualification": {
-    "status": "pending",
+    "status": "passed",
     "date": "2026-12-04",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
+    "hostOs": "Ubuntu 24.04.5 LTS x86_64",
+    "appVersions": {
+      "code": "4.146.0"
+    },
     "notes": [
-      "Digest of code resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; codercom/code-server:4.146.0); image config: ExposedPorts 8080/tcp, Volumes none, User 1000."
+      "Digest of code resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; codercom/code-server:4.146.0); image config: ExposedPorts 8080/tcp, Volumes none, User 1000.",
+      "Smoke run 2026-12-04T05:51:57.276Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 1 healthy after 4 s, still healthy 60 s later."
     ]
   },
   "assets": {
