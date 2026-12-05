@@ -35,11 +35,11 @@
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "0.12.1"
+      "app": "0.12.2"
     },
     "notes": [
-      "Smoke run 2026-12-05T02:26:04.166Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 38 (0.12.0) healthy after 6 s, still healthy 60 s later; updated to revision 39 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 39 healthy after 1 s, still healthy 60 s later.",
-      "Digest of app resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.12.2); image config: ExposedPorts 8080/tcp, Volumes none, User node."
+      "Digest of app resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.12.2); image config: ExposedPorts 8080/tcp, Volumes none, User node.",
+      "Smoke run 2026-12-05T16:57:45.462Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 39 (0.12.1) healthy after 2 s, still healthy 60 s later; updated to revision 40 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 40 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
