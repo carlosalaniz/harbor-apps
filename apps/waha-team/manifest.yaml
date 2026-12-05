@@ -5,8 +5,8 @@ metadata:
   name: "WAHA Team"
   description: "WhatsApp numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
 release:
-  revision: "37"
-  version: 0.11.0
+  revision: "38"
+  version: 0.12.0
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
   minHarbor: "0.43.0"
 deployment:
@@ -125,4 +125,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/waha-team
   source: https://github.com/carlosalaniz/waha-team
-  releaseNotes: "0.11.0: the new Qualifier plugin asks the leads you contact your own questions over several messages, openly or as a secret shopper who then says who you are, tells the team who passed, and goes on until someone takes the chat. Turn it on in Plugins. 0.10.0: a message that may have gone out is never sent twice; security fixes; plugins built before it need a rebuild. 0.9.1: the Sales Agent sets itself up from your chats. 0.8.0: plugins run their own code in a sandbox; the Sales Agent answers, drafts or hands off. 0.7.0: plugins; Leads imports a CSV and reaches out one at a time. 0.6.1: Ask AI about any chat. 0.6.0: @ mentions. 0.5.0: snooze, auto-assign, AI, polls, search. 0.4.0: notes, labels, business hours. 0.3.0: voice to text. 0.1.0: a shared WhatsApp inbox on WAHA with accounts, claims and signed messages. Tested with WAHA 2026.10.1 (GOWS) and Android Link 0.2.1."
+  releaseNotes: "0.12.0: pick leads and click Classify: they become the Qualifier's, WAHA Team writes to them one at a time within the number's limits and business hours, and the page shows who is next and where each lead stands. Lists you can type into everywhere. 0.11.0: the Qualifier plugin asks leads your own questions over several messages and tells the team who passed. 0.10.0: a message that may have gone out is never sent twice; security fixes. 0.9.1: the Sales Agent sets itself up from your chats. 0.8.0: plugins run their own code in a sandbox. 0.7.0: plugins; Leads imports a CSV and reaches out one at a time. 0.6.1: Ask AI about any chat. 0.6.0: @ mentions. 0.5.0: snooze, auto-assign, AI, polls, search. 0.4.0: notes, labels, business hours. 0.3.0: voice to text. 0.1.0: a shared WhatsApp inbox on WAHA with accounts, claims and signed messages. Tested with WAHA 2026.10.1 (GOWS) and Android Link 0.2.1."
