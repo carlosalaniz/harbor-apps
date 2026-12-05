@@ -9,8 +9,8 @@ defaultCredentials:
   password: downtify
   note: Change it after the first login.
 release:
-  revision: "12"
-  version: "3.14.0"
+  revision: "13"
+  version: "3.15.0"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml
