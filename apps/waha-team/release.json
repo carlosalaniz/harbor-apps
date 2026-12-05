@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "waha-team",
-    "revision": "39"
+    "revision": "40"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bf60cf9c28b0cf3842004adecd7a7174fbd1faf62faf334e8e935f1c21b58d69"
+      "sha256": "602e45526440902e8671a7adc4ee6aceb675c13dfaed0969fae59f810aa889c4"
     },
     "compose.yaml": {
-      "sha256": "baf2c926790598afcb15ede41bcf3263c2058cdefb439df040a508a6d3ee3f07"
+      "sha256": "24e199b941f7676949a928e00e5f467e52df2e746a0785c4b35b398e58845fc1"
     },
     "README.md": {
       "sha256": "7cbedf27e614a38aaa3b256f1f98e177cbd789c1e5acba997863982936fb8433"
@@ -17,13 +17,13 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/carlosalaniz/waha-team@sha256:542fd2286abe18b32797acefa91fbecfe3e4509f3792b6275be4de092a6cd1dc",
+      "reference": "ghcr.io/carlosalaniz/waha-team@sha256:fe00adb3d3a9e8f1a782924e8e505f75bb1ee88962e59885ef7aa040ce05c09c",
       "repository": "ghcr.io/carlosalaniz/waha-team",
-      "tag": "0.12.1",
+      "tag": "0.12.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f45294a86eaaeeb84e1e23bfb3fc26bad2832d1ae1fea3d341f322945e3bc24e",
-      "appVersion": "0.12.1",
-      "imageCreated": "2026-12-05T02:18:19Z",
+      "platformDigest": "sha256:f7fc6901076af2b60c547866a95b539fa35ab9351f92f4e4b966375cf3d0300c",
+      "appVersion": "0.12.2",
+      "imageCreated": "2026-12-05T16:49:30Z",
       "source": "https://ghcr.io/carlosalaniz/waha-team"
     }
   },
@@ -39,7 +39,7 @@
     },
     "notes": [
       "Smoke run 2026-12-05T02:26:04.166Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 38 (0.12.0) healthy after 6 s, still healthy 60 s later; updated to revision 39 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 39 healthy after 1 s, still healthy 60 s later.",
-      "Digest of app resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.12.1); image config: ExposedPorts 8080/tcp, Volumes none, User node."
+      "Digest of app resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.12.2); image config: ExposedPorts 8080/tcp, Volumes none, User node."
     ]
   },
   "assets": {
