@@ -1,6 +1,6 @@
 services:
   comfyui:
-    image: yanwk/comfyui-boot@sha256:1ebd87fc7a22c0edc53e54620d4f93915a09bbb3ac99df466ac3a086d058a412 # tag: cu130-slim-v2-20261119
+    image: yanwk/comfyui-boot@sha256:dccff16a41b6b4ecee0cf3e9ec2d8783dad65620b97225a4585d87e5468f79ae # tag: cu130-slim-v2-20261202
     # The image's own start script copies the ComfyUI bundled in the image into /root/ComfyUI and starts it with
     # ComfyUI-Manager. /root/ComfyUI itself is not a volume, so an update brings the new ComfyUI; only its folders
     # below are kept. ComfyUI stops at start when CUDA has no card, so without one (no NVIDIA card, its container
