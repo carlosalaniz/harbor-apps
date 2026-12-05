@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "home-assistant",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "d0565b0972d2d9e6015d3369daceb063ddf2eddc6d54efb0301d912da9a59593"
+      "sha256": "a73f7c899538bc643aaaa53373e4fa6e565f763740b3b17522ebaa61700ca15f"
     },
     "compose.yaml": {
-      "sha256": "81f466b61c39bad49b3c737e4b702397b9ed7af258e50aab9742d5807ddfe9bf"
+      "sha256": "8efd188221de719a0986e7ff8b0839358bb864e2b25936961274effd424f33f9"
     },
     "README.md": {
       "sha256": "17c23204bd58d2528229a46c4cba3d0bd70a8a77e75919608538369a7a6e4f99"
@@ -17,29 +17,29 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/home-assistant/home-assistant@sha256:24e541ddae5818bf8eb27898b9ba00d0c344a655aa5097e9e9bd4b19356be847",
+      "reference": "ghcr.io/home-assistant/home-assistant@sha256:c9919da0a62f34530d1c640e15c4ec145e86360e22c30d6c55fb59304824f6b6",
       "repository": "ghcr.io/home-assistant/home-assistant",
-      "tag": "2026.11.3",
+      "tag": "2026.12.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:fbbd521bd989893b6c350877d17e1eb1126b6a1bfb715c28e6945f1c82ae0093",
-      "appVersion": "2026.11.3",
-      "imageCreated": "2026-11-23T20:55:47Z",
+      "platformDigest": "sha256:6bdeff76dcd53d628418b33bc58864c21cf908bedafdec045de0e9802fd431d1",
+      "appVersion": "2026.12.0",
+      "imageCreated": "2026-12-02T19:04:38Z",
       "source": "https://ghcr.io/home-assistant/home-assistant"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-26",
+    "date": "2026-12-05",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "2026.11.3"
+      "app": "2026.12.0"
     },
     "notes": [
-      "Digest of app resolved 2026-11-26 via registry API (scripts/catalog-pin.mjs; ghcr.io/home-assistant/home-assistant:2026.11.3); image config: ExposedPorts none, Volumes none, User root.",
-      "Smoke run 2026-11-26T15:31:04.382Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2026.11.2) healthy after 10 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 14 s, still healthy 60 s later; fresh install of revision 4 healthy after 9 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; ghcr.io/home-assistant/home-assistant:2026.12.0); image config: ExposedPorts none, Volumes none, User root.",
+      "Smoke run 2026-12-05T14:39:57.828Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (2026.11.3) healthy after 11 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 11 s, still healthy 60 s later; fresh install of revision 5 healthy after 6 s, still healthy 60 s later."
     ]
   },
   "assets": {
