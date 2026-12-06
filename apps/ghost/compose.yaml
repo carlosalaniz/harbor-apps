@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghost@sha256:44f7832a2790c1284d7750ea7a1a0b6ca9309dec599c04cf6e8337f4b1dadf5d # tag: 6.80.0
+    image: ghost@sha256:f28d0e4365f3d3e8993b641f04f01e36e32c454defba15dcda8a530e24f6570d # tag: 6.81.0
     environment:
       database__client: mysql
       database__connection__host: db
