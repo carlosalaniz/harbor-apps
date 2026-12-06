@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "heimdall",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "efefa8b0fee72fdf45998256dd9e910eeb9d80ed9bf8f76486cb5766fc35575a"
+      "sha256": "ad3bf79a0eccbd97fdd1bac19c8331fdbb10831cc18e78b3e5de9214b4a98694"
     },
     "compose.yaml": {
-      "sha256": "4d96c76d7eca968962e3c9b08bb7bce3b0d5b94b32507e8104b8d1bc61e1c010"
+      "sha256": "c53f0a2115d0d7f545b9065e2ba2fa177b85ce15978b8560564fbf94c35d3d0c"
     },
     "README.md": {
       "sha256": "6317b4fa0c27c8065727e4ed0ed1ccbcc25ce14261efc5f32ea42429473bc5fa"
@@ -17,29 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/heimdall@sha256:80c6a91e8d14e7ac5b7461a0877b8db8bca659e62ddc944d1f37e5159e7efa55",
+      "reference": "linuxserver/heimdall@sha256:c1bc09647df96934c03dd43676330948826b8544e07878bc13bef86e95342cec",
       "repository": "linuxserver/heimdall",
-      "tag": "2.8.4",
+      "tag": "2.8.5",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:2d7521b2d4111e3a06475f19e2f54ddb7ce6bc73d5e772253fa2436ddb300a27",
-      "appVersion": "2.8.4",
-      "imageCreated": "2026-10-30T22:22:33Z",
+      "platformDigest": "sha256:91b71ea4024656e12cae58075a81aa9076235160a1e1c51c06cb730284175717",
+      "appVersion": "2.8.5",
+      "imageCreated": "2026-12-02T00:20:37Z",
       "source": "https://hub.docker.com/r/linuxserver/heimdall"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-02",
-    "node": "v24.22.1",
+    "date": "2026-12-06",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "2.8.4"
+      "server": "2.8.5"
     },
     "notes": [
-      "Digest of server resolved 2026-11-02 via registry API (scripts/catalog-pin.mjs; linuxserver/heimdall:2.8.4); image config: ExposedPorts 443/tcp,80/tcp, Volumes /config, User root.",
-      "Smoke run 2026-11-02T13:40:42.890Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2.8.3) healthy after 12 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 15 s, still healthy 60 s later; fresh install of revision 4 healthy after 10 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-06 via registry API (scripts/catalog-pin.mjs; linuxserver/heimdall:2.8.5); image config: ExposedPorts 443/tcp,80/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-06T14:33:18.563Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (2.8.4) healthy after 12 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 14 s, still healthy 60 s later; fresh install of revision 5 healthy after 10 s, still healthy 60 s later."
     ]
   },
   "assets": {

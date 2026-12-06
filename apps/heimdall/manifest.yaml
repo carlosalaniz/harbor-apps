@@ -5,8 +5,8 @@ metadata:
   name: Heimdall
   description: An Application dashboard and launcher
 release:
-  revision: "4"
-  version: "2.8.4"
+  revision: "5"
+  version: "2.8.5"
 deployment:
   compose: compose.yaml
   multiInstance: true
