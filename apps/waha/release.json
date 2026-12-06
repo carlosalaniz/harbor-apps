@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "waha",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "3a53f90da76dd0b70bb117faacd4d50ed3ce043abb3033987dcda1ee66797555"
+      "sha256": "23f10c0ad7167795613103bcba612ece3beb6b9974ed13e1c183e4db2f9312a1"
     },
     "compose.yaml": {
-      "sha256": "c58e7b311e2b0a3d24e69ce3bbb32258580d700ed80a4fe57441ad4cf445d1b0"
+      "sha256": "bd8de2f6a189b5eedda88a5f9e51e839ba00ed24ba7fefa4baae4a165fda4c89"
     },
     "README.md": {
       "sha256": "39e53b9ca740af3f496fb55a199d5006db7109d6efb04f5051601ad19defde0f"
@@ -17,29 +17,29 @@
   },
   "images": {
     "api": {
-      "reference": "devlikeapro/waha@sha256:1f7faeb0227ad5edb5711f7058bfce807ea65e5f92234af0778e4db140f6eb46",
+      "reference": "devlikeapro/waha@sha256:21fe3a3be3f500764ab7705609ad045e147845726423e896a90f7ba4ca179b76",
       "repository": "devlikeapro/waha",
-      "tag": "gows-2026.10.1",
+      "tag": "gows-2026.11.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:21c768ca7692b65457b8aa2ddca69b353022ae09b05943cdef9e547324367eed",
-      "appVersion": "gows-2026.10.1",
-      "imageCreated": "2026-10-28T09:19:24Z",
+      "platformDigest": "sha256:c1a5ec9829927917cac14cd368d1bd15aa935b33e78db251494b20dba3302c21",
+      "appVersion": "gows-2026.11.1",
+      "imageCreated": "2026-12-02T07:15:33Z",
       "source": "https://hub.docker.com/r/devlikeapro/waha"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-17",
-    "node": "v24.22.2",
+    "date": "2026-12-06",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.7.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "api": "gows-2026.10.1"
+      "api": "gows-2026.11.1"
     },
     "notes": [
-      "Digest of api resolved 2026-11-08 via registry API (scripts/catalog-pin.mjs; devlikeapro/waha:gows-2026.10.1); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Smoke run 2026-11-17T03:13:04.842Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 3 healthy after 9 s, still healthy 60 s later."
+      "Digest of api resolved 2026-12-06 via registry API (scripts/catalog-pin.mjs; devlikeapro/waha:gows-2026.11.1); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-06T14:40:34.940Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2026.10.1) healthy after 8 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 4 healthy after 5 s, still healthy 60 s later."
     ]
   },
   "assets": {

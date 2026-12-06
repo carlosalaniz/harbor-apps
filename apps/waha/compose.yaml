@@ -2,7 +2,7 @@ services:
   api:
     # WAHA Core with the GOWS engine (Go, no browser inside): the free tier, one WhatsApp session named "default".
     # The `latest` tag is the WEBJS engine (a full Chromium); the tag prefix picks the engine, so it stays "gows-".
-    image: devlikeapro/waha@sha256:1f7faeb0227ad5edb5711f7058bfce807ea65e5f92234af0778e4db140f6eb46 # tag: gows-2026.10.1
+    image: devlikeapro/waha@sha256:21fe3a3be3f500764ab7705609ad045e147845726423e896a90f7ba4ca179b76 # tag: gows-2026.11.1
     environment:
       WHATSAPP_DEFAULT_ENGINE: "GOWS"
       # one login for both the dashboard (/dashboard) and Swagger (/); the password is the generated secret

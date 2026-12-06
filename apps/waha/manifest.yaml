@@ -5,8 +5,8 @@ metadata:
   name: "WAHA"
   description: "WhatsApp HTTP API: link a WhatsApp number once, then send and receive messages from n8n, scripts and your own apps through a REST API and webhooks."
 release:
-  revision: "3"
-  version: 2026.10.1
+  revision: "4"
+  version: "gows-2026.11.1"
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
   minHarbor: "0.43.0"
 deployment:
