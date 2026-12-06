@@ -5,8 +5,8 @@ metadata:
   name: Wizarr
   description: Wizarr is an advanced user invitation and management system for Jellyfin, Plex, Emby etc.
 release:
-  revision: "3"
-  version: "2026.10.1-patch.1"
+  revision: "4"
+  version: "2026.12.0-patch.1"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml
