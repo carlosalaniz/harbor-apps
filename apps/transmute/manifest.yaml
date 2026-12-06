@@ -5,8 +5,8 @@ metadata:
   name: Transmute
   description: Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!
 release:
-  revision: "3"
-  version: "2.2.0"
+  revision: "4"
+  version: "2.2.1"
 deployment:
   compose: compose.yaml
   multiInstance: true
