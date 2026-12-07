@@ -5,8 +5,8 @@ metadata:
   name: ErsatzTV Legacy
   description: Open-source platform that transforms your personal media library into live, custom TV channels.
 release:
-  revision: "9"
-  version: "26.14.0"
+  revision: "10"
+  version: "26.15.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
