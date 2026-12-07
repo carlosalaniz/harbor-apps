@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "id": "gitea",
+    "revision": "1"
+  },
+  "files": {
+    "manifest.yaml": {
+      "sha256": "c56e20e34748e621d279e125f452bb631b9e4f0aacbb14ca103f12fe2d7eee59"
+    },
+    "compose.yaml": {
+      "sha256": "380832ced7467dec5fa1f80c676c8403249ac80a384e7d21f9ff48347a06eafc"
+    },
+    "README.md": {
+      "sha256": "979c165eabaeb9273e24681df1eca911570d14292148fe38b0f1a66d3b750cdd"
+    }
+  },
+  "images": {
+    "web": {
+      "reference": "gitea/gitea@sha256:aa90e8f00b755b0d665214ab9c14447ea44d3190dbe6b6d0cb46cd9c4f55d309",
+      "repository": "gitea/gitea",
+      "tag": "28.4.0",
+      "platform": "linux/amd64",
+      "platformDigest": "sha256:1565a01ff935d56156285149acfce48ecc19c5d4e8ed278bebcf06f44e148295",
+      "appVersion": "28.4.0",
+      "imageCreated": "2026-11-15T19:17:02Z",
+      "source": "https://hub.docker.com/r/gitea/gitea"
+    }
+  },
+  "qualification": {
+    "status": "passed",
+    "date": "2026-12-06",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
+    "hostOs": "Ubuntu 24.04.5 LTS x86_64",
+    "appVersions": {
+      "web": "28.4.0"
+    },
+    "notes": [
+      "Digest of web resolved 2026-12-06 via registry API (scripts/catalog-pin.mjs; docker.io/gitea/gitea:28.4.0); image config: ExposedPorts 22/tcp,3000/tcp, Volumes /data, User root.",
+      "Smoke run 2026-12-06T20:20:33.691Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 1 healthy after 2 s, still healthy 60 s later."
+    ]
+  },
+  "assets": {
+    "icon.svg": {
+      "sha256": "46c0b753087e6d687d2ca2d5267d9a635e5d22858e5a99d7673920199c7226f3"
+    }
+  }
+}
