@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "emby",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ff5f8660c144dec2effa9eb67fc5ec5ec7830af715b14b27be11e16c68fd5fcc"
+      "sha256": "ee9c6e4b133de73186dbc9e65d3ab9e2df18ffbfa87c2d34a80b106bb98062bd"
     },
     "compose.yaml": {
-      "sha256": "8aa693eb2ba312ef76079300965b0eec4f6c98d048d962aa7012aedc4623cf36"
+      "sha256": "5a0a51b55a13af69294515099400dc6d63e0be916e6a1da73262c84ad6bfb913"
     },
     "README.md": {
       "sha256": "6eed9267add018cb5d6c9e9072cfcb8f62ffbc6d3e3c224288291443256134ed"
@@ -17,29 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/emby@sha256:f3827243e5e7a54086714f3fa8a46192b8c81e3da7262443c83eb69b2a5d329a",
+      "reference": "linuxserver/emby@sha256:5a6314cd2c365ae31c50c3934af474e70fc90f0c87a9ac6c0a803df0b40bca82",
       "repository": "linuxserver/emby",
-      "tag": "version-4.10.2.0",
+      "tag": "version-4.10.3.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f5bd3b99400676155d2ae3b78d86ca3ecbeebecd92fc6ebd7b7ec2bceab93061",
-      "appVersion": "ersion-4.10.2.0",
-      "imageCreated": "2026-10-23T00:04:51Z",
+      "platformDigest": "sha256:36427d8ae9bcabc671ce07d05e36740943107273b6d1227be5479f26aa7adbf9",
+      "appVersion": "ersion-4.10.3.0",
+      "imageCreated": "2026-12-04T18:07:32Z",
       "source": "https://hub.docker.com/r/linuxserver/emby"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-25",
-    "node": "v24.21.0",
+    "date": "2026-12-07",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "ersion-4.10.2.0"
+      "server": "ersion-4.10.3.0"
     },
     "notes": [
-      "Digest of server resolved 2026-10-25 via registry API (scripts/catalog-pin.mjs; linuxserver/emby:version-4.10.2.0); image config: ExposedPorts 8096/tcp,8920/tcp, Volumes /config, User root.",
-      "Smoke run 2026-10-25T05:34:25.295Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (4.10.1.0) healthy after 3 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 3 healthy after 3 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; linuxserver/emby:version-4.10.3.0); image config: ExposedPorts 8096/tcp,8920/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-07T17:14:37.309Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (version-4.10.2.0) healthy after 7 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 4 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
