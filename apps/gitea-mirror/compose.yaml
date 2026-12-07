@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/raylabshq/gitea-mirror@sha256:066d500461c08cc058cea5bbfb065527cb652a8152d8e989359ce196a1100165 # tag: v3.62.2
+    image: ghcr.io/raylabshq/gitea-mirror@sha256:ba3672bc87d9066c651f8d319dadd904deb842c608d4c1fd058046e64f6e3bbe # tag: v3.68.1
     environment:
       BETTER_AUTH_TRUSTED_ORIGINS: "*"
       NODE_ENV: production
