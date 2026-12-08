@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "leafwiki",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e03c35138fac2749ed3f9bdc8bb9487cb0775cc1801fea907682331019b746d1"
+      "sha256": "ce2806a20d133600a111a72c09e735820d39c29682de302881e13314420c2721"
     },
     "compose.yaml": {
-      "sha256": "ea72f25ec28bb5c0a8bcafc31d1b49f9245a29fb69c5ff44047f9f950cf62b8d"
+      "sha256": "166648b6e56862e0bed3097c4886dac73b6668c23dae27e9ac4836359565eeac"
     },
     "README.md": {
       "sha256": "525ab688668e4a17d6c0e9e5d8fe996e1161e2522bf45521c87f364ada165617"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/perber/leafwiki@sha256:bc07b7d0f3de916233a570f6d4b54fe14de0e2cb77e179e6a07bf417fb109585",
+      "reference": "ghcr.io/perber/leafwiki@sha256:4e66d2a9f19f9a1d11bad095dd6bd65be7d24e9e57cadb8e5712d919b5dc64ea",
       "repository": "ghcr.io/perber/leafwiki",
-      "tag": "v0.14.2",
+      "tag": "v0.15.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:6dd5efde8ddd37c94011131ce5f11ed3aa362af14385fc3192dfaedde04c6efc",
-      "appVersion": "0.14.2",
-      "imageCreated": "2026-10-22T13:05:25Z",
+      "platformDigest": "sha256:039b35045ca94284f13a31b8ec26ebd688ef6798911c06f9bdb3ad332ca16816",
+      "appVersion": "0.15.1",
+      "imageCreated": "2026-12-01T10:50:50Z",
       "source": "https://ghcr.io/perber/leafwiki"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-30",
-    "node": "v24.22.1",
+    "date": "2026-12-08",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.14.2"
+      "web": "0.15.1"
     },
     "notes": [
-      "Digest of web resolved 2026-10-30 via registry API (scripts/catalog-pin.mjs; ghcr.io/perber/leafwiki:v0.14.2); image config: ExposedPorts 8080/tcp, Volumes none, User root.",
-      "Smoke run 2026-10-30T05:37:09.576Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (0.14.1) healthy after 2 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 3 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-08 via registry API (scripts/catalog-pin.mjs; ghcr.io/perber/leafwiki:v0.15.1); image config: ExposedPorts 8080/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-08T17:01:29.944Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.14.2) healthy after 2 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 4 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
