@@ -5,8 +5,8 @@ metadata:
   name: Gitea Mirror
   description: Gitea Mirror auto-syncs GitHub repos to your self-hosted Gitea/Forgejo, with a sleek Web UI and easy Docker deployment.
 release:
-  revision: "22"
-  version: "3.68.1"
+  revision: "23"
+  version: "3.68.3"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml
