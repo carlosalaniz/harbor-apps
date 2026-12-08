@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "homarr",
-    "revision": "13"
+    "revision": "14"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f7227e7db46ed769c45ec4a0fc530b842fffb6dbf487638e2c0ca3ad0fb094b0"
+      "sha256": "26ab3914b499ec7d84d73e21b9ba97328e20e5e8e4c05302ff9078ffc8641580"
     },
     "compose.yaml": {
-      "sha256": "bac1fb6f88fc571f668a3bc7f3d9f2b2387050f9c062f6576569ad3a8671c334"
+      "sha256": "c508d7d8cb1da3e2579ca6ea8ffb027b7cc700ab1c1e6994d9ff88c71b08008d"
     },
     "README.md": {
       "sha256": "3b8d070732dee2a502fcf57bc852b538ee568380371da4de5f32787ab3a830c9"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/homarr-labs/homarr@sha256:d2be161def9e13933e5a0aa85c7bf61e414ac4595645a97d6e29e9efda6b3356",
+      "reference": "ghcr.io/homarr-labs/homarr@sha256:8f697d0d94c04170708d2ea0aa42420ace43ad741639dcb325e232bc1c8bcabc",
       "repository": "ghcr.io/homarr-labs/homarr",
-      "tag": "v2.15.0",
+      "tag": "v2.16.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:0ea7b4fcefdb21c4fbaffcb8195f5644fbcd32123cc1558d4dd2ed11f9081883",
-      "appVersion": "2.15.0",
-      "imageCreated": "2026-11-28T16:51:05Z",
+      "platformDigest": "sha256:3ccdbdb82f50d5caae8e3322e72f942337c15ba3c13be74fe205d60d41468986",
+      "appVersion": "2.16.0",
+      "imageCreated": "2026-12-05T09:36:20Z",
       "source": "https://ghcr.io/homarr-labs/homarr"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-02",
+    "date": "2026-12-08",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.15.0"
+      "web": "2.16.0"
     },
     "notes": [
-      "Digest of web resolved 2026-12-02 via registry API (scripts/catalog-pin.mjs; ghcr.io/homarr-labs/homarr:v2.15.0); image config: ExposedPorts 7575/tcp, Volumes /appdata, User root.",
-      "Smoke run 2026-12-02T00:03:52.219Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 12 (2.14.0) healthy after 12 s, still healthy 60 s later; updated to revision 13 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 13 healthy after 6 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-08 via registry API (scripts/catalog-pin.mjs; ghcr.io/homarr-labs/homarr:v2.16.0); image config: ExposedPorts 7575/tcp, Volumes /appdata, User root.",
+      "Smoke run 2026-12-08T16:55:59.230Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 13 (2.15.0) healthy after 16 s, still healthy 60 s later; updated to revision 14 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 14 healthy after 16 s, still healthy 60 s later."
     ]
   },
   "assets": {
