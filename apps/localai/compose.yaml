@@ -1,6 +1,6 @@
 services:
   api:
-    image: localai/localai@sha256:c8556c4f7b6dd9b76e915d515ab5cfe5a765d8ea8fd3f0cf563f9c690b48a7f4 # tag: v4.12.1
+    image: localai/localai@sha256:a1d7e168f81f4da1ebaf065933c862b0a4377a16cfa5c3e8642c46cafea28a2c # tag: v5.2.0
     environment:
       MODELS_PATH: /models
       LOCALAI_BACKENDS_PATH: /backends

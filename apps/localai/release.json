@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "localai",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "76cc155c9bb3f0c79df89fc1c864ab1949bf7cbe809a5e94ae326520460b3370"
+      "sha256": "b7ecd7bf6d6c8a1bb1de46c0043ad652a3a3e66ba321818f146e01ac4cce1efb"
     },
     "compose.yaml": {
-      "sha256": "dc6daff5cd7dca4e9acecd8613b194f40d7d520974f96fe0eca32afe89cc4a10"
+      "sha256": "2edf6343aff99c09ea84a0aba245317e6fd0743d6ebf88cf6676e3462bdb46a1"
     },
     "README.md": {
       "sha256": "f7a1a11eefab07ba8f1a2a80ab1fae7baae30a29736c9a94d56383401aee7569"
@@ -17,29 +17,29 @@
   },
   "images": {
     "api": {
-      "reference": "localai/localai@sha256:c8556c4f7b6dd9b76e915d515ab5cfe5a765d8ea8fd3f0cf563f9c690b48a7f4",
+      "reference": "localai/localai@sha256:a1d7e168f81f4da1ebaf065933c862b0a4377a16cfa5c3e8642c46cafea28a2c",
       "repository": "localai/localai",
-      "tag": "v4.12.1",
+      "tag": "v5.2.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:ac48a6f50d9a7557df457c4abd886c0fd2eec74cc53265ecfce226393b6445f4",
-      "appVersion": "4.12.1",
-      "imageCreated": "2026-10-23T17:34:55Z",
+      "platformDigest": "sha256:5121d066508ffe38db341fc4cb1dfdcc4532264afbe3f8ead58b12087467c34c",
+      "appVersion": "5.2.0",
+      "imageCreated": "2026-12-05T09:43:10Z",
       "source": "https://hub.docker.com/r/localai/localai"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-30",
-    "node": "v24.22.1",
+    "date": "2026-12-08",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "api": "4.12.1"
+      "api": "5.2.0"
     },
     "notes": [
-      "Digest of api resolved 2026-10-30 via registry API (scripts/catalog-pin.mjs; localai/localai:v4.12.1); image config: ExposedPorts 8080/tcp, Volumes /backends,/configuration,/data,/models, User root.",
-      "Smoke run 2026-10-30T05:39:29.476Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (4.11.0) healthy after 5 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 3 healthy after 5 s, still healthy 60 s later."
+      "Digest of api resolved 2026-12-08 via registry API (scripts/catalog-pin.mjs; localai/localai:v5.2.0); image config: ExposedPorts 8080/tcp, Volumes /backends,/configuration,/data,/models, User root.",
+      "Smoke run 2026-12-08T17:02:50.306Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (4.12.1) healthy after 9 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 4 healthy after 7 s, still healthy 60 s later."
     ]
   },
   "assets": {
