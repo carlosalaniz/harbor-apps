@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "n8n",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "010209b4042011f76788e9c6a2edacb820863d58fdacafe98dcf3540e19783d9"
+      "sha256": "35060bfed59f41d8d78acf25c0d0bf0f59acb699a0f6001f951184075c019616"
     },
     "compose.yaml": {
-      "sha256": "9a437c1cb94ea8a86c50983de80afbebe40c681fa826e0cf2269b9cd6464cd48"
+      "sha256": "b8156625b8f3b9850da8fd8228cd2fc88dacd3408ecfeb1125abc5118e3bbc0b"
     },
     "README.md": {
       "sha256": "1f7c11c451cf693b0daa8128e8ca116794b2b5a356bd4d47becb9d2aa4528022"
@@ -17,41 +17,41 @@
   },
   "images": {
     "web": {
-      "reference": "n8nio/n8n@sha256:bf88c3783fc4b2a90a007bb99b04ad2f6a9627f41499baf72ca67559c51c7f4c",
+      "reference": "n8nio/n8n@sha256:711ef4abc9c40831af146ee4ee462761af299e24b204d05544f1f95acb325da2",
       "repository": "n8nio/n8n",
-      "tag": "2.45.3",
+      "tag": "3.5.4",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c2daf54ae1c879b752c37a39f3c59290d6ad19ff170162af0142b207b2cf3138",
-      "appVersion": "2.45.3",
-      "imageCreated": "2026-10-23T07:15:54Z",
+      "platformDigest": "sha256:2d478fc87a2b675685d9ac298f890b85c3f040358acb3ef881bae38d034ea15c",
+      "appVersion": "3.5.4",
+      "imageCreated": "2026-12-07T08:10:43Z",
       "source": "https://hub.docker.com/r/n8nio/n8n"
     },
     "postgres": {
-      "reference": "postgres@sha256:9e2cf6287f25c3151f4c9421ccce2b17f3e60061c111a29165e0d2cdd9ff0a97",
+      "reference": "postgres@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a",
       "repository": "postgres",
-      "tag": "16.15",
+      "tag": "16.16",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f9d1e581cde3e4c8bc696b07e6f7b7aea1d41014b33a52b27990762daae61beb",
-      "appVersion": "16.15",
-      "imageCreated": "2026-10-21T00:38:09Z",
+      "platformDigest": "sha256:e8a7960781a4aeb21928aa4565124f0e469bd27e0bcc4321d8b9102145312f84",
+      "appVersion": "16.16",
+      "imageCreated": "2026-11-24T04:30:55Z",
       "source": "https://hub.docker.com/_/postgres"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-26",
-    "node": "v24.21.0",
+    "date": "2026-12-09",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.45.3",
-      "postgres": "16.15"
+      "web": "3.5.4",
+      "postgres": "16.16"
     },
     "notes": [
-      "Digest of postgres resolved 2026-10-26 via registry API (scripts/catalog-pin.mjs; postgres:16.15); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of web resolved 2026-10-26 via registry API (scripts/catalog-pin.mjs; n8nio/n8n:2.45.3); image config: ExposedPorts 5678/tcp, Volumes none, User node.",
-      "Smoke run 2026-10-26T05:48:34.590Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (2.45.2) healthy after 17 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 19 s, still healthy 60 s later; fresh install of revision 8 healthy after 17 s, still healthy 60 s later."
+      "Digest of postgres resolved 2026-12-09 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of web resolved 2026-12-09 via registry API (scripts/catalog-pin.mjs; n8nio/n8n:3.5.4); image config: ExposedPorts 5678/tcp, Volumes none, User node.",
+      "Smoke run 2026-12-09T19:18:36.438Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (2.45.3) healthy after 20 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 24 s, still healthy 60 s later; fresh install of revision 9 healthy after 21 s, still healthy 60 s later."
     ]
   },
   "assets": {
