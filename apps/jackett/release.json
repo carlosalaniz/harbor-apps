@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "jackett",
-    "revision": "25"
+    "revision": "26"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1001a9c1143a4caaef516af998d6169fd06e7e62471c473e6618d6a42b572f6d"
+      "sha256": "7cb1bd103ed9699315d66cd3d9c78b11f4e31932e809b41bec723167e6dc7096"
     },
     "compose.yaml": {
-      "sha256": "f86b37cbad720b254997c1caefa33f3e5ffffb6028a56c90ae5864d900f9f4b5"
+      "sha256": "0eb6fcd24c654779f5c1acc1e63970c324a6dd1a053bc3420539e6abb3b470fc"
     },
     "README.md": {
       "sha256": "c3a6e7420380727548782b025fb11392c9fd15617ebaf5c120e92af92ad8fb0f"
@@ -17,29 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/jackett@sha256:6ff71f9c754a64190874851b726461b16e18b7680f237fd6eb9225a0622ec193",
+      "reference": "linuxserver/jackett@sha256:2e0841d5b0e46a6bcbb6f01274ec0cd6bba31bdda250bfd3db1cc330e9cd8ba5",
       "repository": "linuxserver/jackett",
-      "tag": "0.24.3078",
+      "tag": "0.25.109",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:56cfba71faeabbb7e3822c94f73cdcdfc0777fe523ba0b573a29cce5fc275b13",
-      "appVersion": "0.24.3078",
-      "imageCreated": "2026-11-17T14:53:10Z",
+      "platformDigest": "sha256:5c650ca9e48d12b40785769ab83fb18893328c10ec9f147f5b08c7ab733832c5",
+      "appVersion": "0.25.109",
+      "imageCreated": "2026-12-07T08:57:09Z",
       "source": "https://hub.docker.com/r/linuxserver/jackett"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-20",
+    "date": "2026-12-09",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "0.24.3078"
+      "server": "0.25.109"
     },
     "notes": [
-      "Digest of server resolved 2026-11-20 via registry API (scripts/catalog-pin.mjs; linuxserver/jackett:0.24.3078); image config: ExposedPorts 9117/tcp, Volumes /config, User root.",
-      "Smoke run 2026-11-20T14:20:22.142Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 24 (0.24.3073) healthy after 4 s, still healthy 60 s later; updated to revision 25 without a rollback, healthy after 8 s, still healthy 60 s later; fresh install of revision 25 healthy after 3 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-09 via registry API (scripts/catalog-pin.mjs; linuxserver/jackett:0.25.109); image config: ExposedPorts 9117/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-09T19:14:08.627Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 25 (0.24.3078) healthy after 6 s, still healthy 60 s later; updated to revision 26 without a rollback, healthy after 9 s, still healthy 60 s later; fresh install of revision 26 healthy after 5 s, still healthy 60 s later."
     ]
   },
   "assets": {
