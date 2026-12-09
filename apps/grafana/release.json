@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "grafana",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "9791adce390a195c0d6097b34cdbbb91d29fbb93b86ad437a2aa1927a2df2de5"
+      "sha256": "bb3d71ea3db0e87ce62d44d92979029f15d837eb29f7d3539960c1a87b466a68"
     },
     "compose.yaml": {
-      "sha256": "c2a06c10189275e62e9d78ba81ffce569043cc079b3f2eb0888024c208223d8d"
+      "sha256": "5881a9569f28e967e23264168fa20484413a80dfca65c0f9957e3d9bd223ef08"
     },
     "README.md": {
       "sha256": "d013aeb8c11920963ffb904cbb759fa0a66c367e374fe53351aac8a3309dfc7d"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "grafana/grafana@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101",
+      "reference": "grafana/grafana@sha256:0446304a3080a17bd1a795e37471547791d04ca3a72f40279013202e04a61e64",
       "repository": "grafana/grafana",
-      "tag": "13.3.2",
+      "tag": "13.3.3",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060",
-      "appVersion": "13.3.2",
-      "imageCreated": "2026-11-19T15:31:59Z",
+      "platformDigest": "sha256:2bffd29b5a58a36c1ad6018638ad6cc20c6f7f957e060c666b2d2ecea71888db",
+      "appVersion": "13.3.3",
+      "imageCreated": "2026-12-07T16:43:34Z",
       "source": "https://hub.docker.com/r/grafana/grafana"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-25",
+    "date": "2026-12-09",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "13.3.2"
+      "web": "13.3.3"
     },
     "notes": [
-      "Digest of web resolved 2026-11-25 via registry API (scripts/catalog-pin.mjs; grafana/grafana:13.3.2); image config: ExposedPorts 3000/tcp, Volumes none, User 472.",
-      "Smoke run 2026-11-25T15:48:26.150Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (13.3.1) healthy after 7 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 6 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-09 via registry API (scripts/catalog-pin.mjs; grafana/grafana:13.3.3); image config: ExposedPorts 3000/tcp, Volumes none, User 472.",
+      "Smoke run 2026-12-09T19:08:43.670Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (13.3.2) healthy after 6 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 7 healthy after 5 s, still healthy 60 s later."
     ]
   },
   "assets": {
