@@ -1,6 +1,6 @@
 services:
   app:
-    image: etherpad/etherpad@sha256:a6c5adbdf315beac5062e01059fd3021f2f790bfaf1669372a72bb300527b323 # tag: 3.3.22
+    image: etherpad/etherpad@sha256:6292d5a7a19d713eddfba62da999c901147653355606c2044622174f172d2bc8 # tag: 3.3.24
     environment:
       NODE_ENV: production
       CI: "true"
@@ -30,7 +30,7 @@ services:
     healthcheck:
       disable: true
   postgres:
-    image: postgres@sha256:e18480a22d6e48f4d816a6696769b1ec09ac73a824c5649e49c7d8b684913f3d # tag: 15-alpine
+    image: postgres@sha256:4d19eae3dfa404d597863062ea78fcf2874839e43ea13b5e04716d57aa081c2c # tag: 15-alpine
     environment:
       POSTGRES_DB: etherpad
       POSTGRES_PASSWORD: admin
