@@ -338,7 +338,7 @@
       "dir": "mqttx-web"
     },
     "mstream": {
-      "revision": "8",
+      "revision": "9",
       "dir": "mstream"
     },
     "myspeed": {
