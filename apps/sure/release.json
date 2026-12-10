@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "sure",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e7d96f9dd6b0a2c34bf789256028f3c4501573306f1c546eaff93c9e99b71659"
+      "sha256": "3fa272f81258b74eb5eca96da350929b898306dfb8691ea5f33748966485c0e0"
     },
     "compose.yaml": {
-      "sha256": "5b946b590644da3ec86c9c397d9adbbaf4bd19c0a9839913f293eee7c0d6a8e1"
+      "sha256": "df60be2f66b41e12dee8cbda3d79d131d9be7c7eb795948515e2ba63980112d0"
     },
     "README.md": {
       "sha256": "ede2cef5d65f945a10a7e1524edeb2bd9e7d570972cf0c486a1e6695c66ce4b1"
@@ -27,13 +27,13 @@
       "source": "https://hub.docker.com/_/postgres"
     },
     "redis": {
-      "reference": "redis@sha256:87c61606a75b9881ae72965b6c1e3a6d676294877cad108035812c34b06b7434",
+      "reference": "redis@sha256:1393c3a0ca1888254b6129002eec13320610ba7ca96932c8681d2ecf0cfd4740",
       "repository": "redis",
-      "tag": "8.12.1-alpine",
+      "tag": "8.12.2-alpine",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:cb0e32462c8623ecb76f888fce6042cba1266daf5daaae2d4dcff397f97af663",
-      "appVersion": "8.12.1-alpine",
-      "imageCreated": "2026-12-04T20:37:07Z",
+      "platformDigest": "sha256:784c64a831a6005c2f37c2a3442beb9713360aa91f4c8c89e85af2a0e8428c1d",
+      "appVersion": "8.12.2-alpine",
+      "imageCreated": "2026-12-08T18:21:30Z",
       "source": "https://hub.docker.com/_/redis"
     },
     "web": {
@@ -59,23 +59,23 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-07",
+    "date": "2026-12-10",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "db": "16.16",
-      "redis": "8.12.1-alpine",
+      "redis": "8.12.2-alpine",
       "web": "0.7.6-hotfix.2",
       "worker": "0.7.6-hotfix.2"
     },
     "notes": [
-      "Digest of db resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; redis:8.12.1-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Digest of web resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.6-hotfix.2); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
-      "Digest of worker resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.6-hotfix.2); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
-      "Smoke run 2026-12-07T17:15:00.318Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.7.6-hotfix.2) healthy after 16 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 15 s, still healthy 60 s later; fresh install of revision 5 healthy after 13 s, still healthy 60 s later."
+      "Digest of db resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; redis:8.12.2-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Digest of web resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.6-hotfix.2); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
+      "Digest of worker resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.6-hotfix.2); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
+      "Smoke run 2026-12-10T21:12:34.493Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (0.7.6-hotfix.2) healthy after 16 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 14 s, still healthy 60 s later; fresh install of revision 6 healthy after 13 s, still healthy 60 s later."
     ]
   },
   "assets": {
