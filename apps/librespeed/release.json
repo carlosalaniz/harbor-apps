@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "librespeed",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8f0fd77b456fa9a4e855212fcd1a1857e1092c7bdde79f7b7bd1ece052bc789b"
+      "sha256": "bfa2aa05031e9168499e4e9768d5c4bfa6db26a4b1603e319277d05c03334ad3"
     },
     "compose.yaml": {
-      "sha256": "787bca48f2e6e53f7dfdf7c9abd40e2cad7345ca43c4c5c02894df3a5cc7d0b8"
+      "sha256": "bb7602863a80d9c4547a8bbf100b6bf12616fb1b2005f56fb9874a6e74ec8262"
     },
     "README.md": {
       "sha256": "67e8bedf80d73a3f3f7f1bdcfa4dc7656199514d06c545ec9806c8cc00e53740"
@@ -17,28 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "ghcr.io/librespeed/speedtest@sha256:bc34bf69b6c102b23ab81b6e77beb7cce321fb0d3be33ec6e80edef3e9dd8bab",
+      "reference": "ghcr.io/librespeed/speedtest@sha256:2cf2125f6cf95578d627914d268260668a03e264e6a4bf7dd907f607ac3252c2",
       "repository": "ghcr.io/librespeed/speedtest",
-      "tag": "6.3.1",
+      "tag": "6.3.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c7ac7092ccbf793e9ed613818c501ad6052161c18a16a3fbaa9d5b765002a65d",
-      "appVersion": "6.3.1",
-      "imageCreated": "2026-10-21T22:08:03Z",
+      "platformDigest": "sha256:ba86fb80b262f8e41eb617aa4ccd62b323da6dd6dace203acd8240d7c3cc2fb7",
+      "appVersion": "6.3.2",
+      "imageCreated": "2026-12-07T19:45:16Z",
       "source": "https://ghcr.io/librespeed/speedtest"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-23",
-    "node": "v24.21.0",
+    "date": "2026-12-10",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "6.3.1"
+      "server": "6.3.2"
     },
     "notes": [
-      "Smoke run 2026-10-23T19:12:31.679Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (6.3.0) healthy after 1 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 3 healthy after 1 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; ghcr.io/librespeed/speedtest:6.3.2); image config: ExposedPorts 80/tcp,8080/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-10T21:03:58.924Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (6.3.1) healthy after 2 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 4 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
