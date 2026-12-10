@@ -1,7 +1,7 @@
 services:
   db:
     # PostgreSQL 15, the version upstream's own compose file runs
-    image: postgres@sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875 # tag: 15.20-alpine
+    image: postgres@sha256:4d19eae3dfa404d597863062ea78fcf2874839e43ea13b5e04716d57aa081c2c # tag: 15.20-alpine
     environment:
       POSTGRES_DB: "ghostfolio"
       POSTGRES_USER: "ghostfolio"
@@ -15,7 +15,7 @@ services:
       - {type: volume, source: db-data, target: /var/lib/postgresql/data}
   redis:
     # Cache and job queues only: nothing in it is real data, so it never persists
-    image: redis@sha256:87c61606a75b9881ae72965b6c1e3a6d676294877cad108035812c34b06b7434 # tag: 8.12.1-alpine
+    image: redis@sha256:1393c3a0ca1888254b6129002eec13320610ba7ca96932c8681d2ecf0cfd4740 # tag: 8.12.2-alpine
     command: [redis-server, --save, "", --appendonly, "no"]
     healthcheck:
       test: [CMD, redis-cli, ping]
