@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "yamtrack",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cba8371a7d3ec5c2106b9ee2e36f148c396a577c47a1224150d9bbe54e80f377"
+      "sha256": "b40e60252fb47edd3e6715e60a8a1cba3d44c9caaa33368963fc7f3a5995a7b9"
     },
     "compose.yaml": {
-      "sha256": "7684ce5d29d6f887cc20f1f87fa038963cc78dbda9d10ede655aeb9003bba51c"
+      "sha256": "68243d1b79b2bf27580760f538c69a812bb4d238bf5fbe7512d890f92ee1fd1c"
     },
     "README.md": {
       "sha256": "9756323142d141408ef1f7a20704e43f4032a57b14529527cc4c2425a4230f55"
@@ -27,31 +27,31 @@
       "source": "https://ghcr.io/fuzzygrim/yamtrack"
     },
     "redis": {
-      "reference": "redis@sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96",
+      "reference": "redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030",
       "repository": "redis",
-      "tag": "8.12.1",
+      "tag": "8.12.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:fb203e9d513a16f6ac069fe15b907afefd760ce513aaf7371171d148be0ebc82",
-      "appVersion": "8.12.1",
-      "imageCreated": "2026-12-04T20:34:38Z",
+      "platformDigest": "sha256:4c66dca3c1a2ef28c0f5967e7a12302740a331785af5d39450e02d024b234177",
+      "appVersion": "8.12.2",
+      "imageCreated": "2026-12-08T18:09:31Z",
       "source": "https://hub.docker.com/_/redis"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-07",
+    "date": "2026-12-11",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "web": "0.26.3",
-      "redis": "8.12.1"
+      "redis": "8.12.2"
     },
     "notes": [
-      "Digest of web resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; ghcr.io/fuzzygrim/yamtrack:0.26.3); image config: ExposedPorts 8000/tcp, Volumes none, User root.",
-      "Digest of redis resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; redis:8.12.1); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-07T17:21:13.071Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.26.3-patch.1) healthy after 22 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 17 s, still healthy 60 s later; fresh install of revision 5 healthy after 22 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; ghcr.io/fuzzygrim/yamtrack:0.26.3); image config: ExposedPorts 8000/tcp, Volumes none, User root.",
+      "Digest of redis resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; redis:8.12.2); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-11T22:15:42.202Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (0.26.3-patch.1) healthy after 18 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 15 s, still healthy 60 s later; fresh install of revision 6 healthy after 18 s, still healthy 60 s later."
     ]
   },
   "assets": {
