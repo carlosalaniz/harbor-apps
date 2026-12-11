@@ -5,8 +5,8 @@ metadata:
   name: code-server
   description: "Visual Studio Code in your browser, running on your own machine. It has its own files, a real Linux terminal and extensions, so you can write code, run programs and use coding agents such as Claude Code."
 release:
-  revision: "1"
-  version: 4.146.0
+  revision: "2"
+  version: "4.149.1"
   # 0.41.0 is the first Harbor that accepts an endpoint's `login` (decision 194)
   minHarbor: "0.41.0"
 deployment:
