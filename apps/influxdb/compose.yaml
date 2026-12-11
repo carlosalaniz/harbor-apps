@@ -7,7 +7,7 @@ services:
     volumes:
       - {type: volume, source: influxdb, target: "/var/lib/influxdb"}
   chronograf:
-    image: chronograf@sha256:c6312948e367e0c189cfbd0ac161fb9286755cb644fc796b74e16120efe91e44 # tag: 1.11.8
+    image: chronograf@sha256:4392c52304c40ea5256fb81a26292be0caee8d91439b93bcae935c03a18daa8a # tag: 1.11.9
     environment:
       INFLUXDB_URL: http://influxdb:8086
       INFLUXDB_USERNAME: admin

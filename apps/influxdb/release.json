@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "influxdb",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "333f4737e4e757b1b185dd2025281c68d3a374204dc4d8d120ad18107ded65b4"
+      "sha256": "c39aec6cd3fe9a84645501f7dd7a87d52f34b0c07a981fde5b4a9a7dcf407f70"
     },
     "compose.yaml": {
-      "sha256": "81088fb42be878944fd1d28097120d1fd8765afcf707bba34a77ad0dc65e2b6f"
+      "sha256": "d5657a164a1192abe0751b09d3cd4ecfa87a98514c65e112fafba7322b5312c6"
     },
     "README.md": {
       "sha256": "e273d58c226e93fc4bdb0896bc1eba25f3b6316a3b4ad011d243262970b148fd"
@@ -27,31 +27,31 @@
       "source": "https://hub.docker.com/_/influxdb"
     },
     "chronograf": {
-      "reference": "chronograf@sha256:c6312948e367e0c189cfbd0ac161fb9286755cb644fc796b74e16120efe91e44",
+      "reference": "chronograf@sha256:4392c52304c40ea5256fb81a26292be0caee8d91439b93bcae935c03a18daa8a",
       "repository": "chronograf",
-      "tag": "1.11.8",
+      "tag": "1.11.9",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:74b2bddf7cea9c6fb1d24800b0f631944e993b8f53f479dd3846d3abdfead5b5",
-      "appVersion": "1.11.8",
-      "imageCreated": "2026-11-26T01:18:51Z",
+      "platformDigest": "sha256:d6616b0087e9dc6beed389fd83d2140bc33684145a4d81b93d2d0875911dd8aa",
+      "appVersion": "1.11.9",
+      "imageCreated": "2026-12-09T19:44:33Z",
       "source": "https://hub.docker.com/_/chronograf"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-28",
+    "date": "2026-12-11",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "influxdb": "1.13.2",
-      "chronograf": "1.11.8"
+      "chronograf": "1.11.9"
     },
     "notes": [
-      "Digest of influxdb resolved 2026-11-28 via registry API (scripts/catalog-pin.mjs; influxdb:1.13.2); image config: ExposedPorts 8086/tcp, Volumes /var/lib/influxdb, User influxdb.",
-      "Digest of chronograf resolved 2026-11-28 via registry API (scripts/catalog-pin.mjs; chronograf:1.11.8); image config: ExposedPorts 8888/tcp, Volumes /var/lib/chronograf, User root.",
-      "Smoke run 2026-11-28T14:21:30.244Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (1.11.7) healthy after 2 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 6 healthy after 2 s, still healthy 60 s later."
+      "Digest of influxdb resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; influxdb:1.13.2); image config: ExposedPorts 8086/tcp, Volumes /var/lib/influxdb, User influxdb.",
+      "Digest of chronograf resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; chronograf:1.11.9); image config: ExposedPorts 8888/tcp, Volumes /var/lib/chronograf, User root.",
+      "Smoke run 2026-12-11T22:08:18.988Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (1.11.8) healthy after 2 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 7 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
