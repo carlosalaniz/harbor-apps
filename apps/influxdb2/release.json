@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "influxdb2",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bbf56c65554bfcf0fd3b112d00e360af973e3eb59fb6fa72c070c6651a6fb165"
+      "sha256": "2a90a055d7268d8a59cc2f811f1612bb98e7dec545afc5a1c393d0e0731fb68f"
     },
     "compose.yaml": {
-      "sha256": "301027e1e71c8ef5cc9681ccdc0a5a2824ff70682188b4445f10a0e2d2d9a5c9"
+      "sha256": "f531b8f7773c557126bad7552fa40742d262fdd7edcbd833987a51d12cc1900b"
     },
     "README.md": {
       "sha256": "3fc774f197fe9a241a55e69cdffbf2637247f1cb85aa81756437bfb414dce688"
@@ -17,29 +17,29 @@
   },
   "images": {
     "app": {
-      "reference": "influxdb@sha256:6df3d6c5b8530ed149ecdd66086d251f40295330aa0620ae0bfdbbf3ddab4fdc",
+      "reference": "influxdb@sha256:cc97594eb3ee5543f1d3a7cd86f77cb3e9eac03247d4f1ef4d9a150a65bcaf38",
       "repository": "influxdb",
-      "tag": "2.10.1-alpine",
+      "tag": "2.10.3-alpine",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:5fcd642b12df57820b7788e6e7c799bebd2dbbefa06cd13f7abbe85fb3a29fff",
-      "appVersion": "2.10.1-alpine",
-      "imageCreated": "2026-11-18T21:13:36Z",
+      "platformDigest": "sha256:3909a94bf3f243b0cd442f0bd716a702c453691f8e1232e47eb827c30c88dcae",
+      "appVersion": "2.10.3-alpine",
+      "imageCreated": "2026-12-08T21:04:48Z",
       "source": "https://hub.docker.com/_/influxdb"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-21",
+    "date": "2026-12-11",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "2.10.1-alpine"
+      "app": "2.10.3-alpine"
     },
     "notes": [
-      "Digest of app resolved 2026-11-21 via registry API (scripts/catalog-pin.mjs; influxdb:2.10.1-alpine); image config: ExposedPorts 8086/tcp, Volumes /etc/influxdb2,/var/lib/influxdb2, User root.",
-      "Smoke run 2026-11-21T13:44:08.317Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (2.9.1-patch.1) healthy after 1 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 3 healthy after 1 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; influxdb:2.10.3-alpine); image config: ExposedPorts 8086/tcp, Volumes /etc/influxdb2,/var/lib/influxdb2, User root.",
+      "Smoke run 2026-12-11T22:09:02.980Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2.10.1-patch.1) healthy after 4 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 4 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
