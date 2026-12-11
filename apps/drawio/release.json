@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "drawio",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "6b12000e5c634557f8332c800d9a48fbf7f397ef0b2379170c1aa33936481d7f"
+      "sha256": "57f8b2182f38118159c8898bb420f7051960cd7473009fcba942d9b23122a89f"
     },
     "compose.yaml": {
-      "sha256": "039ec87c96425069dcb035ddc003b949ec12abcdf0c7ed91e636c09656b178ec"
+      "sha256": "b4635b89b8ac3ee7b597f9825a44e78fc7662a75a180b73a129493b83866d44f"
     },
     "README.md": {
       "sha256": "529034f435d8178afc500bb9eaf2609090f0a38ab312746ed37b047e9e5203cf"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "jgraph/drawio@sha256:c1f97fa58e3340b4ef6be808b64cbd112aa1e433fcf8e6c66f32606fbb4efcc0",
+      "reference": "jgraph/drawio@sha256:5a022a7a46622e2affee26a7c3128b91dd380cd8b1b5934a94e3195f590a18ba",
       "repository": "jgraph/drawio",
-      "tag": "32.8.0",
+      "tag": "32.8.3",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:a6c51d5dd9a39e7f313d66aa35973790a7ae5923103937177a9ba789866c0235",
-      "appVersion": "32.8.0",
-      "imageCreated": "2026-12-02T20:43:00Z",
+      "platformDigest": "sha256:844da56f993bb5a13fdf081c42469c80084325d95ff8c3ccd125d4d52a127a5e",
+      "appVersion": "32.8.3",
+      "imageCreated": "2026-12-09T16:33:45Z",
       "source": "https://hub.docker.com/r/jgraph/drawio"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-05",
+    "date": "2026-12-11",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "32.8.0"
+      "web": "32.8.3"
     },
     "notes": [
-      "Digest of web resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; jgraph/drawio:32.8.0); image config: ExposedPorts 8080/tcp,8443/tcp, Volumes none, User tomcat.",
-      "Smoke run 2026-12-05T14:39:20.200Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (32.7.10) healthy after 4 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 9 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; jgraph/drawio:32.8.3); image config: ExposedPorts 8080/tcp,8443/tcp, Volumes none, User tomcat.",
+      "Smoke run 2026-12-11T22:08:53.517Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (32.8.0) healthy after 8 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 10 healthy after 6 s, still healthy 60 s later."
     ]
   },
   "assets": {

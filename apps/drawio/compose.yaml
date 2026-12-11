@@ -7,6 +7,6 @@ services:
     # address, manifest configuration) for the links and HTML files the editor writes out. With the other
     # DRAWIO_* variables unset, the cloud storage integrations, server-side export and the proxy stay off.
     # No volume: nothing is stored here.
-    image: jgraph/drawio@sha256:c1f97fa58e3340b4ef6be808b64cbd112aa1e433fcf8e6c66f32606fbb4efcc0 # tag: 32.8.0
+    image: jgraph/drawio@sha256:5a022a7a46622e2affee26a7c3128b91dd380cd8b1b5934a94e3195f590a18ba # tag: 32.8.3
     environment:
       DRAWIO_SERVER_URL: "/"
