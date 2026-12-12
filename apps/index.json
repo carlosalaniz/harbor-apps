@@ -590,7 +590,7 @@
       "dir": "vert"
     },
     "virtual-machine": {
-      "revision": "1",
+      "revision": "2",
       "dir": "virtual-machine",
       "minHarbor": "0.53.0"
     },

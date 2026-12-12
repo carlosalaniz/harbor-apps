@@ -27,4 +27,8 @@ services inside the machine.
 **Access.** The page is the machine's screen and keyboard, so Harbor's app login is always on. The password is shown
 once at install; the app page shows it again.
 
+**Clipboard.** Open the viewer's side menu → **Clipboard**. Text you copy in the machine shows up there; text you put
+there can be pasted in the machine. The machine needs `spice-vdagent` running (Kali: `sudo apt install spice-vdagent`
+if it is missing, then sign out and in).
+
 **Several machines.** Install the app again for a second machine; each copy has its own disk and settings.

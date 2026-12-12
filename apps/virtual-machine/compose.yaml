@@ -8,6 +8,9 @@ services:
       NETWORK: user
       # start from the downloaded system disk, not the empty extra disk (the image's default puts it last)
       BOOT_INDEX: "1"
+      # shared clipboard: QEMU's own clipboard agent on a virtio port the guest's spice-vdagent talks to; QEMU bridges
+      # it to the VNC clipboard, which the viewer's clipboard panel reads and writes
+      ARGUMENTS: "-chardev qemu-vdagent,id=vdagent0,name=vdagent,clipboard=on -device virtio-serial-pci,id=vdserial0 -device virtserialport,bus=vdserial0.0,chardev=vdagent0,name=com.redhat.spice.0"
     volumes:
       - {type: volume, source: storage, target: /storage}
 volumes:
