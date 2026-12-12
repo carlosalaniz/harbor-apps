@@ -1,6 +1,6 @@
 services:
   code:
-    image: codercom/code-server@sha256:1f1b0f56afa94fff5296af7e691b8590be72642c0723f9a9c4315c2906628baa # tag: 4.149.1
+    image: codercom/code-server@sha256:7d9dc40e24bc3629179e3faf6902b3878b2947897e1c0ffa57e4f9b4fe201ceb # tag: 4.150.0
     # added to the image's ENTRYPOINT (--bind-addr 0.0.0.0:8080 .). Harbor's login guards the only way in, and Harbor
     # brings new versions, so code-server's own password and update notice are off.
     command: [--auth, none, --disable-update-check, --disable-telemetry]
