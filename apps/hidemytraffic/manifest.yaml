@@ -3,10 +3,10 @@ kind: Application
 metadata:
   id: hidemytraffic
   name: HideMyTraffic
-  description: "Send chosen traffic through Proton VPN or Mullvad, or through the VPN and then Tor. A kill switch keeps it off the clear net. Gives you an OpenAI-compatible router, an HTTP proxy, and a browser extension for private windows."
+  description: "Sign in to Mullvad and Proton VPN and run both side by side, with Tor on top when you want it. Rules pick the path per site, failover covers a VPN that drops, a kill switch blocks the clear net. Includes an AI API router, an HTTP proxy and a browser extension."
 release:
   revision: "1"
-  version: "0.1.0"
+  version: "0.2.0"
   # settings (decision 180); the tun and net-admin permissions are older (0.29.0, decision 163)
   minHarbor: "0.34.0"
 deployment:
@@ -36,7 +36,7 @@ ui:
   primaryEndpoint: web
 setup:
   endpoint: web
-  instructions: "Open HideMyTraffic and choose its password. Then paste a WireGuard file from Proton VPN or Mullvad under VPN, and press Use this VPN."
+  instructions: "Open HideMyTraffic and choose its password. Then, under VPNs, sign in to Mullvad (account number) or Proton VPN (email and password), and pick a server."
 settings:
   - id: kill-switch
     label: Kill switch
@@ -48,14 +48,14 @@ settings:
 storage:
   - id: data
     composeVolume: data
-    purpose: "WireGuard files, rules, routes, the console password and Tor's state"
+    purpose: "VPN sign-ins and keys, rules, routes, the console password and Tor's state"
     retention: retain
 presentation:
-  tagline: "VPN, then Tor, with a kill switch"
+  tagline: "Mullvad and Proton side by side, Tor on top"
   sizeHint: "About 120 MB"
   category: security
   icon: icon.svg
   developer: "Harbor"
   website: https://github.com/carlosalaniz/harbor/tree/main/images/hidemytraffic
   source: https://github.com/carlosalaniz/harbor/tree/main/images/hidemytraffic
-  releaseNotes: "First release: Proton VPN and Mullvad over WireGuard, Tor as the second hop, a kill switch on by default, rules per host, an OpenAI-compatible router, an HTTP proxy, and a browser extension for private windows."
+  releaseNotes: "First release: sign in to Mullvad and Proton VPN and pick servers from a list; both run side by side with failover; Tor as the second hop by rule; a kill switch on by default; an OpenAI-compatible router, an HTTP proxy, and a browser extension for private windows. Proton sign-in uses Proton's non-public API, so a pasted WireGuard file stays as the fallback."
