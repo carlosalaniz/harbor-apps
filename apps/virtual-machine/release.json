@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "id": "virtual-machine",
+    "revision": "1"
+  },
+  "files": {
+    "manifest.yaml": {
+      "sha256": "e05e25f2ddc31aa88d7fdd1e3f3ef80d6d8381afaaeeaaae8a0bbea112057d5a"
+    },
+    "compose.yaml": {
+      "sha256": "880d58963d898b75e33ffda360b53fdec050ef718ed5ee24d40b912c12c53ac7"
+    },
+    "README.md": {
+      "sha256": "68e90fe2e05a39e08a65770054e1748997c9832981d9cff785a19b6b66aebe41"
+    }
+  },
+  "images": {
+    "vm": {
+      "reference": "qemux/qemu@sha256:e7f6fda52503a546fd649670ba46e4bc23dc6dcef275bc3fac48877fbbc430df",
+      "repository": "qemux/qemu",
+      "tag": "7.50",
+      "platform": "linux/amd64",
+      "platformDigest": "sha256:1a2442ff34d4676e921597d4905c6e72924e19d90f16980725f8a344998f0358",
+      "appVersion": "7.50",
+      "imageCreated": "2026-09-08T04:34:48Z",
+      "source": "https://hub.docker.com/r/qemux/qemu"
+    }
+  },
+  "qualification": {
+    "status": "pending",
+    "date": "2026-12-12",
+    "notes": [
+      "Digest of vm resolved 2026-12-12 via registry API (scripts/catalog-pin.mjs; qemux/qemu:7.50); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root."
+    ]
+  },
+  "assets": {
+    "icon.svg": {
+      "sha256": "3cdf001329bc3d8d825c6a7e4f76c1f5c03328f853447277089adfcc3a8ade52"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+services:
+  vm:
+    image: qemux/qemu@sha256:e7f6fda52503a546fd649670ba46e4bc23dc6dcef275bc3fac48877fbbc430df # tag: 7.50
+    environment:
+      # Only the browser viewer on 8006; no raw VNC port (Harbor publishes endpoints itself).
+      DISPLAY: web
+      # user-mode networking (passt): the guest reaches the internet without NET_ADMIN or /dev/net/tun
+      NETWORK: user
+      # start from the downloaded system disk, not the empty extra disk (the image's default puts it last)
+      BOOT_INDEX: "1"
+    volumes:
+      - {type: volume, source: storage, target: /storage}
+volumes:
+  storage: {}

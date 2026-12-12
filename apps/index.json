@@ -589,6 +589,11 @@
       "revision": "2",
       "dir": "vert"
     },
+    "virtual-machine": {
+      "revision": "1",
+      "dir": "virtual-machine",
+      "minHarbor": "0.53.0"
+    },
     "waha": {
       "revision": "4",
       "dir": "waha"

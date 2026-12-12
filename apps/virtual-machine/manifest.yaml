@@ -1,0 +1,89 @@
+apiVersion: harbor/v1alpha1
+kind: Application
+metadata:
+  id: virtual-machine
+  name: Virtual Machine
+  description: A full computer inside Harbor. Pick an operating system, then use its desktop in your browser (QEMU with hardware acceleration).
+release:
+  revision: "1"
+  version: "7.50"
+  # the kvm permission (Harbor decision 223)
+  minHarbor: "0.53.0"
+deployment:
+  compose: compose.yaml
+  # one copy per virtual machine: install it again for a second one
+  multiInstance: true
+  services:
+    vm: application
+endpoints:
+  web:
+    service: vm
+    containerPort: 8006
+    scheme: http
+    exposure: direct
+    browserContext: ordinary
+    # The viewer is the machine's screen and keyboard, with no login of its own.
+    login: required
+permissions:
+  # /dev/kvm only. The guest's network is user-mode (passt, NETWORK=user in compose.yaml), which needs no
+  # NET_ADMIN or /dev/net/tun; QEMU's NAT mode failed on Ubuntu 24.04 anyway (no iptables comment match).
+  vm: [kvm]
+health:
+  endpoint: web
+  # the viewer answers while the system image downloads, before the machine boots
+  path: /
+  expectedStatus: [200]
+  timeoutSeconds: 5
+  deadlineSeconds: 300
+ui:
+  primaryEndpoint: web
+storage:
+  - id: storage
+    composeVolume: storage
+    purpose: "The machine's disk, firmware settings and downloaded system image at /storage. Back this up."
+    retention: retain
+settings:
+  - id: os
+    label: Operating system
+    help: Downloaded on first start, already installed. Pick it at install; to run another system, install the app again.
+    type: choice
+    # Kali's ready-made QEMU disk (installed, boots in about 30 s; login kali/kali). Versioned file name: raise it with
+    # each Kali release (a new install gets it; an existing machine updates itself with apt).
+    default: https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-qemu-amd64.7z
+    choices:
+      - {value: "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-qemu-amd64.7z", label: Kali Linux 2026.3}
+    bindings:
+      - {service: vm, environment: BOOT}
+  - id: memory
+    label: Memory (GB)
+    help: Memory the machine gets while it runs. Leave enough for Harbor and your other apps.
+    type: integer
+    default: 4
+    min: 1
+    max: 64
+    bindings:
+      - {service: vm, environment: RAM_SIZE, template: "{{value}}G"}
+  - id: cpu-cores
+    label: Processor cores
+    type: integer
+    default: 2
+    min: 1
+    max: 32
+    bindings:
+      - {service: vm, environment: CPU_CORES}
+  - id: disk-size
+    label: Extra disk (GB)
+    help: An empty second disk inside the machine, for more space. It only takes the space the machine writes. It can grow later; it never shrinks.
+    type: integer
+    default: 64
+    min: 16
+    max: 2048
+    bindings:
+      - {service: vm, environment: DISK_SIZE, template: "{{value}}G"}
+presentation:
+  icon: icon.svg
+  tagline: Run a full operating system in your browser, starting with Kali Linux
+  category: developer
+  developer: QEMU in Docker (qemus)
+  website: https://github.com/qemus/qemu
+  source: https://github.com/qemus/qemu
