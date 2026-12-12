@@ -5,8 +5,8 @@ metadata:
   name: Baikal
   description: Baïkal is a Calendar+Contacts server
 release:
-  revision: "5"
-  version: "0.13.0-r4-nginx"
+  revision: "6"
+  version: "0.13.1-r1-nginx"
 deployment:
   compose: compose.yaml
   multiInstance: true

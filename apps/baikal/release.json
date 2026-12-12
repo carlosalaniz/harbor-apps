@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "baikal",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "5315b4da0788f739e9dd569b4900b50cabef2a18bff8fbbfadf0249f0a16d2b3"
+      "sha256": "205e14672f396b108003c8f1a0aad1cb3b88191719853e6e99aef99ff78aa065"
     },
     "compose.yaml": {
-      "sha256": "d16fed6f7f381d80fcaaff95b170862a7b089d8a662ae20f86b16617dfabef12"
+      "sha256": "3f6ffe13f6f719c9c93a26b8de13c716c13065aa44c8d7a5f4bccc1f72d651b4"
     },
     "README.md": {
       "sha256": "f0c02a74d89e9bb9ef06d1dc52580e22e7a19846c52bb1446d58b16b37a770f9"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/aalmenar/baikal@sha256:a059a19e532d4cee63435cced5f084837b0732f802456151013d417ea1683498",
+      "reference": "ghcr.io/aalmenar/baikal@sha256:4ff2a359071566ae54966ba72ca45da792c6cb8bc73121f584d2118f1de0210d",
       "repository": "ghcr.io/aalmenar/baikal",
-      "tag": "0.13.0-r4-nginx",
+      "tag": "0.13.1-r1-nginx",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:dd0f73ab884449984f50f09f2a1ce73dd819ab8c7844076710db5b37af958169",
-      "appVersion": "0.13.0-r4-nginx",
-      "imageCreated": "2026-11-19T20:01:51Z",
+      "platformDigest": "sha256:8460debac8c2f8bfb1b4db1359e1f54c2bcedbb6f44342696d0a76fd65d9c2c2",
+      "appVersion": "0.13.1-r1-nginx",
+      "imageCreated": "2026-12-10T18:58:42Z",
       "source": "https://ghcr.io/aalmenar/baikal"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-22",
+    "date": "2026-12-12",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.13.0-r4-nginx"
+      "web": "0.13.1-r1-nginx"
     },
     "notes": [
-      "Digest of web resolved 2026-11-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/aalmenar/baikal:0.13.0-r4-nginx); image config: ExposedPorts 80/tcp, Volumes /var/www/baikal/Specific,/var/www/baikal/config, User root.",
-      "Smoke run 2026-11-22T13:29:33.400Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.13.0-r3-nginx) healthy after 4 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 5 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-12 via registry API (scripts/catalog-pin.mjs; ghcr.io/aalmenar/baikal:0.13.1-r1-nginx); image config: ExposedPorts 80/tcp, Volumes /var/www/baikal/Specific,/var/www/baikal/config, User root.",
+      "Smoke run 2026-12-12T20:55:01.361Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (0.13.0-r4-nginx) healthy after 2 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 6 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
