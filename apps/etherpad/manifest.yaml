@@ -9,8 +9,8 @@ provisionedCredentials:
   passwordEnv: ADMIN_PASSWORD
   username: admin
 release:
-  revision: "16"
-  version: "3.3.24"
+  revision: "17"
+  version: "3.3.25"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml
