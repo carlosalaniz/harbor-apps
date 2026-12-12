@@ -198,7 +198,7 @@
       "dir": "gitea-mirror"
     },
     "grafana": {
-      "revision": "7",
+      "revision": "8",
       "dir": "grafana"
     },
     "grocy": {
