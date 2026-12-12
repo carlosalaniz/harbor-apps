@@ -86,7 +86,7 @@
       "dir": "code-server"
     },
     "comfyui": {
-      "revision": "7",
+      "revision": "8",
       "dir": "comfyui"
     },
     "convertx": {
