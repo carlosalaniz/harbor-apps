@@ -1,0 +1,10 @@
+services:
+  app:
+    image: ghcr.io/carlosalaniz/harbor-hidemytraffic:0.1.0
+    environment:
+      PORT: "8080"
+      DATA_DIR: /data
+    volumes:
+      - {type: volume, source: data, target: /data}
+volumes:
+  data: {}

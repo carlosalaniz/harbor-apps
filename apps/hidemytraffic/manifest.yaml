@@ -1,0 +1,61 @@
+apiVersion: harbor/v1alpha1
+kind: Application
+metadata:
+  id: hidemytraffic
+  name: HideMyTraffic
+  description: "Send chosen traffic through Proton VPN or Mullvad, or through the VPN and then Tor. A kill switch keeps it off the clear net. Gives you an OpenAI-compatible router, an HTTP proxy, and a browser extension for private windows."
+release:
+  revision: "1"
+  version: "0.1.0"
+  # settings (decision 180); the tun and net-admin permissions are older (0.29.0, decision 163)
+  minHarbor: "0.34.0"
+deployment:
+  compose: compose.yaml
+  multiInstance: false
+  services:
+    app: application
+endpoints:
+  web:
+    service: app
+    containerPort: 8080
+    scheme: http
+    exposure: direct
+    browserContext: ordinary
+# The app runs its own WireGuard client (kernel, or wireguard-go on /dev/net/tun) and its own nftables
+# kill switch, inside its own network namespace. It never touches the host's network.
+permissions:
+  app: [net-admin, tun]
+health:
+  endpoint: web
+  # answers before any VPN or password is set
+  path: /healthz
+  expectedStatus: [200]
+  timeoutSeconds: 5
+  deadlineSeconds: 60
+ui:
+  primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open HideMyTraffic and choose its password. Then paste a WireGuard file from Proton VPN or Mullvad under VPN, and press Use this VPN."
+settings:
+  - id: kill-switch
+    label: Kill switch
+    help: "On: nothing leaves the app except through the VPN, and the Direct path is refused. Off: rules may send traffic direct. Changing it restarts the app."
+    type: boolean
+    default: true
+    bindings:
+      - {service: app, environment: KILL_SWITCH}
+storage:
+  - id: data
+    composeVolume: data
+    purpose: "WireGuard files, rules, routes, the console password and Tor's state"
+    retention: retain
+presentation:
+  tagline: "VPN, then Tor, with a kill switch"
+  sizeHint: "About 120 MB"
+  category: security
+  icon: icon.svg
+  developer: "Harbor"
+  website: https://github.com/carlosalaniz/harbor/tree/main/images/hidemytraffic
+  source: https://github.com/carlosalaniz/harbor/tree/main/images/hidemytraffic
+  releaseNotes: "First release: Proton VPN and Mullvad over WireGuard, Tor as the second hop, a kill switch on by default, rules per host, an OpenAI-compatible router, an HTTP proxy, and a browser extension for private windows."
