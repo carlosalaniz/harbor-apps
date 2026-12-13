@@ -5,8 +5,8 @@ metadata:
   name: MeTube
   description: Self-hosted video downloader for YouTube and other sites (web UI for yt-dlp)
 release:
-  revision: "16"
-  version: "2026.12.08"
+  revision: "17"
+  version: "2026.12.11"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml
