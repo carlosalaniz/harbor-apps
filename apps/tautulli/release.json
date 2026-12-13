@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "tautulli",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cfaa95e9e133f762a474126d3910175c2f7365d466685ec235b2d66da26c6042"
+      "sha256": "0355b47baa4ebfd6ab6c8e13109891c4913527bdb778b07950c5c87a6fab1d49"
     },
     "compose.yaml": {
-      "sha256": "2adf2abaf2a8ca0ce9b39c101d4e477fd327db5c92c2037a02712f96ac85cb5b"
+      "sha256": "8a1f3fb140485766fd9f753236b0a01ec167a67ac674910e8ab59757fb2a6c75"
     },
     "README.md": {
       "sha256": "9da6cdc42c7b48c5efd8d658a8e6b358ff138754f4a04c99c31e7843e6d84332"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "linuxserver/tautulli@sha256:5e8f80cc18f03c606a3567c8a9b37d80812ed8017d2e2f8ff2e2a91b54a3aef1",
+      "reference": "linuxserver/tautulli@sha256:6f2fff64e6c5f826893d705c0e68099dd0afa3ece9d60f20e1d39ac26beecff6",
       "repository": "linuxserver/tautulli",
-      "tag": "2.19.1",
+      "tag": "2.19.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:7183f2705ac34aa5c4eb603f2ec56decc39d7ef5817261d0d6bac5a9a51e17aa",
-      "appVersion": "2.19.1",
-      "imageCreated": "2026-11-10T23:40:02Z",
+      "platformDigest": "sha256:455007055ccdda5534599cafaa93e89a4aa70ebad905eff89509bba392274db9",
+      "appVersion": "2.19.2",
+      "imageCreated": "2026-12-11T12:09:37Z",
       "source": "https://hub.docker.com/r/linuxserver/tautulli"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-17",
-    "node": "v24.22.2",
+    "date": "2026-12-13",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.19.1"
+      "web": "2.19.2"
     },
     "notes": [
-      "Digest of web resolved 2026-11-17 via registry API (scripts/catalog-pin.mjs; linuxserver/tautulli:2.19.1); image config: ExposedPorts 8181/tcp, Volumes /config, User root.",
-      "Smoke run 2026-11-17T14:39:45.746Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (2.18.2) healthy after 7 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 9 s, still healthy 60 s later; fresh install of revision 3 healthy after 5 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; linuxserver/tautulli:2.19.2); image config: ExposedPorts 8181/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-13T20:04:52.526Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2.19.1) healthy after 3 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 4 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {

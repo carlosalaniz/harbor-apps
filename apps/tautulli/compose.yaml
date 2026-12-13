@@ -1,6 +1,6 @@
 services:
   web:
-    image: linuxserver/tautulli@sha256:5e8f80cc18f03c606a3567c8a9b37d80812ed8017d2e2f8ff2e2a91b54a3aef1 # tag: 2.19.1
+    image: linuxserver/tautulli@sha256:6f2fff64e6c5f826893d705c0e68099dd0afa3ece9d60f20e1d39ac26beecff6 # tag: 2.19.2
     environment:
       PUID: "1000"
       PGID: "1000"
