@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "sure",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "3fa272f81258b74eb5eca96da350929b898306dfb8691ea5f33748966485c0e0"
+      "sha256": "36ddcf005e36d59416e5e82eeea36417abac7bd129cc1c2f71d831043f57d8f8"
     },
     "compose.yaml": {
-      "sha256": "df60be2f66b41e12dee8cbda3d79d131d9be7c7eb795948515e2ba63980112d0"
+      "sha256": "e95358ef2d7596c99def665fa448d8fff031761f1893c5c71ac304b76ffeae1f"
     },
     "README.md": {
       "sha256": "ede2cef5d65f945a10a7e1524edeb2bd9e7d570972cf0c486a1e6695c66ce4b1"
@@ -27,7 +27,7 @@
       "source": "https://hub.docker.com/_/postgres"
     },
     "redis": {
-      "reference": "redis@sha256:1393c3a0ca1888254b6129002eec13320610ba7ca96932c8681d2ecf0cfd4740",
+      "reference": "redis@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2",
       "repository": "redis",
       "tag": "8.12.2-alpine",
       "platform": "linux/amd64",
@@ -37,29 +37,29 @@
       "source": "https://hub.docker.com/_/redis"
     },
     "web": {
-      "reference": "ghcr.io/we-promise/sure@sha256:08f4fb26cedd0e5743792178ee744c1ea8b3ccd8cd9da1941ffc3ba7ef16ae6c",
+      "reference": "ghcr.io/we-promise/sure@sha256:e0b7770bfcbeb6ea02a9508bd53b12ee20822c1c43111c7e73a204210ab99d67",
       "repository": "ghcr.io/we-promise/sure",
-      "tag": "0.7.6-hotfix.2",
+      "tag": "0.7.7-hotfix.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:3775fff2aadecf1d919165250cfe41c930d6ad2b6815284d7fb8f10ce75ec439",
-      "appVersion": "0.7.6-hotfix.2",
-      "imageCreated": "2026-11-21T03:37:09Z",
+      "platformDigest": "sha256:cb5923f0f2a0dedf3e5d39d370203a61ce136cfdad98b7decba39c87dfae0e93",
+      "appVersion": "0.7.7-hotfix.1",
+      "imageCreated": "2026-12-10T02:39:37Z",
       "source": "https://ghcr.io/we-promise/sure"
     },
     "worker": {
-      "reference": "ghcr.io/we-promise/sure@sha256:08f4fb26cedd0e5743792178ee744c1ea8b3ccd8cd9da1941ffc3ba7ef16ae6c",
+      "reference": "ghcr.io/we-promise/sure@sha256:e0b7770bfcbeb6ea02a9508bd53b12ee20822c1c43111c7e73a204210ab99d67",
       "repository": "ghcr.io/we-promise/sure",
-      "tag": "0.7.6-hotfix.2",
+      "tag": "0.7.7-hotfix.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:3775fff2aadecf1d919165250cfe41c930d6ad2b6815284d7fb8f10ce75ec439",
-      "appVersion": "0.7.6-hotfix.2",
-      "imageCreated": "2026-11-21T03:37:09Z",
+      "platformDigest": "sha256:cb5923f0f2a0dedf3e5d39d370203a61ce136cfdad98b7decba39c87dfae0e93",
+      "appVersion": "0.7.7-hotfix.1",
+      "imageCreated": "2026-12-10T02:39:37Z",
       "source": "https://ghcr.io/we-promise/sure"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-10",
+    "date": "2026-12-13",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -67,15 +67,15 @@
     "appVersions": {
       "db": "16.16",
       "redis": "8.12.2-alpine",
-      "web": "0.7.6-hotfix.2",
-      "worker": "0.7.6-hotfix.2"
+      "web": "0.7.7-hotfix.1",
+      "worker": "0.7.7-hotfix.1"
     },
     "notes": [
-      "Digest of db resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; redis:8.12.2-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Digest of web resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.6-hotfix.2); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
-      "Digest of worker resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.6-hotfix.2); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
-      "Smoke run 2026-12-10T21:12:34.493Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (0.7.6-hotfix.2) healthy after 16 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 14 s, still healthy 60 s later; fresh install of revision 6 healthy after 13 s, still healthy 60 s later."
+      "Digest of db resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; redis:8.12.2-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Digest of web resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.7-hotfix.1); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
+      "Digest of worker resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; ghcr.io/we-promise/sure:0.7.7-hotfix.1); image config: ExposedPorts 3000/tcp, Volumes none, User 1000:1000.",
+      "Smoke run 2026-12-13T20:12:04.736Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (0.7.6-hotfix.2) healthy after 18 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 17 s, still healthy 60 s later; fresh install of revision 7 healthy after 15 s, still healthy 60 s later."
     ]
   },
   "assets": {
