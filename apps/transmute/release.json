@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "transmute",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "021567e941bb5735f2080fdd166076698ec161655f1a17f6f624f5ce3ede36e1"
+      "sha256": "edd254c3cee33dcad161b44a2335f912097a082f726c096d592123de4713ee89"
     },
     "compose.yaml": {
-      "sha256": "b3ccba9914d9685f20e7bfbb7b707792f60cddf7438da05a60ba6f0f8866044b"
+      "sha256": "14629c20eb02febbe8556074aa47830102583a2f606534d9a969cab806b1ce47"
     },
     "README.md": {
       "sha256": "c7064c2ebd8109756c6ab10269f925e2a7d5fb4d38d606812fa5d17a7d66c9eb"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/transmute-app/transmute@sha256:c1d6be40c46de126c61092b30f632d049565e0cd418cbe9ade39895d7120eab8",
+      "reference": "ghcr.io/transmute-app/transmute@sha256:81700702ae1be1ac8c88a1d6f2bf07b2da2ed7a7820f0461b2726d124fb14eeb",
       "repository": "ghcr.io/transmute-app/transmute",
-      "tag": "2.2.1",
+      "tag": "2.4.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:929471bd0537a04f82283894dcaa167917e93810670167df9179811c9c29ef72",
-      "appVersion": "2.2.1",
-      "imageCreated": "2026-12-04T03:56:00Z",
+      "platformDigest": "sha256:cfc7e35e1fc33ba3aa1229169840abeebe3f0e7886314248e5fe1aaa347e730b",
+      "appVersion": "2.4.0",
+      "imageCreated": "2026-12-12T19:22:08Z",
       "source": "https://ghcr.io/transmute-app/transmute"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-06",
+    "date": "2026-12-14",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.2.1"
+      "web": "2.4.0"
     },
     "notes": [
-      "Digest of web resolved 2026-12-06 via registry API (scripts/catalog-pin.mjs; ghcr.io/transmute-app/transmute:2.2.1); image config: ExposedPorts 3313/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-06T14:37:16.757Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2.2.0) healthy after 9 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 23 s, still healthy 60 s later; fresh install of revision 4 healthy after 8 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-14 via registry API (scripts/catalog-pin.mjs; ghcr.io/transmute-app/transmute:2.4.0); image config: ExposedPorts 3313/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-14T23:04:03.989Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (2.2.1) healthy after 10 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 23 s, still healthy 60 s later; fresh install of revision 5 healthy after 7 s, still healthy 60 s later."
     ]
   },
   "assets": {
