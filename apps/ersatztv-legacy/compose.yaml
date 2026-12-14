@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/ersatztv/legacy@sha256:354d096f31f81df964e38125a3dcd918ea946916f2742623ed9b2b9501f13aae # tag: v26.15.0
+    image: ghcr.io/ersatztv/legacy@sha256:6e998cc23a343ae51c79310901f08b87b87dc92bb499331ddc2820530a6b575f # tag: v26.16.0
     volumes:
       - {type: volume, source: config, target: "/config"}
       - {type: volume, source: transcode, target: "/transcode"}
