@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "mstream",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c8931451469ad0589ec734eb94cb3b25a9897496b2c41eb8c20581094950235b"
+      "sha256": "b1b61723be9a06154631cc51022651cfc641af74692816aef8026653dd755d7d"
     },
     "compose.yaml": {
-      "sha256": "219949b4434746c22e524e76180c752b4dffc242ed13cb521763e9f8e916dbb5"
+      "sha256": "1848b0469de93fbd41757aae1cbd49daa82718da71921507b6a14bb41c603b05"
     },
     "README.md": {
       "sha256": "4cffa0ef442fd86524b5401761ad61ae73c1bff444e1e87573c1b6042f7ffc78"
@@ -17,29 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/mstream@sha256:a253d65b04254f897d36965aac7971e38a4d380e320d329b3ccded5573048ce3",
+      "reference": "linuxserver/mstream@sha256:fdf6c61c9f89593827f802c8ded8e53483363893c731a4f71974c7d8d4f6efe5",
       "repository": "linuxserver/mstream",
-      "tag": "6.35.1",
+      "tag": "6.36.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:141a2460c3538de084103bafeb5073040a6bf520daa7dffc9a22f6644fcc65ea",
-      "appVersion": "6.35.1",
-      "imageCreated": "2026-12-07T23:31:17Z",
+      "platformDigest": "sha256:851bd77ca34a473f3e4dab522f0537a36cb94b63c1d3727770fdbad656369d82",
+      "appVersion": "6.36.1",
+      "imageCreated": "2026-12-12T11:43:29Z",
       "source": "https://hub.docker.com/r/linuxserver/mstream"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "6.35.1"
+      "server": "6.36.1"
     },
     "notes": [
-      "Digest of server resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; linuxserver/mstream:6.35.1); image config: ExposedPorts 3000/tcp, Volumes /config, User root.",
-      "Smoke run 2026-12-10T21:10:11.882Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (6.35.0) healthy after 4 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 9 healthy after 3 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-14 via registry API (scripts/catalog-pin.mjs; linuxserver/mstream:6.36.1); image config: ExposedPorts 3000/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-14T22:56:00.198Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (6.35.1) healthy after 7 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 10 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
