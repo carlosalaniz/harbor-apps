@@ -23,7 +23,7 @@ services:
       timeout: 3s
       retries: 30
   web:
-    image: ghostfolio/ghostfolio@sha256:07aeaa7845344c18bc322ea97c3a98875e81f58e096a4300373100eda33a3eaf # tag: 3.104.0
+    image: ghostfolio/ghostfolio@sha256:c45fbc17a17ef0ba0fc35235a2947620ad8801d916229fda172b2a1bad6f9dc3 # tag: 3.105.0
     environment:
       REDIS_HOST: "redis"
       REDIS_PORT: "6379"
