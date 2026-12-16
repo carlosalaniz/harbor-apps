@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "bazarr",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ad7fcbc82dd14baee568ba52e2a35ca58f7330806bbc6e3333908349db53ce57"
+      "sha256": "723b8fbd9674814d5bc014f3d647890bcd583ba3ff9052820cd8a3e9418b5dde"
     },
     "compose.yaml": {
-      "sha256": "5b6f8c8ef3f01f0aed349ff873e2756f34f9fa46000619e669d56e7b9bb45bbb"
+      "sha256": "97870af5d04f7f65c0c88d8e55afc7fa4db187bd9f0be3e9a640dad25c2d64c9"
     },
     "README.md": {
       "sha256": "320110a5d5f7bd1712a127e1e0d0e38b8ad511787aab770045ece8bcd4aade2a"
@@ -17,31 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/bazarr@sha256:8b30e81c4aec2991f469e78fae8afaa89ecc9b21a80e3897f50427216b55470c",
+      "reference": "linuxserver/bazarr@sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb",
       "repository": "linuxserver/bazarr",
-      "tag": "1.6.2",
+      "tag": "1.6.3",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:aefc283fd62f5a878074a13e87110c0ffb08719675c6e65c477ea57fd5871524",
-      "appVersion": "1.6.2",
-      "imageCreated": "2026-09-26T07:51:14Z",
+      "platformDigest": "sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd",
+      "appVersion": "1.6.3",
+      "imageCreated": "2026-12-13T17:51:35Z",
       "source": "https://hub.docker.com/r/linuxserver/bazarr"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-12",
-    "node": "v24.12.0",
-    "dockerEngine": "29.9.0",
-    "dockerCompose": "5.6.0",
+    "date": "2026-12-16",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "1.6.2"
+      "server": "1.6.3"
     },
     "notes": [
-      "Drafted by scripts/umbrel-import.mjs from the Umbrel package bazarr (umbrel-apps 8c0026e); not yet run on a real Harbor host.",
-      "Digest of server resolved 2026-10-12 via registry API (scripts/catalog-pin.mjs; linuxserver/bazarr@sha256:8b30e81c4aec2991f469e78fae8afaa89ecc9b21a80e3897f50427216b55470c); image config: ExposedPorts 6767/tcp, Volumes /config, User root.",
-      "Live catalog run catalog-2026-10-12T18-21-22-harbor-q04: passed (healthy after 64s; page title \"General - Bazarr (Settings)\"; health 200)",
-      "Revision 2 adds the app icon only (icon.png, presentation.icon); compose.yaml is byte-identical to the qualified revision 1."
+      "Digest of server resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; linuxserver/bazarr:1.6.3); image config: ExposedPorts 6767/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-16T01:23:00.446Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (1.6.2) healthy after 15 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 3 healthy after 13 s, still healthy 60 s later."
     ]
   },
   "assets": {
