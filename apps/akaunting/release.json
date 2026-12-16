@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "akaunting",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "83aa6d4e85268cedefb8c44f3c0ef3f9be29b386db8c9b55b6d9a264f1219b27"
+      "sha256": "0c4a8b36495f8ef7ef2f4d44d2b1f944392707500771542499226456c2b13f48"
     },
     "compose.yaml": {
-      "sha256": "bd1ca9bfaff77649977650f8aa3335f5fa5a931edac37540085e71ede14a8470"
+      "sha256": "69f7e1bda7af98e4246fb5ee54bc5290f1f3115c50ddb0dc78168f7cd4a797e9"
     },
     "README.md": {
       "sha256": "f4f2fe4ef922c1e31fe057ff9387cad7a2bc60ad42783169eda6488d2e78dd0d"
@@ -17,41 +17,41 @@
   },
   "images": {
     "app": {
-      "reference": "akaunting/akaunting@sha256:c31902a19b5b135d654f751111157b94642bf97aab26fbe1381625646d89e355",
+      "reference": "akaunting/akaunting@sha256:826ef31758250e962cac7e2cfb7b0d54b44ba66e859858fc98512efc57266f3e",
       "repository": "akaunting/akaunting",
-      "tag": "3.3.2",
+      "tag": "3.3.3",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:d134765a9ebade132f2a7f96aae66df6b85f47df0c406cd6d15ccd336bf80ce8",
-      "appVersion": "3.3.2",
-      "imageCreated": "2026-11-22T10:12:36Z",
+      "platformDigest": "sha256:d13a1c3e3fa79f149b1a888e633312b59bb2d46d1f7618bb2cd6ff428df06916",
+      "appVersion": "3.3.3",
+      "imageCreated": "2026-12-13T10:14:06Z",
       "source": "https://hub.docker.com/r/akaunting/akaunting"
     },
     "db": {
-      "reference": "mariadb@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088",
+      "reference": "mariadb@sha256:f9c8e1499321d4fef75cd16828bfa6e64a108710ab50c27a27e27812f22afc24",
       "repository": "mariadb",
       "tag": "11.8.10",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:476959c621613b7c7802c3911cf2112bb79f7420b923ecc521fea83a5d3189d5",
+      "platformDigest": "sha256:18a884978dccdcf201eafc7a38d0ca86fec6d37000abf68da951337e1abb4529",
       "appVersion": "11.8.10",
-      "imageCreated": "2026-11-28T06:00:46Z",
+      "imageCreated": "2026-12-02T05:17:15Z",
       "source": "https://hub.docker.com/_/mariadb"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-30",
+    "date": "2026-12-16",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "3.3.2",
+      "app": "3.3.3",
       "db": "11.8.10"
     },
     "notes": [
-      "Digest of app resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; akaunting/akaunting:3.3.2); image config: ExposedPorts 80/tcp, Volumes none, User root.",
-      "Digest of db resolved 2026-11-30 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.10); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
-      "Smoke run 2026-11-30T17:07:09.848Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (3.3.2) healthy after 17 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 13 s, still healthy 60 s later; fresh install of revision 8 healthy after 14 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; akaunting/akaunting:3.3.3); image config: ExposedPorts 80/tcp, Volumes none, User root.",
+      "Digest of db resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.10); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
+      "Smoke run 2026-12-16T01:22:20.876Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (3.3.2) healthy after 19 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 13 s, still healthy 60 s later; fresh install of revision 9 healthy after 20 s, still healthy 60 s later."
     ]
   },
   "assets": {
