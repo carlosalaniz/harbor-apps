@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "yuvomi",
-    "revision": "13"
+    "revision": "14"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2923af46184cd3e08a62fd97ef15e154a278051d61ea83dc9d0ccc2877f6b29c"
+      "sha256": "3fe7060a6830950d0a441f6c6cdf5d3fe6d58dc842c6fdcfdb243025c644bcc0"
     },
     "compose.yaml": {
-      "sha256": "06e3101769a984df07878ed7aeb4b4637de0921a5598aca439592818c3d0a6a8"
+      "sha256": "cbae2fcde4cad9fdb98ff9ecf80f3093487a31d58a3fadbf290c863e9975fd37"
     },
     "README.md": {
       "sha256": "dfa5ea9c6c5f2d41643f04d1c259c16bb4df5d7b77a8654f8837fef0cb2dcb2b"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/ulsklyc/yuvomi@sha256:8201cd7eb819739ce878af2f427d9c6a9b1938cac3bb0bd788566bed02138dc8",
+      "reference": "ghcr.io/ulsklyc/yuvomi@sha256:6a0a1b955d500bccce132d89c4ba7f8e8e4c59b43cca5892b737fefb4f5caf42",
       "repository": "ghcr.io/ulsklyc/yuvomi",
-      "tag": "2.99.0",
+      "tag": "2.100.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:14f688b393bdbbbac71829409d8a26885c8853b0ddcea6c7c87656d88597e541",
-      "appVersion": "2.99.0",
-      "imageCreated": "2026-12-07T15:00:37Z",
+      "platformDigest": "sha256:1ad06808280b30502e01bad12af91b1903e9503a0d3a6ce00a9fe925749868c0",
+      "appVersion": "2.100.0",
+      "imageCreated": "2026-12-13T12:57:43Z",
       "source": "https://ghcr.io/ulsklyc/yuvomi"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-09",
+    "date": "2026-12-16",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.99.0"
+      "web": "2.100.0"
     },
     "notes": [
-      "Digest of web resolved 2026-12-09 via registry API (scripts/catalog-pin.mjs; ghcr.io/ulsklyc/yuvomi:2.99.0); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-09T19:13:53.963Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 12 (2.98.0) healthy after 4 s, still healthy 60 s later; updated to revision 13 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 13 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; ghcr.io/ulsklyc/yuvomi:2.100.0); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-16T01:28:50.569Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 13 (2.99.0) healthy after 4 s, still healthy 60 s later; updated to revision 14 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 14 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
