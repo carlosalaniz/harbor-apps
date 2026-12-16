@@ -1,6 +1,6 @@
 services:
   server:
-    image: docuseal/docuseal@sha256:584721be5dc8ca58cbb91213d0e1f8e80ac661593fc3f33f0796d9f00f6425bd # tag: 3.4.2
+    image: docuseal/docuseal@sha256:c6c0c3de772b43d11399316b67cfe64c240ac4ca48a84f1e2caf50a833f1beb3 # tag: 3.4.3
     environment:
       DATABASE_URL: postgresql://docusealuser:docusealpass@db:5432/docuseal?sslmode=disable
     volumes:
@@ -9,7 +9,7 @@ services:
       db:
         condition: service_started
   db:
-    image: postgres@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9 # tag: 17.12
+    image: postgres@sha256:2c8b5bd9fc09bfde001dd6a6f7cd19294a20be098d555b64c945a1de8a233a49 # tag: 17.12
     environment:
       POSTGRES_DB: docuseal
       POSTGRES_USER: docusealuser
