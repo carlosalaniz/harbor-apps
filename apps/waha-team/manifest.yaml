@@ -5,8 +5,8 @@ metadata:
   name: "WAHA Team"
   description: "WhatsApp numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
 release:
-  revision: "41"
-  version: 0.13.0
+  revision: "42"
+  version: 0.16.0
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
   minHarbor: "0.43.0"
 deployment:
@@ -125,4 +125,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/waha-team
   source: https://github.com/carlosalaniz/waha-team
-  releaseNotes: "0.13.0: set up the Qualifier by chat: it reads your chats, searches the web (add a Tavily or Brave key under Plugins) or KT Stores, and proposes its settings. 0.12.2: pick the language the Qualifier writes in and tell it how to write. 0.12.1: add leads by hand, edit and delete them. 0.12.0: pick leads and click Classify: they become the Qualifier's, WAHA Team writes to them one at a time within the number's limits and business hours, and the page shows who is next and where each lead stands. Lists you can type into everywhere. 0.11.0: the Qualifier plugin asks leads your own questions over several messages and tells the team who passed. 0.10.0: a message that may have gone out is never sent twice; security fixes. 0.9.1: the Sales Agent sets itself up from your chats. 0.8.0: plugins run their own code in a sandbox. 0.1.0: a shared WhatsApp inbox on WAHA with accounts, claims and signed messages. Tested with WAHA 2026.10.1 (GOWS) and Android Link 0.2.1."
+  releaseNotes: "0.16.0: a menu with names (the number switcher at the top, Workspace settings at the foot); settings fold into sections with a summary; a Numbers page adds, edits and removes numbers; each number's AI keys, KT Stores and sending limits are in its Settings › Plugins; a New QR code button; links in chats. 0.15.0: the Qualifier shows countdowns and reads the chats you already have. 0.14.0: copy the Qualifier's settings from another number. 0.13.0: set up the Qualifier by chat: it reads your chats, searches the web (add a Tavily or Brave key under Plugins) or KT Stores, and proposes its settings. 0.12.2: pick the language the Qualifier writes in and tell it how to write. 0.12.1: add leads by hand, edit and delete them. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."

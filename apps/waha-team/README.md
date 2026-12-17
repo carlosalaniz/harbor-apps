@@ -109,7 +109,7 @@ connection page instead of linking. An Android Link behind Harbor's login needs 
   working), and asks before a first message to a new contact.
 - **WAHA is not an official WhatsApp API.** Numbers that send bulk or unsolicited messages get banned. Use a number you
   can afford to lose.
-- **Tested versions**: this release was tested with WAHA 2026.10.1 (GOWS engine) and Android Link 0.2.1. With another
+- **Tested versions**: this release was tested with WAHA 2026.11.1 (GOWS engine) and Android Link 0.2.1. With another
   version, sending and re-linking wait until an admin accepts it on the WhatsApp connection page (it warns first).
 - WAHA Team shares WAHA with other apps but never deletes or reconfigures a session. It re-links only a session it has
   seen linked, never starts a stopped one, restarts a failed one at most every 5 minutes, and never asks for a new
