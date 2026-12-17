@@ -5,8 +5,8 @@ metadata:
   name: Ghost
   description: Independent technology for modern publishing, memberships, subscriptions and newsletters.
 release:
-  revision: "15"
-  version: "6.83.0"
+  revision: "16"
+  version: "6.84.0"
 deployment:
   compose: compose.yaml
   multiInstance: true

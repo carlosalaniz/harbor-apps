@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghost@sha256:1f3545a63dfe20096963b93d7afd12ac6eae06c8db6381ca30b90391928e9f0c # tag: 6.83.0
+    image: ghost@sha256:a77cc5fe7135a456b3b2392da535bf4ab64c6ad6ffb6d9b7992a213376ab578a # tag: 6.84.0
     environment:
       database__client: mysql
       database__connection__host: db
@@ -14,7 +14,7 @@ services:
     volumes:
       - {type: volume, source: content, target: "/var/lib/ghost/content"}
   db:
-    image: mysql@sha256:32e5836cf9530d670b55a27114f647c7d6bca27efacb87b47f83b41e7362c378 # tag: 8.4.13
+    image: mysql@sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac # tag: 8.4.13
     environment:
       MYSQL_ROOT_PASSWORD: umbrel
     healthcheck:
