@@ -2,28 +2,28 @@
   "schemaVersion": 1,
   "package": {
     "id": "waha-team",
-    "revision": "41"
+    "revision": "42"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "3b28ab95d8195f60c61edecd0d67b39793f6d4f1f31a2dd00b959ee91df07984"
+      "sha256": "6ef4b0d368a460775fa1ed34c435542aedca778c1a7bcb7ab8e4adeafdd3ec57"
     },
     "compose.yaml": {
-      "sha256": "347d84439f0b3b3905a18bbccb84341e7eb32d10dc9108c0af40daa851ecf8e2"
+      "sha256": "636b1a09c2ddd1a36198a90790bc3226ea265ba0d4d813236f81ba7c0fc3bbfb"
     },
     "README.md": {
-      "sha256": "7cbedf27e614a38aaa3b256f1f98e177cbd789c1e5acba997863982936fb8433"
+      "sha256": "474e20de089fde9234621792d0322ad7b2ebe7034821b29106d979b5f10c5ba5"
     }
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/carlosalaniz/waha-team@sha256:fd765f34a6c3439b270fca4d7cae95378c96291c70b41395c4bc1195bda8ff98",
+      "reference": "ghcr.io/carlosalaniz/waha-team@sha256:f8756f9ae42a435b501c7a1d1012c2b8dd1f30780aeeeef76f635bdf81e85b73",
       "repository": "ghcr.io/carlosalaniz/waha-team",
-      "tag": "0.13.0",
+      "tag": "0.16.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:883e25670afc69051b544a9faf6aa38352be95b0cd9ad275c624aee60bd11b3d",
-      "appVersion": "0.13.0",
-      "imageCreated": "2026-12-07T03:23:28Z",
+      "platformDigest": "sha256:52b45920d0d16419accc7cbbd12e65f23af463764a924b82fe3a8fbc570fbce1",
+      "appVersion": "0.16.0",
+      "imageCreated": "2026-12-17T16:24:04Z",
       "source": "https://ghcr.io/carlosalaniz/waha-team"
     }
   },
@@ -38,8 +38,8 @@
       "app": "0.13.0"
     },
     "notes": [
-      "Digest of app resolved 2026-12-07 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.13.0); image config: ExposedPorts 8080/tcp, Volumes none, User node.",
-      "Smoke run 2026-12-07T03:31:49.643Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 40 (0.12.2) healthy after 1 s, still healthy 60 s later; updated to revision 41 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 41 healthy after 1 s, still healthy 60 s later."
+      "Smoke run 2026-12-07T03:31:49.643Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 40 (0.12.2) healthy after 1 s, still healthy 60 s later; updated to revision 41 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 41 healthy after 1 s, still healthy 60 s later.",
+      "Digest of app resolved 2026-12-17 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.16.0); image config: ExposedPorts 8080/tcp, Volumes none, User node."
     ]
   },
   "assets": {
