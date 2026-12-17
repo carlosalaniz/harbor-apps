@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "open-webui-shared",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1ecd369ce342494b59201bc28ec44d2c447693377c839633c1b6d5d3c6d160be"
+      "sha256": "3c6b71e8b1b682d69bdb5765538057456fcbd73de0b80ba6305e6d715660a3fc"
     },
     "compose.yaml": {
-      "sha256": "a3111a349fd5d792344c4a603bfb21998687548fedbdd029f10163fd2c40671b"
+      "sha256": "53d4e5ec86afb1529e6406970c8bae903104eb67ab1133f009cd39eaf6f2f0aa"
     },
     "README.md": {
       "sha256": "846c6bf4a368f6050b6146c9c6e4e7216f59f97d7ecca154b61b0819b0fa1021"
@@ -17,22 +17,22 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/open-webui/open-webui@sha256:a5b9e403d19154796850679c8c5d1295301cee954be8b84ddd62af92426558f7",
+      "reference": "ghcr.io/open-webui/open-webui@sha256:a26ae0907221c1ad18662a25c4430116c65d53063d43586f9bffbb3e8e528523",
       "repository": "ghcr.io/open-webui/open-webui",
-      "tag": "v0.12.4",
+      "tag": "v0.14.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c5354e4a8e83ae6e0c75521c494e7ca0e66ccd88421dcd625d618518cab181f1",
-      "appVersion": "0.12.4",
-      "imageCreated": "2026-10-25T08:11:29Z",
+      "platformDigest": "sha256:00d2413a400c7d40b6b0494418db2d4fba1c95822e20b9ecf27daa4376161c67",
+      "appVersion": "0.14.1",
+      "imageCreated": "2026-12-17T09:17:05Z",
       "source": "https://ghcr.io/open-webui/open-webui"
     }
   },
   "qualification": {
     "status": "pending",
-    "date": "2026-11-16",
+    "date": "2026-12-17",
     "notes": [
-      "Revision 3: the optional comfyui link (decision 182, live-checked on harbor-old 2026-10-14 against 0.12.0) on top of main's Open WebUI v0.12.3; images unchanged from main. The smoke test cannot set up links, so this stays pending until a linked install is checked.",
-      "Revision 3 hand check (harbor-apps #24), 2026-11-16, Docker Desktop 29.2.1 arm64, not Harbor's engine: the link as Harbor renders it (Open WebUI and Ollama 0.40.16 on one network, OLLAMA_BASE_URL=http://ollama:11434, this package's environment). Update: v0.12.3 first start + admin sign-up, then this digest on the same data: healthy after ~21 s, /ollama/config keeps http://ollama:11434, /api/models lists the Ollama model (smollm2:135m, owned_by ollama), /api/chat/completions answers through it. Fresh install of this digest: healthy after ~99 s, sign-up, the same model list and chat. The same digest passed the smoke test as open-webui revision 7 (2026-10-31). Stays pending: the smoke test cannot set up a link."
+      "Automatic upstream update 2026-12-17 (pnpm catalog:upstream): web v0.12.4 -> v0.14.1. Not yet smoke-tested.",
+      "Digest of web resolved 2026-12-17 via registry API (scripts/catalog-pin.mjs; ghcr.io/open-webui/open-webui:v0.14.1); image config: ExposedPorts 8080/tcp, Volumes none, User 0:0."
     ]
   },
   "assets": {

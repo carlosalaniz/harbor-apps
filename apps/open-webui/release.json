@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "open-webui",
-    "revision": "7"
+    "revision": "8"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "de8c74cac629d04689095bd671308e59c2df25f9365c550f3f3d0e9f5b6cb96f"
+      "sha256": "c6018fac1ab5ad3f73c792ffe7d51227d07ccaf000cbd5a76b268cf456b58acd"
     },
     "compose.yaml": {
-      "sha256": "6c5fdb7b8f11d3975e52df93acf2b1d8ac1ab24a9ba9664ca0a859b2522de353"
+      "sha256": "79506fc7047f1b2a37a4b6e348687117b6ac15c8529f4364c12cd90d493babd6"
     },
     "README.md": {
       "sha256": "7ec6286d321ca5b6e7ac837e246e3f97d7e356634ec8c1c6d15692ab1a47f8e2"
@@ -27,31 +27,31 @@
       "source": "https://hub.docker.com/r/ollama/ollama"
     },
     "web": {
-      "reference": "ghcr.io/open-webui/open-webui@sha256:a5b9e403d19154796850679c8c5d1295301cee954be8b84ddd62af92426558f7",
+      "reference": "ghcr.io/open-webui/open-webui@sha256:a26ae0907221c1ad18662a25c4430116c65d53063d43586f9bffbb3e8e528523",
       "repository": "ghcr.io/open-webui/open-webui",
-      "tag": "v0.12.4",
+      "tag": "v0.14.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c5354e4a8e83ae6e0c75521c494e7ca0e66ccd88421dcd625d618518cab181f1",
-      "appVersion": "0.12.4",
-      "imageCreated": "2026-10-25T08:11:29Z",
+      "platformDigest": "sha256:00d2413a400c7d40b6b0494418db2d4fba1c95822e20b9ecf27daa4376161c67",
+      "appVersion": "0.14.1",
+      "imageCreated": "2026-12-17T09:17:05Z",
       "source": "https://ghcr.io/open-webui/open-webui"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-31",
-    "node": "v24.22.1",
+    "date": "2026-12-17",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "ollama": "0.34.4",
-      "web": "0.12.4"
+      "web": "0.14.1"
     },
     "notes": [
-      "Digest of ollama resolved 2026-10-31 via registry API (scripts/catalog-pin.mjs; ollama/ollama:0.34.4); image config: ExposedPorts 11434/tcp, Volumes none, User root.",
-      "Digest of web resolved 2026-10-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/open-webui/open-webui:v0.12.4); image config: ExposedPorts 8080/tcp, Volumes none, User 0:0.",
-      "Smoke run 2026-10-31T22:22:58.022Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (0.12.4) healthy after 32 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 34 s, still healthy 60 s later; fresh install of revision 7 healthy after 32 s, still healthy 60 s later."
+      "Digest of ollama resolved 2026-12-17 via registry API (scripts/catalog-pin.mjs; ollama/ollama:0.34.4); image config: ExposedPorts 11434/tcp, Volumes none, User root.",
+      "Digest of web resolved 2026-12-17 via registry API (scripts/catalog-pin.mjs; ghcr.io/open-webui/open-webui:v0.14.1); image config: ExposedPorts 8080/tcp, Volumes none, User 0:0.",
+      "Smoke run 2026-12-17T17:50:01.009Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (0.12.4) healthy after 34 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 36 s, still healthy 60 s later; fresh install of revision 8 healthy after 34 s, still healthy 60 s later."
     ]
   },
   "assets": {
