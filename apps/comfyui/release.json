@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "comfyui",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "4cbbfa482e57fed669dec4c9f32554a8fa304eb867aa62fc8cb9ede93b5c7384"
+      "sha256": "4f2b593aa8829f47f0f8224f2714845c4abeaabd64d14f2e65f3f17ac9edf1d0"
     },
     "compose.yaml": {
-      "sha256": "c67d7b56217542e4d572b779bab8472e33b8d7dda0a7cdb93bca5af20e26c007"
+      "sha256": "5c037be7fe53501fad4b9afcdcdaa01e0dcf235bd0a169a72c40cb0e16cc0af0"
     },
     "README.md": {
       "sha256": "c3afef518e12584f725a9264d12cec0a6f1dcc8dc48f9adec4e11e08a957a593"
@@ -17,29 +17,29 @@
   },
   "images": {
     "comfyui": {
-      "reference": "yanwk/comfyui-boot@sha256:83b1a591d87a209efd6cbcfd031b2b49305ef05dc507220c3c7093b5323448b5",
+      "reference": "yanwk/comfyui-boot@sha256:5c48d4e1cfc24b691d0287fdbfff2bb1e651ad57b7ad25998b1fb23e39eb0673",
       "repository": "yanwk/comfyui-boot",
-      "tag": "cu130-slim-v2-20261209",
+      "tag": "cu130-slim-v2-20261215",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:0ae26e592660ec20cbd0a0274a6bcb89f07278dca6d4d799226a4202eb3568c9",
-      "appVersion": "cu130-slim-v2-20261209",
-      "imageCreated": "2026-12-09T23:00:25Z",
+      "platformDigest": "sha256:e32becff8153828f2c1585bd6ecdf669d337d851d4054e5a66629597d32f4a50",
+      "appVersion": "cu130-slim-v2-20261215",
+      "imageCreated": "2026-12-15T04:20:33Z",
       "source": "https://hub.docker.com/r/yanwk/comfyui-boot"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-12",
+    "date": "2026-12-17",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "comfyui": "cu130-slim-v2-20261209"
+      "comfyui": "cu130-slim-v2-20261215"
     },
     "notes": [
-      "Digest of comfyui resolved 2026-12-12 via registry API (scripts/catalog-pin.mjs; yanwk/comfyui-boot:cu130-slim-v2-20261209); image config: ExposedPorts 8188/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-12T20:56:40.763Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (cu130-slim-v2-20261202) healthy after 23 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 26 s, still healthy 60 s later; fresh install of revision 8 healthy after 19 s, still healthy 60 s later."
+      "Digest of comfyui resolved 2026-12-17 via registry API (scripts/catalog-pin.mjs; yanwk/comfyui-boot:cu130-slim-v2-20261215); image config: ExposedPorts 8188/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-17T11:50:22.713Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (cu130-slim-v2-20261209) healthy after 22 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 29 s, still healthy 60 s later; fresh install of revision 9 healthy after 21 s, still healthy 60 s later."
     ]
   },
   "assets": {
