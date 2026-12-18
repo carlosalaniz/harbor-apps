@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "id": "hidemytraffic",
+    "revision": "1"
+  },
+  "files": {
+    "manifest.yaml": {
+      "sha256": "3cfaedd4d4c3cde73f1907b4bc4668a09610fb03b5b96c2ed9db2b021e03d440"
+    },
+    "compose.yaml": {
+      "sha256": "31e51e2716c06b333fe1137f38201466d4b3bd95410b512cacb805b4082fd315"
+    },
+    "README.md": {
+      "sha256": "8298ddc9d65acf3d30f6399c40e0bf404b565392c69a153ad65a4e7fec0705ba"
+    }
+  },
+  "images": {
+    "app": {
+      "reference": "ghcr.io/carlosalaniz/harbor-hidemytraffic@sha256:ff3bf23e1147f18a5d1b0f7badaaafea14226197cb143a8a189a6daa26d339e7",
+      "repository": "ghcr.io/carlosalaniz/harbor-hidemytraffic",
+      "tag": "0.2.0-4522874",
+      "platform": "linux/amd64",
+      "platformDigest": "sha256:468c2c8ba6aa87a2a3da27591749939d4a5cbd501683235892a2179be77a6ee2",
+      "appVersion": "0.2.0-4522874",
+      "imageCreated": "2026-12-12T20:54:55Z",
+      "source": "https://ghcr.io/carlosalaniz/harbor-hidemytraffic"
+    }
+  },
+  "qualification": {
+    "status": "passed",
+    "date": "2026-12-12",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
+    "hostOs": "Ubuntu 24.04.5 LTS x86_64",
+    "appVersions": {
+      "app": "0.2.0-4522874"
+    },
+    "notes": [
+      "Digest of app resolved 2026-12-12 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-hidemytraffic:0.2.0-4522874); image config: ExposedPorts 8080/tcp, Volumes /data, User root.",
+      "Smoke run 2026-12-12T21:19:27.873Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 1 healthy after 2 s, still healthy 60 s later."
+    ]
+  },
+  "assets": {
+    "icon.svg": {
+      "sha256": "47d4cbe91511114e133cdbf97c11512101c144467f41221264ea976d41258de5"
+    }
+  }
+}

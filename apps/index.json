@@ -217,6 +217,10 @@
       "revision": "2",
       "dir": "hermes-agent"
     },
+    "hidemytraffic": {
+      "revision": "1",
+      "dir": "hidemytraffic"
+    },
     "homarr": {
       "revision": "14",
       "dir": "homarr"
