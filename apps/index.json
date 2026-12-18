@@ -254,7 +254,7 @@
       "dir": "ip-lookup"
     },
     "jackett": {
-      "revision": "25",
+      "revision": "26",
       "dir": "jackett"
     },
     "jellyfin": {

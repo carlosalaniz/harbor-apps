@@ -1,6 +1,6 @@
 services:
   server:
-    image: linuxserver/jackett@sha256:6ff71f9c754a64190874851b726461b16e18b7680f237fd6eb9225a0622ec193 # tag: 0.24.3078
+    image: linuxserver/jackett@sha256:2441fec302e107aec77453aec2420ff19cc3a3d77c00a4a93171c738ee82cb32 # tag: 0.25.176
     environment:
       PUID: "1000"
       PGID: "1000"
