@@ -1,6 +1,6 @@
 services:
   app:
-    image: langflowai/langflow@sha256:2f1bea9dc34afd818bdbe7bf6eca8a1e528459ae0422e3369816108357dcf90b # tag: 1.14.0
+    image: langflowai/langflow@sha256:dc6cfd3439a5996644bfccc0a4ef6cc14c6a1006378a8ebb6a6b4d3353ae1f33 # tag: 1.14.1
     environment:
       LANGFLOW_CONFIG_DIR: /app/langflow
       HOME: /app/langflow
@@ -13,7 +13,7 @@ services:
     volumes:
       - {type: volume, source: app, target: "/app/langflow"}
   db:
-    image: postgres@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a # tag: 16.16-trixie
+    image: postgres@sha256:a58e0deb74f7f4e9241cabc21dc18b9ba9d1e6d311fe099edbfd52fc8692c811 # tag: 16.16-trixie
     environment:
       POSTGRES_USER: langflow
       POSTGRES_PASSWORD: langflow
