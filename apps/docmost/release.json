@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "docmost",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "4293e5619dac44c0c935d549b18c7de45362d8eefdb0f01eb8c5748b8c56de45"
+      "sha256": "14c5453da95126fa557ef3c9d644ba0c5da51c6884028cb51f3c753c7d53d012"
     },
     "compose.yaml": {
-      "sha256": "58eb9d48f95ee46b23491b15fb1a2f79e5841733cc35a9e246da2efadd464289"
+      "sha256": "f46a9475b28791dd192b7d3be847ab87d5764887758075fcad69cf18713667e8"
     },
     "README.md": {
       "sha256": "835e5588d5159c573eff9e6d1b8b3d43b39aad81fe5ddc90da2d3cc3832b355b"
@@ -17,53 +17,53 @@
   },
   "images": {
     "web": {
-      "reference": "docmost/docmost@sha256:b56947fcfd08aab8fae12a377e1792784786adbf8b96e4281f14ef4fc072685a",
+      "reference": "docmost/docmost@sha256:8c3a61ab7a70e8101d2b851790cc17fc71b7eb394318e88ccce32d0782e9212c",
       "repository": "docmost/docmost",
-      "tag": "0.96.0",
+      "tag": "0.98.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:17946a58951d8fd31a1b12db03f0d9fff362432c0778e5e19b4c78909b0000d4",
-      "appVersion": "0.96.0",
-      "imageCreated": "2026-09-08T15:49:25Z",
+      "platformDigest": "sha256:57a95c86f2a3f5261bc041ac91e650b2efa7a37315b2ed61dea90c15406697c0",
+      "appVersion": "0.98.1",
+      "imageCreated": "2026-12-02T18:06:39Z",
       "source": "https://hub.docker.com/r/docmost/docmost"
     },
     "db": {
-      "reference": "postgres@sha256:2d2b8998d31037bf721cfdf764d76ba74171b4fab3431b7f72c27c56ddbdf9e3",
+      "reference": "postgres@sha256:2c8b5bd9fc09bfde001dd6a6f7cd19294a20be098d555b64c945a1de8a233a49",
       "repository": "postgres",
-      "tag": "17.11",
+      "tag": "17.12",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:3cec7eb015ba8adb28139fa5c83b8489cdf0e666e53dfdf20f598ae0cc8739e3",
-      "appVersion": "17.11",
-      "imageCreated": "2026-10-06T01:33:02Z",
+      "platformDigest": "sha256:453e9d90d9d4b57b9d83871a4dcbf0e1f54e1e5b86d7fbe88164610933e64d66",
+      "appVersion": "17.12",
+      "imageCreated": "2026-12-16T00:55:54Z",
       "source": "https://hub.docker.com/_/postgres"
     },
     "redis": {
-      "reference": "redis@sha256:2c2dff791878316e3b083188be0d578423b24813cdda5de0e80ea4f7b3e6bfd6",
+      "reference": "redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030",
       "repository": "redis",
-      "tag": "8.10.2",
+      "tag": "8.12.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:6e9101032a2126aeeb4b1e862ac77d2fcf26b831ae37e5ff2e69169f82ddd411",
-      "appVersion": "8.10.2",
-      "imageCreated": "2026-10-06T01:39:38Z",
+      "platformDigest": "sha256:4c66dca3c1a2ef28c0f5967e7a12302740a331785af5d39450e02d024b234177",
+      "appVersion": "8.12.2",
+      "imageCreated": "2026-12-08T18:09:31Z",
       "source": "https://hub.docker.com/_/redis"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-16",
-    "node": "v24.21.0",
+    "date": "2026-12-18",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.96.0",
-      "db": "17.11",
-      "redis": "8.10.2"
+      "web": "0.98.1",
+      "db": "17.12",
+      "redis": "8.12.2"
     },
     "notes": [
-      "Digest of web resolved 2026-10-16 via registry API (scripts/catalog-pin.mjs; docmost/docmost:0.96.0); image config: ExposedPorts 3000/tcp, Volumes /app/data/storage, User node.",
-      "Digest of db resolved 2026-10-16 via registry API (scripts/catalog-pin.mjs; postgres:17.11); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-10-16 via registry API (scripts/catalog-pin.mjs; redis:8.10.2); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Smoke run 2026-10-16T05:42:57.898Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.96.0-patch.1) healthy after 8 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 8 s, still healthy 60 s later; fresh install of revision 4 healthy after 8 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-18 via registry API (scripts/catalog-pin.mjs; docmost/docmost:0.98.1); image config: ExposedPorts 3000/tcp, Volumes /app/data/storage, User 1000.",
+      "Digest of db resolved 2026-12-18 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2026-12-18 via registry API (scripts/catalog-pin.mjs; redis:8.12.2); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-18T11:30:09.807Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.96.0-patch.1) healthy after 6 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 5 healthy after 4 s, still healthy 60 s later."
     ]
   },
   "assets": {

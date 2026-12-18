@@ -1,6 +1,6 @@
 services:
   web:
-    image: docmost/docmost@sha256:b56947fcfd08aab8fae12a377e1792784786adbf8b96e4281f14ef4fc072685a # tag: 0.96.0
+    image: docmost/docmost@sha256:8c3a61ab7a70e8101d2b851790cc17fc71b7eb394318e88ccce32d0782e9212c # tag: 0.98.1
     environment:
       DATABASE_URL: postgresql://docmostuser:docmostpass@db:5432/docmost?sslmode=disable
       REDIS_URL: redis://redis:6379
@@ -13,7 +13,7 @@ services:
       redis:
         condition: service_started
   db:
-    image: postgres@sha256:2d2b8998d31037bf721cfdf764d76ba74171b4fab3431b7f72c27c56ddbdf9e3 # tag: 17.11
+    image: postgres@sha256:2c8b5bd9fc09bfde001dd6a6f7cd19294a20be098d555b64c945a1de8a233a49 # tag: 17.12
     environment:
       POSTGRES_DB: docmost
       POSTGRES_USER: docmostuser
@@ -21,7 +21,7 @@ services:
     volumes:
       - {type: volume, source: db-data, target: "/var/lib/postgresql/data"}
   redis:
-    image: redis@sha256:2c2dff791878316e3b083188be0d578423b24813cdda5de0e80ea4f7b3e6bfd6 # tag: 8.10.2
+    image: redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030 # tag: 8.12.2
     volumes:
       - {type: volume, source: redis-data, target: "/data"}
 volumes:
