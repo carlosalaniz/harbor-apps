@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "navidrome",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e67391a9bbf6369aa05364832af48dd93ebded48b950c38814d555a0a07afb02"
+      "sha256": "8d106969a720c356e74d83b2f13bfe515254cd466db8e33ddce032d9f6a7464e"
     },
     "compose.yaml": {
-      "sha256": "f53a06e88f0d434240bdbfa6f1ff45adc5ca9ec37f4ee9f802df29fc87364404"
+      "sha256": "5a14393166a3183bcc89cc92660527e00fca1a188ce225faed60a08c156e7053"
     },
     "README.md": {
       "sha256": "d223af28264e750869559a2cfde38d07799b631f3d2c1aee2345f158d0f36a01"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "deluan/navidrome@sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
+      "reference": "deluan/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4",
       "repository": "deluan/navidrome",
-      "tag": "0.64.2",
+      "tag": "0.65.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:59ce76e6e06193fbfbb1736a93b8468227e1ea663fc7b25b1da13fbb97f5197b",
-      "appVersion": "0.64.2",
-      "imageCreated": "2026-09-24T23:09:43Z",
+      "platformDigest": "sha256:318fc74c90d9483804c937c1e7c3481430f5e55f737026677413dc2f9183c975",
+      "appVersion": "0.65.0",
+      "imageCreated": "2026-11-29T21:22:56Z",
       "source": "https://hub.docker.com/r/deluan/navidrome"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-20",
-    "node": "v24.22.0",
+    "date": "2026-12-18",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.64.2"
+      "web": "0.65.0"
     },
     "notes": [
-      "Digest of web resolved 2026-10-20 via registry API (scripts/catalog-pin.mjs; deluan/navidrome:0.64.2); image config: ExposedPorts 4533/tcp, Volumes /data,/music, User root.",
-      "Smoke run 2026-10-20T05:36:55.452Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (0.64.0) healthy after 4 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 3 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-18 via registry API (scripts/catalog-pin.mjs; deluan/navidrome:0.65.0); image config: ExposedPorts 4533/tcp, Volumes /data,/music, User root.",
+      "Smoke run 2026-12-18T11:38:34.899Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.64.2) healthy after 5 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 4 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
