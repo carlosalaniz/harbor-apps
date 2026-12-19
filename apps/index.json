@@ -234,7 +234,7 @@
       "dir": "hortusfox"
     },
     "immich": {
-      "revision": "10",
+      "revision": "11",
       "dir": "immich"
     },
     "influxdb": {
