@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "code-server",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "b6f02e1dea38860c1165e3c2a29b35521221349f5a42078e7975a6694fe745fd"
+      "sha256": "f09bfdde0535f22e59d9ae90ce6fb56284b3ed3eb571b6ab1daeab1e78c93e3c"
     },
     "compose.yaml": {
-      "sha256": "b2fae4149ccd5abfd336490b9cb1153787fe52b364fdd00f36dbbc3b63a22137"
+      "sha256": "1d456666a626b526e9cb50c4adecb57afbdfcaaa06845dd5fcba3d534ed58d1e"
     },
     "README.md": {
       "sha256": "460d8670de80a30efeed7fe2c9daaf5a9e548fc9d79dcb0366d54a4688d4fb50"
@@ -17,29 +17,29 @@
   },
   "images": {
     "code": {
-      "reference": "codercom/code-server@sha256:7d9dc40e24bc3629179e3faf6902b3878b2947897e1c0ffa57e4f9b4fe201ceb",
+      "reference": "codercom/code-server@sha256:b38b1610d4571f3d63ef45ee6382ec5737fc333224f3e2e5a10e53bcead028ea",
       "repository": "codercom/code-server",
-      "tag": "4.150.0",
+      "tag": "4.151.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:445c38bd2c00d15eaba9d75d71e017fc2ce966d163bdc04dee49a59482691098",
-      "appVersion": "4.150.0",
-      "imageCreated": "2026-12-10T03:30:16Z",
+      "platformDigest": "sha256:59680fe0ff95f2c3d5206346503be0cf9b8708021dc667756671c48abbd5f0f8",
+      "appVersion": "4.151.0",
+      "imageCreated": "2026-12-17T06:28:04Z",
       "source": "https://hub.docker.com/r/codercom/code-server"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-12",
+    "date": "2026-12-19",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "code": "4.150.0"
+      "code": "4.151.0"
     },
     "notes": [
-      "Digest of code resolved 2026-12-12 via registry API (scripts/catalog-pin.mjs; codercom/code-server:4.150.0); image config: ExposedPorts 8080/tcp, Volumes none, User 1000.",
-      "Smoke run 2026-12-12T21:00:22.830Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (4.149.1) healthy after 5 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 3 healthy after 2 s, still healthy 60 s later."
+      "Digest of code resolved 2026-12-19 via registry API (scripts/catalog-pin.mjs; codercom/code-server:4.151.0); image config: ExposedPorts 8080/tcp, Volumes none, User 1000.",
+      "Smoke run 2026-12-19T10:53:53.051Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (4.150.0) healthy after 4 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 4 healthy after 2 s, still healthy 60 s later."
     ]
   },
   "assets": {
