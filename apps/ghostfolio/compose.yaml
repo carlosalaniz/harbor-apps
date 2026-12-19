@@ -1,7 +1,7 @@
 services:
   db:
     # PostgreSQL 15, the version upstream's own compose file runs
-    image: postgres@sha256:d8b7ec839863b06e7767043b78fe457abac4a467d515669f33db72fa6a232f0d # tag: 15.20-alpine
+    image: postgres@sha256:9b8a3e9df409af98166c2faa940273f65a7a09fe4d5639c12027106aaaf3f8c1 # tag: 15.20-alpine
     environment:
       POSTGRES_DB: "ghostfolio"
       POSTGRES_USER: "ghostfolio"
@@ -23,7 +23,7 @@ services:
       timeout: 3s
       retries: 30
   web:
-    image: ghostfolio/ghostfolio@sha256:c45fbc17a17ef0ba0fc35235a2947620ad8801d916229fda172b2a1bad6f9dc3 # tag: 3.105.0
+    image: ghostfolio/ghostfolio@sha256:0a1563c364c045fc4fc416a29c2e80c098fc6ab38364e7579f563b6aa680945b # tag: 3.106.0
     environment:
       REDIS_HOST: "redis"
       REDIS_PORT: "6379"
