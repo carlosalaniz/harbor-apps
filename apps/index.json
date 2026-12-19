@@ -194,7 +194,7 @@
       "dir": "gitea"
     },
     "gitea-mirror": {
-      "revision": "27",
+      "revision": "28",
       "dir": "gitea-mirror"
     },
     "grafana": {
