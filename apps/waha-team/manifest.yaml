@@ -5,8 +5,8 @@ metadata:
   name: "WAHA Team"
   description: "WhatsApp numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
 release:
-  revision: "44"
-  version: 0.17.1
+  revision: "45"
+  version: 0.17.2
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
   minHarbor: "0.43.0"
 deployment:
@@ -125,4 +125,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/waha-team
   source: https://github.com/carlosalaniz/waha-team
-  releaseNotes: "0.17.1: Sales Agent v3's Reach out explains the queue and opens Leads. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. 0.16.0: a menu with names (the number switcher at the top, Workspace settings at the foot); settings fold into sections with a summary; a Numbers page adds, edits and removes numbers; each number's AI keys, KT Stores and sending limits are in its Settings › Plugins; a New QR code button; links in chats. 0.15.0: the Qualifier shows countdowns and reads the chats you already have. 0.14.0: copy the Qualifier's settings from another number. 0.13.0: set up the Qualifier by chat: it reads your chats, searches the web (add a Tavily or Brave key under Plugins) or KT Stores, and proposes its settings. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."
+  releaseNotes: "0.17.2: a deleted message shows what it said when you click it. 0.17.1: Sales Agent v3's Reach out explains the queue and opens Leads. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. 0.16.0: a menu with names (the number switcher at the top, Workspace settings at the foot); settings fold into sections with a summary; a Numbers page adds, edits and removes numbers; each number's AI keys, KT Stores and sending limits are in its Settings › Plugins; a New QR code button; links in chats. 0.15.0: the Qualifier shows countdowns and reads the chats you already have. 0.14.0: copy the Qualifier's settings from another number. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."
