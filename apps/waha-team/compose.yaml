@@ -5,7 +5,7 @@
 # WebSocket: nothing has to reach WAHA Team except browsers.
 services:
   app:
-    image: ghcr.io/carlosalaniz/waha-team@sha256:e78e3d8504761a6740821e926d2bd7e032216fcf10707ba2a7d30c7f69e5931b # tag: 0.17.0
+    image: ghcr.io/carlosalaniz/waha-team@sha256:65d3cec308393e9472afcdbfc2a6e46705345531833fed444539c9a0a342b708 # tag: 0.17.1
     environment:
       DATA_DIR: /data
       PORT: "8080"
