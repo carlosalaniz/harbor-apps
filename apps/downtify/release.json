@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "downtify",
-    "revision": "13"
+    "revision": "14"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cce652f6c41ec4e0be9b95f616c882f2ca1a9fc94ec4825f36fabdd0d50d2e9a"
+      "sha256": "fc1db24d19ccb15141b87f3bac0954325af9ce061905a4bce05507f4cf6eddef"
     },
     "compose.yaml": {
-      "sha256": "ebfb7814f79c93ffe5a440e052ccc62b08627b2fd947a93f5ed80842ba0bec8c"
+      "sha256": "01bc01056998a38e4027e0e6d47c7f04e91f3e4b798e4472308784a67524844f"
     },
     "README.md": {
       "sha256": "09d52a3bfd619c51aea96a18e462bc370d5d96bd64c5b8617bd86f83612c1d36"
@@ -17,29 +17,29 @@
   },
   "images": {
     "downtify": {
-      "reference": "ghcr.io/henriquesebastiao/downtify@sha256:ee4dabdf9cec3b99342f6b222bbb5b94c65ace723f080df8f5a7c92c46b03b52",
+      "reference": "ghcr.io/henriquesebastiao/downtify@sha256:f8a066b392bae83aaca2e5e99e28657a905ce8f1f3c1706df0a30173cdb10d66",
       "repository": "ghcr.io/henriquesebastiao/downtify",
-      "tag": "3.15.0",
+      "tag": "3.16.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:688e75fa5f049c31412f69bcfd41441f17838b0fc794540bee8604bc362c6af0",
-      "appVersion": "3.15.0",
-      "imageCreated": "2026-12-03T00:00:53Z",
+      "platformDigest": "sha256:a1b9bd37439bd8fb0ce87b7fc5d936634b1472493253178d0967c4d6d42b1cd9",
+      "appVersion": "3.16.1",
+      "imageCreated": "2026-12-17T10:30:12Z",
       "source": "https://ghcr.io/henriquesebastiao/downtify"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "downtify": "3.15.0"
+      "downtify": "3.16.1"
     },
     "notes": [
-      "Digest of downtify resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; ghcr.io/henriquesebastiao/downtify:3.15.0); image config: ExposedPorts 8000/tcp, Volumes /data,/downloads, User root.",
-      "Smoke run 2026-12-05T14:33:19.264Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 12 (3.14.0) healthy after 9 s, still healthy 60 s later; updated to revision 13 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 13 healthy after 5 s, still healthy 60 s later."
+      "Digest of downtify resolved 2026-12-19 via registry API (scripts/catalog-pin.mjs; ghcr.io/henriquesebastiao/downtify:3.16.1); image config: ExposedPorts 8000/tcp, Volumes /data,/downloads, User root.",
+      "Smoke run 2026-12-19T10:58:59.452Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 13 (3.15.0) healthy after 10 s, still healthy 60 s later; updated to revision 14 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 14 healthy after 5 s, still healthy 60 s later."
     ]
   },
   "assets": {
