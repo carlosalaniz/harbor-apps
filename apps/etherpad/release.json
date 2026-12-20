@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "etherpad",
-    "revision": "19"
+    "revision": "20"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "9066b540f27b42b7ba7b4c56ed744fd3628f55adba48b652d44313830c777159"
+      "sha256": "5e278c84e343b1bbd096fc22e544069552cd532f8f3bfa3df42d2c1ecd74d251"
     },
     "compose.yaml": {
-      "sha256": "d00c7c9c83d050b33ce94964967f98c1815f7107f746b7485712701aa142983a"
+      "sha256": "ddbb7eec7399521b4ce42e0cd554ff50b592a98dc1ebae858773f43e89e513cd"
     },
     "README.md": {
       "sha256": "28e6189b1d623facf73bc068d7cf23637ca78408d0189a77fd5e91627ef77418"
@@ -17,17 +17,17 @@
   },
   "images": {
     "app": {
-      "reference": "etherpad/etherpad@sha256:e064a600727b6849c126bb4c21ec2f4881d0dce41f835fe80ae9e8eec04d67ee",
+      "reference": "etherpad/etherpad@sha256:de6b8d65ef820206bead20296c3734e50eeb3d4ac9c02c153128a3a0f8a61dbb",
       "repository": "etherpad/etherpad",
-      "tag": "3.3.27",
+      "tag": "3.3.28",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:3ea7fec4e0c5978d278dbdc3e4e6ce796d1fff04926af053cd26340d19eeba52",
-      "appVersion": "3.3.27",
-      "imageCreated": "2026-12-14T22:54:00Z",
+      "platformDigest": "sha256:b6e82efda00f3d4342ece42360e462ee84523fee42c62876e581026d27ad12ca",
+      "appVersion": "3.3.28",
+      "imageCreated": "2026-12-18T09:43:46Z",
       "source": "https://hub.docker.com/r/etherpad/etherpad"
     },
     "postgres": {
-      "reference": "postgres@sha256:2e7e6344f4d7374d441fadcf75f78025c797f3cc96938d7af60b733f10b43fe4",
+      "reference": "postgres@sha256:9b8a3e9df409af98166c2faa940273f65a7a09fe4d5639c12027106aaaf3f8c1",
       "repository": "postgres",
       "tag": "15-alpine",
       "platform": "linux/amd64",
@@ -39,19 +39,19 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-17",
+    "date": "2026-12-20",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "3.3.27",
+      "app": "3.3.28",
       "postgres": "15-alpine"
     },
     "notes": [
-      "Digest of app resolved 2026-12-17 via registry API (scripts/catalog-pin.mjs; etherpad/etherpad:3.3.27); image config: ExposedPorts 9001/tcp, Volumes none, User etherpad.",
-      "Digest of postgres resolved 2026-12-17 via registry API (scripts/catalog-pin.mjs; postgres:15-alpine); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Smoke run 2026-12-17T11:48:33.534Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 18 (3.3.26) healthy after 11 s, still healthy 60 s later; updated to revision 19 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 19 healthy after 11 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-20 via registry API (scripts/catalog-pin.mjs; etherpad/etherpad:3.3.28); image config: ExposedPorts 9001/tcp, Volumes none, User etherpad.",
+      "Digest of postgres resolved 2026-12-20 via registry API (scripts/catalog-pin.mjs; postgres:15-alpine); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Smoke run 2026-12-20T10:59:15.597Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 19 (3.3.27) healthy after 11 s, still healthy 60 s later; updated to revision 20 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 20 healthy after 12 s, still healthy 60 s later."
     ]
   },
   "assets": {
