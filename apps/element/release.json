@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "element",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "d1fe1c2ca8fa91d396d9d4cd4d13f5747dca3faf7ace651a578fa8732ae41711"
+      "sha256": "c0f9eed9182f0cdf9771579053f700dd174e256c751ce4403053123a4c09b8a5"
     },
     "compose.yaml": {
-      "sha256": "81b9c1b55919678e3b81b4c04efb0429f6496cc2a086865ea1b152d973acd17a"
+      "sha256": "0cd7a9f08123d29302db418855b679a5548b3fe213a03e659d734cf8daa3bf99"
     },
     "README.md": {
       "sha256": "ca82cf2e8d7c018eb49d7c3b8788734b47f9acaccdd0668e5fb368145768e1b3"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "vectorim/element-web@sha256:c2b5003ba626200e03064a1d4abbd8328e332a7352f125956fe57f085709ab8a",
+      "reference": "vectorim/element-web@sha256:12705b22eedb9345ea42b882e6296730b4c335e4dc02b7831ca2abeb79a9b99f",
       "repository": "vectorim/element-web",
-      "tag": "v1.12.37",
+      "tag": "v1.12.38",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:19a9145db08a091e63dea35dd67aab747229d694f1868f3aaa4a2cc86ec890da",
-      "appVersion": "1.12.37",
-      "imageCreated": "2026-12-15T13:36:22Z",
+      "platformDigest": "sha256:4aef4062d9b9086e5f2d491fa98b856e55259c56841cd3eae2f5864cdb58a719",
+      "appVersion": "1.12.38",
+      "imageCreated": "2026-12-17T13:35:03Z",
       "source": "https://hub.docker.com/r/vectorim/element-web"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-18",
+    "date": "2026-12-20",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "1.12.37"
+      "web": "1.12.38"
     },
     "notes": [
-      "Digest of web resolved 2026-12-18 via registry API (scripts/catalog-pin.mjs; vectorim/element-web:v1.12.37); image config: ExposedPorts 8080/tcp, Volumes none, User nginx.",
-      "Smoke run 2026-12-18T11:29:35.652Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (1.12.36) healthy after 3 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 9 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-20 via registry API (scripts/catalog-pin.mjs; vectorim/element-web:v1.12.38); image config: ExposedPorts 8080/tcp, Volumes none, User nginx.",
+      "Smoke run 2026-12-20T10:56:29.144Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (1.12.37) healthy after 1 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 10 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {

@@ -5,8 +5,8 @@ metadata:
   name: Element
   description: A glossy Matrix collaboration client for the web.
 release:
-  revision: "9"
-  version: "1.12.37"
+  revision: "10"
+  version: "1.12.38"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml
