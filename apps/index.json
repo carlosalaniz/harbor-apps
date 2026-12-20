@@ -190,7 +190,7 @@
       "dir": "ghostfolio"
     },
     "gitea": {
-      "revision": "1",
+      "revision": "2",
       "dir": "gitea"
     },
     "gitea-mirror": {
