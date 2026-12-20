@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/aalmenar/baikal@sha256:4ff2a359071566ae54966ba72ca45da792c6cb8bc73121f584d2118f1de0210d # tag: 0.13.1-r1-nginx
+    image: ghcr.io/aalmenar/baikal@sha256:9c2bffb5337c5579736a3c1c5554b89760ce325c755fab8923986e375714e615 # tag: 0.13.1-r2-nginx
     volumes:
       - {type: volume, source: config, target: "/var/www/baikal/config"}
       - {type: volume, source: specific, target: "/var/www/baikal/Specific"}
