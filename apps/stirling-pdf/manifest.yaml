@@ -5,8 +5,8 @@ metadata:
   name: Stirling PDF
   description: "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere"
 release:
-  revision: "10"
-  version: "3.6.1"
+  revision: "11"
+  version: "3.6.2"
   minHarbor: 0.28.4
 deployment:
   compose: compose.yaml

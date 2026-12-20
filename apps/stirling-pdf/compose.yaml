@@ -1,6 +1,6 @@
 services:
   app:
-    image: stirlingtools/stirling-pdf@sha256:50d14668b3354152f5f8ed50be3daef98225cf6266a9531c131f15f580281055 # tag: 3.6.1
+    image: stirlingtools/stirling-pdf@sha256:0f41c2a866925e049394adcc1cd00347501038ee30cacddf4b3a74fb0aae9660 # tag: 3.6.2
     environment:
       DOCKER_ENABLE_SECURITY: "false"
       INSTALL_BOOK_AND_ADVANCED_HTML_OPS: "true"

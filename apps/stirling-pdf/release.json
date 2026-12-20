@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "stirling-pdf",
-    "revision": "10"
+    "revision": "11"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2ce6ee0cecde867689ae79ee97b5964ea78fba140ee2243a88ce419ed01361cf"
+      "sha256": "80de7efdf812f1d8f93a10eff63d69449a97fd2b525d918c77accf4fe5358761"
     },
     "compose.yaml": {
-      "sha256": "b608ac746fb09be6e93e6e31bb18eeebd30f0a3355dd8b3b69d6aefc1b8c9b42"
+      "sha256": "da14aa55ffcc594fa6d6a9a92766b2493753ce93319568cb2067e72dbaf3f084"
     },
     "README.md": {
       "sha256": "7f33dc1e7c5a5398135f2ae3872546b7c24827d0c65807889b54ad7ae7b55aac"
@@ -17,29 +17,29 @@
   },
   "images": {
     "app": {
-      "reference": "stirlingtools/stirling-pdf@sha256:50d14668b3354152f5f8ed50be3daef98225cf6266a9531c131f15f580281055",
+      "reference": "stirlingtools/stirling-pdf@sha256:0f41c2a866925e049394adcc1cd00347501038ee30cacddf4b3a74fb0aae9660",
       "repository": "stirlingtools/stirling-pdf",
-      "tag": "3.6.1",
+      "tag": "3.6.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:7548b651caf3cffb3b4f93dbafb958fafea1f9e525383646d0bb627b9790f02f",
-      "appVersion": "3.6.1",
-      "imageCreated": "2026-12-13T15:35:57Z",
+      "platformDigest": "sha256:2ca1429d6ed492578c0eb8c19853f125e0cb4f175197afd083336d12b59d1351",
+      "appVersion": "3.6.2",
+      "imageCreated": "2026-12-17T23:17:12Z",
       "source": "https://hub.docker.com/r/stirlingtools/stirling-pdf"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-16",
+    "date": "2026-12-20",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "3.6.1"
+      "app": "3.6.2"
     },
     "notes": [
-      "Digest of app resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; stirlingtools/stirling-pdf:3.6.1); image config: ExposedPorts 8080/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-16T01:21:42.807Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (3.6.0) healthy after 18 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 19 s, still healthy 60 s later; fresh install of revision 10 healthy after 17 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-20 via registry API (scripts/catalog-pin.mjs; stirlingtools/stirling-pdf:3.6.2); image config: ExposedPorts 8080/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-20T11:01:46.255Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 10 (3.6.1) healthy after 15 s, still healthy 60 s later; updated to revision 11 without a rollback, healthy after 15 s, still healthy 60 s later; fresh install of revision 11 healthy after 15 s, still healthy 60 s later."
     ]
   },
   "assets": {
