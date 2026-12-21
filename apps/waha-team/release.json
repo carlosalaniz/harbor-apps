@@ -29,17 +29,17 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "0.17.2"
+      "app": "0.18.0"
     },
     "notes": [
-      "Smoke run 2026-12-19T23:41:41.980Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 44 (0.17.1) healthy after 2 s, still healthy 60 s later; updated to revision 45 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 45 healthy after 1 s, still healthy 60 s later.",
-      "Digest of app resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.18.0); image config: ExposedPorts 8080/tcp, Volumes none, User node."
+      "Digest of app resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.18.0); image config: ExposedPorts 8080/tcp, Volumes none, User node.",
+      "Smoke run 2026-12-21T16:31:51.029Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 45 (0.17.2) healthy after 5 s, still healthy 60 s later; updated to revision 46 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 46 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
