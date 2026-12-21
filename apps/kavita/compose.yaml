@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/kareadita/kavita@sha256:31181a32f0dda73cae68721867028a7253d57881b58bea5754cd9e578e75421a # tag: 0.9.1
+    image: ghcr.io/kareadita/kavita@sha256:699638256eaf484bb634deb9a68dbf93b9aeb77562bfe2f90c9b57dbdfff2571 # tag: 0.9.2
     # The image's ENTRYPOINT is bash and its CMD /entrypoint.sh; this command runs one step first. If upstream
     # ever changes that ENTRYPOINT, these arguments are silently ignored (see updates.json note for kavita).
     # Harbor's proxies (the secure LAN relay, tailscale serve, Caddy) reach Kavita from this network's

@@ -5,7 +5,7 @@ metadata:
   name: "Kavita"
   description: "Reading server for your manga, comics and ebooks: read in the browser, keep progress per person, and sync with e-readers over OPDS and KOReader."
 release:
-  revision: "1"
+  revision: "2"
   # presentation.source needs Harbor 0.30.0 (decision 164).
   minHarbor: "0.30.0"
 deployment:
@@ -54,4 +54,4 @@ presentation:
   developer: "Kavita contributors"
   website: https://www.kavitareader.com
   source: https://github.com/Kareadita/Kavita
-  releaseNotes: "Kavita 0.9.1. Your book folder is mounted read-only. Kavita is told to trust Harbor's own proxies, so the links it builds (OPDS, EPUB pictures and styles) should follow the address you opened, the secure LAN address included."
+  releaseNotes: "Kavita 0.9.2. Your book folder is mounted read-only. Kavita is told to trust Harbor's own proxies, so the links it builds (OPDS, EPUB pictures and styles) should follow the address you opened, the secure LAN address included."
