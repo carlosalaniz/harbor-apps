@@ -382,7 +382,7 @@
       "dir": "nutstash-wallet"
     },
     "ollama": {
-      "revision": "13",
+      "revision": "14",
       "dir": "ollama"
     },
     "omnitools": {
