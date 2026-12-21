@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "ghost",
-    "revision": "18"
+    "revision": "19"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "5f8fa03ac2af1987af20d34090824a0ea265fa926984cf02a185642a7b830ba5"
+      "sha256": "29f4d8265db22837250e24cef44887b2bcb8d8d63f5302802655bdc0cbeb8faf"
     },
     "compose.yaml": {
-      "sha256": "9e9e2aed0afcefcfe6669429fe68b0be392dca82b3ea095f18e53a626bfa461c"
+      "sha256": "7804ad144a04d4b5dfc42e2bb044eb3f8d6f25dff7d2dfd0f721dbf90d6d268b"
     },
     "README.md": {
       "sha256": "d23ede1554017f92cea18cc3dd83fb00f3a356d84bbfb20d52c7c408a3ac7e6a"
@@ -17,13 +17,13 @@
   },
   "images": {
     "web": {
-      "reference": "ghost@sha256:d5a5dca9acc07ce0b7c84cd9c7aceacbe0270742b6c40dbf2fa88072b4cfb570",
+      "reference": "ghost@sha256:dcde808eec117c9780bd6eb50152016088e78d02e113fbf5d5b75075b76e2555",
       "repository": "ghost",
-      "tag": "6.84.2",
+      "tag": "6.85.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c55073f8648af99a06a51af1352b3d8ce40d1ab8b1830a80c73c053af131a84a",
-      "appVersion": "6.84.2",
-      "imageCreated": "2026-12-18T00:04:27Z",
+      "platformDigest": "sha256:ba3d451c0fbd699cf669d4e83e37d117e032d4b069fd50246773b9ed7a6e9ba5",
+      "appVersion": "6.85.0",
+      "imageCreated": "2026-12-19T03:47:21Z",
       "source": "https://hub.docker.com/_/ghost"
     },
     "db": {
@@ -39,19 +39,19 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "6.84.2",
+      "web": "6.85.0",
       "db": "8.4.13"
     },
     "notes": [
-      "Digest of web resolved 2026-12-20 via registry API (scripts/catalog-pin.mjs; ghost:6.84.2); image config: ExposedPorts 2368/tcp, Volumes /var/lib/ghost/content, User root.",
-      "Digest of db resolved 2026-12-20 via registry API (scripts/catalog-pin.mjs; mysql:8.4.13); image config: ExposedPorts 3306/tcp,33060/tcp, Volumes /var/lib/mysql, User root.",
-      "Smoke run 2026-12-20T10:57:46.264Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 17 (6.84.1) healthy after 19 s, still healthy 60 s later; updated to revision 18 without a rollback, healthy after 12 s, still healthy 60 s later; fresh install of revision 18 healthy after 18 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; ghost:6.85.0); image config: ExposedPorts 2368/tcp, Volumes /var/lib/ghost/content, User root.",
+      "Digest of db resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; mysql:8.4.13); image config: ExposedPorts 3306/tcp,33060/tcp, Volumes /var/lib/mysql, User root.",
+      "Smoke run 2026-12-21T13:12:32.078Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 18 (6.84.2) healthy after 19 s, still healthy 60 s later; updated to revision 19 without a rollback, healthy after 13 s, still healthy 60 s later; fresh install of revision 19 healthy after 19 s, still healthy 60 s later."
     ]
   },
   "assets": {
