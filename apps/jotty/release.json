@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "jotty",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8c2f68ab73d14281e8f72fc5bef0ccf8848d8f0495160dee012733ca467d5592"
+      "sha256": "95ac222800433f189ce164126158aa168035c522d52cc11c4f12904e030249f7"
     },
     "compose.yaml": {
-      "sha256": "4735823ed3b4f885cfc692820cc42b3b47e262f99e4fb78260fc90bb461fd20e"
+      "sha256": "d1d70919384cba7fd31616ba5887508a535811cd935da413331d5505cd96c3da"
     },
     "README.md": {
       "sha256": "c914ebca662fc3044c34c2d47661ea1ba20c9fcded4591363766ae46c5a9ebdb"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/fccview/jotty@sha256:e4a6e0090e543b6d4add4cd6aec8bd6e0ff8f8ac63811b1f8eb0fd88186d79e5",
+      "reference": "ghcr.io/fccview/jotty@sha256:120aa34a66ae5a496c9a56810737199a9df394b268ea657a9945537b8a93936a",
       "repository": "ghcr.io/fccview/jotty",
-      "tag": "1.31.0",
+      "tag": "1.32.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:247b2a02242ca92b7e4f562708a3f752a5d9ba83cc59db6f7e8c6b693fb774b6",
-      "appVersion": "1.31.0",
-      "imageCreated": "2026-12-13T08:41:50Z",
+      "platformDigest": "sha256:3a8adfc4e4867d5d421334ff085c9deb96279dabeb43f0d477fc9890fb398142",
+      "appVersion": "1.32.0",
+      "imageCreated": "2026-12-17T20:40:30Z",
       "source": "https://ghcr.io/fccview/jotty"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-16",
+    "date": "2026-12-21",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "1.31.0"
+      "web": "1.32.0"
     },
     "notes": [
-      "Digest of web resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; ghcr.io/fccview/jotty:1.31.0); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-16T01:30:26.150Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (1.30.0) healthy after 4 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 18 s, still healthy 60 s later; fresh install of revision 5 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; ghcr.io/fccview/jotty:1.32.0); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-21T13:11:55.971Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (1.31.0) healthy after 3 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 17 s, still healthy 60 s later; fresh install of revision 6 healthy after 2 s, still healthy 60 s later."
     ]
   },
   "assets": {
