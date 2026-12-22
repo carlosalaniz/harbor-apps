@@ -2,15 +2,32 @@
 # its author's name. One Node process on port 8080: the JSON API, the web app, and the browsers' live socket. Its
 # database (SQLite) and copies of media files live on the data volume. It reaches WAHA (and Android Link) at the
 # addresses Harbor's links give it, or the ones an admin types in the app, and reads WAHA's events over WAHA's own
-# WebSocket: nothing has to reach WAHA Team except browsers.
+# WebSocket: nothing has to reach WAHA Team except browsers. Signal numbers go through the bundled Signal bridge.
 services:
   app:
-    image: ghcr.io/carlosalaniz/waha-team@sha256:5710ec402bb53cba9d1f54dab8b95563818cdd1538d3b40b6e1d3cbab96980f7 # tag: 0.18.0
+    image: ghcr.io/carlosalaniz/waha-team@sha256:075606ec7b383271ec3e847ab83a1f930f1c2cde7c9e0c456ac15429615c74bd # tag: 0.19.1
     environment:
       DATA_DIR: /data
       PORT: "8080"
       WAHA_SESSION: default
+      # the Signal bridge below: Signal numbers go through it
+      SIGNAL_URL: http://signal:8080
     volumes:
       - {type: volume, source: data, target: /data}
+    depends_on:
+      signal:
+        condition: service_started
+  # The Signal bridge WAHA Team ships (signal-cli-rest-api 0.102, with signal-cli's JSON-RPC at port 6002 for message
+  # requests; github.com/carlosalaniz/waha-team, signal-bridge/): Signal accounts linked to it as linked devices, by the
+  # QR code WAHA Team shows. Only WAHA Team reaches it, on the app's own network; its accounts' keys live on its volume.
+  signal:
+    image: ghcr.io/carlosalaniz/waha-team@sha256:311ffc21ac539979be38e8b2349da5f8fe05587d7bc3e45943fd09d280c2809e # tag: signal-bridge-0.102-1
+    environment:
+      MODE: json-rpc
+      # messages that arrive while WAHA Team isn't listening wait for it
+      JSON_RPC_RECEIVE_MODE: manual
+    volumes:
+      - {type: volume, source: signal, target: /home/.local/share/signal-cli}
 volumes:
   data: {}
+  signal: {}
