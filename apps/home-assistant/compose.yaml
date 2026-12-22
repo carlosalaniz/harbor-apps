@@ -4,7 +4,7 @@ services:
     # /run/service/home-assistant: its Restart button exits with code 100 and s6 starts it again. The image skips
     # s6 whenever a command is given, so this package sets none; Harbor's proxy settings are written by the
     # manifest's after-start hook instead.
-    image: ghcr.io/home-assistant/home-assistant@sha256:03c0f60f78b6957be16883a996aca11ba3b8bb9cdde4110e6f926a85cdcb2c6d # tag: 2026.12.2
+    image: ghcr.io/home-assistant/home-assistant@sha256:fa89e5dd48140095bf5294949a4c8fdf5fd1bcf25bd2ef5b94638a68a140bbae # tag: 2026.12.3
     volumes:
       - {type: volume, source: config, target: /config}
 volumes:
