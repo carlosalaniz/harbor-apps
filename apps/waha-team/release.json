@@ -39,18 +39,19 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "0.18.0"
+      "app": "0.19.1",
+      "signal": "signal-bridge-0.102-1"
     },
     "notes": [
-      "Smoke run 2026-12-21T16:31:51.029Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 45 (0.17.2) healthy after 5 s, still healthy 60 s later; updated to revision 46 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 46 healthy after 1 s, still healthy 60 s later.",
       "Digest of app resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.19.1); image config: ExposedPorts 8080/tcp, Volumes none, User node.",
-      "Digest of signal resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:signal-bridge-0.102-1); image config: ExposedPorts 6002/tcp,8080/tcp, Volumes none, User signal-api."
+      "Digest of signal resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:signal-bridge-0.102-1); image config: ExposedPorts 6002/tcp,8080/tcp, Volumes none, User signal-api.",
+      "Smoke run 2026-12-22T00:29:37.905Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 46 (0.18.0) healthy after 2 s, still healthy 60 s later; updated to revision 47 without a rollback, healthy after 21 s, still healthy 60 s later; fresh install of revision 47 healthy after 21 s, still healthy 60 s later."
     ]
   },
   "assets": {
