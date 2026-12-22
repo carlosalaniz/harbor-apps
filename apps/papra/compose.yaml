@@ -1,6 +1,6 @@
 services:
   server:
-    image: ghcr.io/papra-hq/papra@sha256:d1f596a35332ad04d8a69d88a5e19bc82acd47f2bc2fe687dd2145b1ef5a8b19 # tag: 26.7.1-rootless
+    image: ghcr.io/papra-hq/papra@sha256:05f71d94948fb63b3db76154e292cf5a81521ee15f9f0289a39633b6f2f5e678 # tag: 26.8.0-rootless
     volumes:
       - {type: volume, source: data, target: "/app/app-data"}
 volumes:
