@@ -3,10 +3,10 @@ kind: Application
 metadata:
   id: waha-team
   name: "WAHA Team"
-  description: "WhatsApp numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
+  description: "WhatsApp and Signal numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
 release:
-  revision: "46"
-  version: 0.18.0
+  revision: "47"
+  version: 0.19.1
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
   minHarbor: "0.43.0"
 deployment:
@@ -14,6 +14,7 @@ deployment:
   multiInstance: true
   services:
     app: application
+    signal: infrastructure
 endpoints:
   web:
     service: app
@@ -40,6 +41,10 @@ storage:
   - id: data
     composeVolume: data
     purpose: "Accounts, chats and messages, claims, copies of media files, notification subscriptions"
+    retention: retain
+  - id: signal
+    composeVolume: signal
+    purpose: "The Signal bridge's linked accounts and their keys"
     retention: retain
 secrets:
   - id: admin-password
@@ -119,10 +124,10 @@ settings:
       - {service: app, environment: HISTORY_DEPTH}
 presentation:
   tagline: "One WhatsApp number, your whole team"
-  sizeHint: "About 250 MB, plus copies of media files"
+  sizeHint: "About 900 MB with the bundled Signal bridge, plus copies of media files"
   category: productivity
   icon: icon.png
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/waha-team
   source: https://github.com/carlosalaniz/waha-team
-  releaseNotes: "0.18.0: Sales Agent v3 has a Routing tab: pick the playbook for new chats by business hours, and for leads by the Leads list they came from. 0.17.2: a deleted message shows what it said when you click it. 0.17.1: Sales Agent v3's Reach out explains the queue and opens Leads. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. 0.16.0: a menu with names (the number switcher at the top, Workspace settings at the foot); settings fold into sections with a summary; a Numbers page adds, edits and removes numbers; each number's AI keys, KT Stores and sending limits are in its Settings › Plugins; a New QR code button; links in chats. 0.15.0: the Qualifier shows countdowns and reads the chats you already have. 0.14.0: copy the Qualifier's settings from another number. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."
+  releaseNotes: "0.19.1: Signal numbers: add a number on Signal, link it by QR, and the team answers it like a WhatsApp one (texts, files, voice notes, groups, reactions, edits); replying accepts a message request; the Signal bridge comes bundled. 0.18.0: Sales Agent v3 has a Routing tab: pick the playbook for new chats by business hours, and for leads by the Leads list they came from. 0.17.2: a deleted message shows what it said when you click it. 0.17.1: Sales Agent v3's Reach out explains the queue and opens Leads. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."
