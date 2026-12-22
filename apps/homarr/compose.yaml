@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/homarr-labs/homarr@sha256:8f697d0d94c04170708d2ea0aa42420ace43ad741639dcb325e232bc1c8bcabc # tag: v2.16.0
+    image: ghcr.io/homarr-labs/homarr@sha256:b0b3ce2b5c025331b78c899938eefc56e073bfe973cb387a0d44957cf60ef33a # tag: v2.17.1
     volumes:
       - {type: volume, source: data, target: "/appdata"}
 volumes:
