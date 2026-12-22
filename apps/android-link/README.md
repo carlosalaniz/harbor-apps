@@ -11,8 +11,11 @@ on the phone: it uses Android's own Wireless debugging.
   code screens) accept these.
 - **Shell**: a command line on each phone, with history.
 - **Automation**: scripts that drive a phone, written in TypeScript and run safely on the server (no browser needed
-  while they run). The first one, *Link WhatsApp with a code*, links WhatsApp Web or the desktop app to the phone's
-  WhatsApp with the code the computer shows.
+  while they run). *Link WhatsApp with a code* and *Link WhatsApp Business with a code* link WhatsApp Web or the
+  desktop app to the phone's WhatsApp with the code the computer shows, in the profile you pick (personal, work, a
+  clone or a private space each have their own copy).
+- **Apps and profiles**: Android Link reads each phone's profiles and installed apps when it is paired, and keeps
+  them for scripts and for programs (`/api/phones/{id}/profiles` and `/apps`).
 - **For programs and AI agents**: everything the page does is an API call. Settings links to the API documentation
   (Swagger) and to `/api/discovery`, which tells an agent what it can do.
 
