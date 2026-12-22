@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "wizarr",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1248450163cd34fe35b434f2631424c077abd80c4046ede6101a5345d456eca3"
+      "sha256": "176df6dc9a173c4ee9996de8c5ef59f2a4d30d89d0e36bd746cf2ad58def8cad"
     },
     "compose.yaml": {
-      "sha256": "51c01972b65990b12125a25d709a228acb20596cc914942a539d0fc91990b222"
+      "sha256": "bb9715a9d9e31224d8149c56553c484e007ca795a0cfbc3169b51e76d0f722bb"
     },
     "README.md": {
       "sha256": "c3ae3122ae75461b41d8f47c901bf0f791861b835079a04b79ce3dcc0c1659b4"
@@ -17,29 +17,29 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/wizarrrr/wizarr@sha256:cb78c7c581229792c3534bd1a720b586aeb14347532a08d27888fe11610c623f",
+      "reference": "ghcr.io/wizarrrr/wizarr@sha256:c5e72cc23defa344c26d69cb99769f4aaf6c063ee163ed23d07c6bb0d9d57354",
       "repository": "ghcr.io/wizarrrr/wizarr",
-      "tag": "v2026.12.0",
+      "tag": "v2026.12.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:93d56fc27d49f487e3fb3bba54fee11d51901f79dadc75f4a46881db2cadcfdc",
-      "appVersion": "2026.12.0",
-      "imageCreated": "2026-12-01T14:08:57Z",
+      "platformDigest": "sha256:e35f3a120ccf109eaebb40387b582131284064f3c59937c82d02c46ec80c3ea4",
+      "appVersion": "2026.12.1",
+      "imageCreated": "2026-12-20T12:04:10Z",
       "source": "https://ghcr.io/wizarrrr/wizarr"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-06",
+    "date": "2026-12-22",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "2026.12.0"
+      "app": "2026.12.1"
     },
     "notes": [
-      "Digest of app resolved 2026-12-06 via registry API (scripts/catalog-pin.mjs; ghcr.io/wizarrrr/wizarr:v2026.12.0); image config: ExposedPorts 5690/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-06T14:41:47.077Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2026.10.1-patch.1) healthy after 7 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 4 healthy after 5 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/wizarrrr/wizarr:v2026.12.1); image config: ExposedPorts 5690/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-22T12:49:42.150Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (2026.12.0-patch.1) healthy after 8 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 5 healthy after 5 s, still healthy 60 s later."
     ]
   },
   "assets": {
