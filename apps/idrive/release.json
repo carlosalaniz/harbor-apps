@@ -28,10 +28,18 @@
     }
   },
   "qualification": {
-    "status": "pending",
-    "date": "2026-12-22",
+    "status": "passed",
+    "date": "2026-12-23",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
+    "hostOs": "Ubuntu 24.04.5 LTS x86_64",
+    "appVersions": {
+      "app": "0.1.0"
+    },
     "notes": [
-      "Digest of app resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-idrive:0.1.0); image config: ExposedPorts 8000/tcp,8080/tcp, Volumes /data,/opt/IDriveForLinux, User root."
+      "Digest of app resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-idrive:0.1.0); image config: ExposedPorts 8000/tcp,8080/tcp, Volumes /data,/opt/IDriveForLinux, User root.",
+      "Smoke run 2026-12-23T01:05:34.635Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 1 healthy after 2 s, still healthy 60 s later."
     ]
   },
   "assets": {
