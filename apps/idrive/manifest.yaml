@@ -5,8 +5,8 @@ metadata:
   name: "IDrive"
   description: "Back up your apps to your IDrive account (the personal backup plan). Harbor encrypts every backup first; this app sends it to IDrive and keeps no second copy on this machine."
 release:
-  revision: "1"
-  version: "0.1.0"
+  revision: "2"
+  version: "0.1.1"
   # provides.backupPlace (decision 227)
   minHarbor: "0.54.0"
 deployment:
@@ -72,4 +72,4 @@ presentation:
   developer: "Harbor"
   website: https://github.com/carlosalaniz/harbor/tree/main/images/idrive
   source: https://github.com/carlosalaniz/harbor/tree/main/images/idrive
-  releaseNotes: "First release: sign in to IDrive (two-factor, private key), then add it as a backup place. Each backup file goes to IDrive and is removed here once IDrive confirms it; restores bring files back on demand. Needs Harbor 0.54.0."
+  releaseNotes: "0.1.1: a fresh install now finds its IDrive backup location by itself; before, Settings → Backups could only answer 503 until IDrive had run a job of its own. The page says Not ready for Harbor yet until it is. Needs Harbor 0.54.0."
