@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "id": "idrive",
+    "revision": "1"
+  },
+  "files": {
+    "manifest.yaml": {
+      "sha256": "b237259313aacfc361cf114a3afbcd8374820b8aa82fe0593fab271e54323262"
+    },
+    "compose.yaml": {
+      "sha256": "f50c272db8751f6adcc350dc86ca5ebaa36803a382ad7cdb1b19322bff38e35f"
+    },
+    "README.md": {
+      "sha256": "b2eeb90876d5d3960312050750f059d26fa622380a3df6da3da711c8af4f8ff7"
+    }
+  },
+  "images": {
+    "app": {
+      "reference": "ghcr.io/carlosalaniz/harbor-idrive@sha256:5d2b58dc8dd8859c9185fc3856206785fdcad75218d6e44cd2551d8ee2d6bc8f",
+      "repository": "ghcr.io/carlosalaniz/harbor-idrive",
+      "tag": "0.1.0",
+      "platform": "linux/amd64",
+      "platformDigest": "sha256:eb592e99577fd514c704a642f5be28fb00a08c6d2e4248a93b4079155ee24937",
+      "appVersion": "0.1.0",
+      "imageCreated": "2026-12-23T00:30:29Z",
+      "source": "https://ghcr.io/carlosalaniz/harbor-idrive"
+    }
+  },
+  "qualification": {
+    "status": "passed",
+    "date": "2026-12-23",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
+    "hostOs": "Ubuntu 24.04.5 LTS x86_64",
+    "appVersions": {
+      "app": "0.1.0"
+    },
+    "notes": [
+      "Digest of app resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-idrive:0.1.0); image config: ExposedPorts 8000/tcp,8080/tcp, Volumes /data,/opt/IDriveForLinux, User root.",
+      "Smoke run 2026-12-23T01:05:34.635Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 1 healthy after 2 s, still healthy 60 s later."
+    ]
+  },
+  "assets": {
+    "icon.svg": {
+      "sha256": "73f5620ea077de0aef18df356772f311e658661a5f6d959a19cf53c1b221ba27"
+    }
+  }
+}

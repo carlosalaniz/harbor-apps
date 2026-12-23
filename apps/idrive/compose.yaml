@@ -1,0 +1,15 @@
+services:
+  app:
+    image: ghcr.io/carlosalaniz/harbor-idrive@sha256:5d2b58dc8dd8859c9185fc3856206785fdcad75218d6e44cd2551d8ee2d6bc8f # tag: 0.1.0
+    # VAULT_PASSWORD comes from the generated secret vault-password
+    environment:
+      PORT: "8080"
+      VAULT_PORT: "8000"
+      DATA_DIR: /data
+      LOCAL_LIMIT_MB: "1024"
+    volumes:
+      - {type: volume, source: data, target: /data}
+      - {type: volume, source: client, target: /opt/IDriveForLinux}
+volumes:
+  data: {}
+  client: {}
