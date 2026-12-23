@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/carlosalaniz/harbor-idrive@sha256:5d2b58dc8dd8859c9185fc3856206785fdcad75218d6e44cd2551d8ee2d6bc8f # tag: 0.1.0
+    image: ghcr.io/carlosalaniz/harbor-idrive@sha256:2bfc63a34fafb628d3accfbf6c47fda08ecceb64ec25b3d936db785a0c41240f # tag: 0.1.1
     # VAULT_PASSWORD comes from the generated secret vault-password
     environment:
       PORT: "8080"
