@@ -5,8 +5,8 @@ metadata:
   name: DocuSeal
   description: Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
 release:
-  revision: "14"
-  version: "3.4.3"
+  revision: "15"
+  version: "3.4.4"
 deployment:
   compose: compose.yaml
   multiInstance: true
