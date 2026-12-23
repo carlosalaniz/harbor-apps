@@ -233,6 +233,10 @@
       "revision": "5",
       "dir": "hortusfox"
     },
+    "idrive": {
+      "revision": "1",
+      "dir": "idrive"
+    },
     "immich": {
       "revision": "11",
       "dir": "immich"

@@ -1,0 +1,75 @@
+apiVersion: harbor/v1alpha1
+kind: Application
+metadata:
+  id: idrive
+  name: "IDrive"
+  description: "Back up your apps to your IDrive account (the personal backup plan). Harbor encrypts every backup first; this app sends it to IDrive and keeps no second copy on this machine."
+release:
+  revision: "1"
+  version: "0.1.0"
+  # provides.backupPlace (decision 227)
+  minHarbor: "0.54.0"
+deployment:
+  compose: compose.yaml
+  multiInstance: false
+  services:
+    app: application
+endpoints:
+  web:
+    service: app
+    containerPort: 8080
+    scheme: http
+    exposure: direct
+    browserContext: ordinary
+  # restic's REST protocol, for Harbor's backups only (Harbor reaches it on 127.0.0.1 with the generated password)
+  vault:
+    service: app
+    containerPort: 8000
+    scheme: http
+    exposure: direct
+    browserContext: ordinary
+    kind: api
+health:
+  endpoint: web
+  # answers before IDrive's client is installed or anyone signed in
+  path: /healthz
+  expectedStatus: [200]
+  timeoutSeconds: 5
+  deadlineSeconds: 60
+ui:
+  primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open IDrive and sign in with your IDrive account (two-factor and a private key work). Then add it in Settings → Backups → Add a place."
+provides:
+  backupPlace:
+    endpoint: vault
+    path: /restic
+    username: harbor
+    passwordSecret: vault-password
+    delivery: relay
+secrets:
+  - id: vault-password
+    bytes: 32
+    encoding: hex
+    retention: retain
+    bindings:
+      - {service: app, environment: VAULT_PASSWORD}
+storage:
+  - id: data
+    composeVolume: data
+    purpose: "The upload buffer (1 GB at most), restic's config and keys, and the list of what IDrive holds"
+    retention: retain
+  - id: client
+    composeVolume: client
+    purpose: "IDrive's Linux client and its sign-in"
+    retention: retain
+presentation:
+  tagline: "Your backups on IDrive, no second copy here"
+  sizeHint: "About 250 MB with IDrive's client; up to 1 GB more while sending"
+  category: files
+  icon: icon.svg
+  developer: "Harbor"
+  website: https://github.com/carlosalaniz/harbor/tree/main/images/idrive
+  source: https://github.com/carlosalaniz/harbor/tree/main/images/idrive
+  releaseNotes: "First release: sign in to IDrive (two-factor, private key), then add it as a backup place. Each backup file goes to IDrive and is removed here once IDrive confirms it; restores bring files back on demand. Needs Harbor 0.54.0."
