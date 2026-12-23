@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "waha-team",
-    "revision": "48"
+    "revision": "49"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "22e241a4c4ec0b92f65a49c8a39663f0efba2e45d8dbb68bd125637d9346480d"
+      "sha256": "0603a31f0b1e02eb7a211b4d9e1f3a94795ffba9f58c811fcc1ef0aad1ef9b42"
     },
     "compose.yaml": {
-      "sha256": "dc11639cc174bd9378e51164a2ecc2d2b75559114329bdb4e56751a0ef5883c7"
+      "sha256": "39257714ea8087d4ba3fc4d01c22e46918750567b537f41dcec72c3869bcc477"
     },
     "README.md": {
       "sha256": "474e20de089fde9234621792d0322ad7b2ebe7034821b29106d979b5f10c5ba5"
@@ -17,13 +17,13 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/carlosalaniz/waha-team@sha256:2858c833a90b3606058a43f0bff845c502a31e13d05c2e2c9af9d594f8fd8eaa",
+      "reference": "ghcr.io/carlosalaniz/waha-team@sha256:1001a6e2818bd3eabf371c8b4fbae9b1c7b30c0b980d16533e6b123a6b8d8887",
       "repository": "ghcr.io/carlosalaniz/waha-team",
-      "tag": "0.19.2",
+      "tag": "0.19.3",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:211adb35998626dacca4b5600348289e7d95065fc12912b6063d4f9c6f6c90e0",
-      "appVersion": "0.19.2",
-      "imageCreated": "2026-12-22T06:07:46Z",
+      "platformDigest": "sha256:69d180c71b33f78abc1ae67e421eaf4be9c98e569900031de57b7c22c827a1d8",
+      "appVersion": "0.19.3",
+      "imageCreated": "2026-12-23T19:05:47Z",
       "source": "https://ghcr.io/carlosalaniz/waha-team"
     },
     "signal": {
@@ -49,9 +49,9 @@
       "signal": "signal-bridge-0.102-1"
     },
     "notes": [
-      "Digest of app resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.19.2); image config: ExposedPorts 8080/tcp, Volumes none, User node.",
-      "Digest of signal resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:signal-bridge-0.102-1); image config: ExposedPorts 6002/tcp,8080/tcp, Volumes none, User signal-api.",
-      "Smoke run 2026-12-22T06:19:40.296Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 47 (0.19.1) healthy after 21 s, still healthy 60 s later; updated to revision 48 without a rollback, healthy after 24 s, still healthy 60 s later; fresh install of revision 48 healthy after 21 s, still healthy 60 s later."
+      "Smoke run 2026-12-22T06:19:40.296Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 47 (0.19.1) healthy after 21 s, still healthy 60 s later; updated to revision 48 without a rollback, healthy after 24 s, still healthy 60 s later; fresh install of revision 48 healthy after 21 s, still healthy 60 s later.",
+      "Digest of app resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:0.19.3); image config: ExposedPorts 8080/tcp, Volumes none, User node.",
+      "Digest of signal resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/waha-team:signal-bridge-0.102-1); image config: ExposedPorts 6002/tcp,8080/tcp, Volumes none, User signal-api."
     ]
   },
   "assets": {
