@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "idrive",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ce667aa7694c9e22afb1f84cf6b88c37757101b0cb93dcfb3e6a335d739f3ad6"
+      "sha256": "5a0f74cfccf4f0b9cb638429425d8d5fb8a38dca5f9891b3307fdbd4642f561f"
     },
     "compose.yaml": {
-      "sha256": "064abb9d0a58a48251e2754d5bce81ae088a195adf9462f581a482fe9081aa27"
+      "sha256": "cf7a82de6a3f06ad79b9658f0374dd669943c28cab4f43911809092bc7f2dd0f"
     },
     "README.md": {
       "sha256": "b2eeb90876d5d3960312050750f059d26fa622380a3df6da3da711c8af4f8ff7"
@@ -17,13 +17,13 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/carlosalaniz/harbor-idrive@sha256:2bfc63a34fafb628d3accfbf6c47fda08ecceb64ec25b3d936db785a0c41240f",
+      "reference": "ghcr.io/carlosalaniz/harbor-idrive@sha256:dbbb5a45604aa93944cf4739073288df4156b2cbb62cf6eac50a3ad824344c87",
       "repository": "ghcr.io/carlosalaniz/harbor-idrive",
-      "tag": "0.1.1",
+      "tag": "0.1.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:272dbbf1cdd9f2c72f31d256f1a08d8e336bb9949949ffa82226cc71655a9a5c",
-      "appVersion": "0.1.1",
-      "imageCreated": "2026-12-23T01:46:42Z",
+      "platformDigest": "sha256:f5e6c3e6d944cfc425c99bb020006330f7c140907deccf7b9546fd7b4f610ac5",
+      "appVersion": "0.1.2",
+      "imageCreated": "2026-12-23T15:26:59Z",
       "source": "https://ghcr.io/carlosalaniz/harbor-idrive"
     }
   },
@@ -38,8 +38,8 @@
       "app": "0.1.1"
     },
     "notes": [
-      "Digest of app resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-idrive:0.1.1); image config: ExposedPorts 8000/tcp,8080/tcp, Volumes /data,/opt/IDriveForLinux, User root.",
-      "Smoke run 2026-12-23T01:49:50.084Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 1 (0.1.0) healthy after 1 s, still healthy 60 s later; updated to revision 2 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 2 healthy after 1 s, still healthy 60 s later."
+      "Smoke run 2026-12-23T01:49:50.084Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 1 (0.1.0) healthy after 1 s, still healthy 60 s later; updated to revision 2 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 2 healthy after 1 s, still healthy 60 s later.",
+      "Digest of app resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-idrive:0.1.2); image config: ExposedPorts 8000/tcp,8080/tcp, Volumes /data,/opt/IDriveForLinux, User root."
     ]
   },
   "assets": {
