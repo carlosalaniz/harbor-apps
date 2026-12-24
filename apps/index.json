@@ -630,7 +630,7 @@
       "dir": "wireguard"
     },
     "wizarr": {
-      "revision": "5",
+      "revision": "6",
       "dir": "wizarr"
     },
     "wordpress": {
