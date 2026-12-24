@@ -1,6 +1,6 @@
 services:
   server:
-    image: linuxserver/heimdall@sha256:172e2b8aee7f439594e63ac324c09bff61cb1aa1a5b0cd769392d89a56f9ab99 # tag: 2.8.6
+    image: linuxserver/heimdall@sha256:9342edbd25a50708e79738bb2a7d41a63dbdf3119401327852dad406b6ca9925 # tag: 2.8.7
     environment:
       PUID: "1000"
       PGID: "1000"
