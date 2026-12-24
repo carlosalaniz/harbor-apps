@@ -5,8 +5,8 @@ metadata:
   name: autobrr
   description: Modern, easy to use download automation for torrents and usenet.
 release:
-  revision: "8"
-  version: "1.93.0"
+  revision: "9"
+  version: "1.94.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
