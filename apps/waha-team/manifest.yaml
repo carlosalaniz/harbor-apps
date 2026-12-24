@@ -5,8 +5,8 @@ metadata:
   name: "WAHA Team"
   description: "WhatsApp and Signal numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
 release:
-  revision: "49"
-  version: 0.19.3
+  revision: "50"
+  version: 0.19.4
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
   minHarbor: "0.43.0"
 deployment:
@@ -130,4 +130,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/waha-team
   source: https://github.com/carlosalaniz/waha-team
-  releaseNotes: "0.19.3: the AI summary moves to the AI menu by the message box; the number switcher fits a narrow menu. 0.19.2: an edited message keeps its original text (click \"edited\"); relinking a number never removes messages. 0.19.1: Signal numbers: add a number on Signal, link it by QR, and the team answers it like a WhatsApp one (texts, files, voice notes, groups, reactions, edits); replying accepts a message request; the Signal bridge comes bundled. 0.18.0: Sales Agent v3 has a Routing tab: pick the playbook for new chats by business hours, and for leads by the Leads list they came from. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."
+  releaseNotes: "0.19.4: the number switcher shows each number's unread chats beside it, not a total that looked like this number's. 0.19.3: the AI summary moves to the AI menu by the message box; the number switcher fits a narrow menu. 0.19.2: an edited message keeps its original text (click \"edited\"); relinking a number never removes messages. 0.19.1: Signal numbers: add a number on Signal, link it by QR, and the team answers it like a WhatsApp one (texts, files, voice notes, groups, reactions, edits); replying accepts a message request; the Signal bridge comes bundled. 0.18.0: Sales Agent v3 has a Routing tab: pick the playbook for new chats by business hours, and for leads by the Leads list they came from. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."

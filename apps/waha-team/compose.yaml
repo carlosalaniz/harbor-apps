@@ -5,7 +5,7 @@
 # WebSocket: nothing has to reach WAHA Team except browsers. Signal numbers go through the bundled Signal bridge.
 services:
   app:
-    image: ghcr.io/carlosalaniz/waha-team@sha256:1001a6e2818bd3eabf371c8b4fbae9b1c7b30c0b980d16533e6b123a6b8d8887 # tag: 0.19.3
+    image: ghcr.io/carlosalaniz/waha-team@sha256:b9cb6d1d704af0027da4e5dc318ce9ae69959b0534d3a19e1126f85555dbe3fa # tag: 0.19.4
     environment:
       DATA_DIR: /data
       PORT: "8080"
