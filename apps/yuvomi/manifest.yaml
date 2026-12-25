@@ -5,8 +5,8 @@ metadata:
   name: Yuvomi
   description: Self-hosted family planner - tasks, calendars, shopping, meals, budget. Your data, your server.
 release:
-  revision: "14"
-  version: "2.100.0"
+  revision: "15"
+  version: "2.101.1"
 deployment:
   compose: compose.yaml
   multiInstance: true
