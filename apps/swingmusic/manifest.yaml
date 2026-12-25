@@ -5,8 +5,8 @@ metadata:
   name: Swing Music
   description: Swing Music is a beautiful, self-hosted music player for your local audio files. Like a cooler Spotify ... but bring your own music.
 release:
-  revision: "2"
-  version: 3.0.0-patch.1
+  revision: "3"
+  version: "3.1.0-patch.1"
 deployment:
   compose: compose.yaml
   multiInstance: true
