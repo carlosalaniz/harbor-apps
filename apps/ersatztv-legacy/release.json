@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "ersatztv-legacy",
-    "revision": "11"
+    "revision": "12"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "9f926088f292cfb4008032978d26071e3a01a91510fce9a9d2c2f893d0bebc71"
+      "sha256": "8bf9f9508a36fee7df1eae2a9598c4795e969569d1b5985dff9d9c2ba439d5dd"
     },
     "compose.yaml": {
-      "sha256": "328247eca67712f52e84bb3bea66c8e31251a962121e927765ef9bb365e80d65"
+      "sha256": "9d395ba7284ab7408b6053bf9102cb880448b127570f4543433e42b48de66fca"
     },
     "README.md": {
       "sha256": "96b0fbd28cef3ccb6560ecff9fa25fa9728592899a6593c1fdc690e6fb085a52"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/ersatztv/legacy@sha256:6e998cc23a343ae51c79310901f08b87b87dc92bb499331ddc2820530a6b575f",
+      "reference": "ghcr.io/ersatztv/legacy@sha256:2c42965bc29eef55b900d3797ca73c68ed36749de602a73822c439ca94094c91",
       "repository": "ghcr.io/ersatztv/legacy",
-      "tag": "v26.16.0",
+      "tag": "v26.17.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:9271a7ab5cfaecd4be4736446a6cc9f1153970e525cb1c109424de21601c1386",
-      "appVersion": "26.16.0",
-      "imageCreated": "2026-12-12T13:23:39Z",
+      "platformDigest": "sha256:d32f94fd640c22a39c167fece70a14fd1ed319bb8ba5fa187aa4929c18d91ba4",
+      "appVersion": "26.17.0",
+      "imageCreated": "2026-12-23T05:07:42Z",
       "source": "https://ghcr.io/ersatztv/legacy"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-14",
+    "date": "2026-12-25",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "26.16.0"
+      "web": "26.17.0"
     },
     "notes": [
-      "Digest of web resolved 2026-12-14 via registry API (scripts/catalog-pin.mjs; ghcr.io/ersatztv/legacy:v26.16.0); image config: ExposedPorts none, Volumes none, User root.",
-      "Smoke run 2026-12-14T22:56:56.325Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 10 (26.15.0) healthy after 6 s, still healthy 60 s later; updated to revision 11 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 11 healthy after 4 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-25 via registry API (scripts/catalog-pin.mjs; ghcr.io/ersatztv/legacy:v26.17.0); image config: ExposedPorts none, Volumes none, User root.",
+      "Smoke run 2026-12-25T12:23:56.722Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 11 (26.16.0) healthy after 6 s, still healthy 60 s later; updated to revision 12 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 12 healthy after 4 s, still healthy 60 s later."
     ]
   },
   "assets": {
