@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "mqttx-web",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "3d94338d1924023d469cbed2b34af3bb6287c3461ab3b1ed78aa19cc6ccb85a3"
+      "sha256": "4fbb8120feab66a1385c113892d53e4c3ab44357f788fb5a321cbaacaccf2e0f"
     },
     "compose.yaml": {
-      "sha256": "cf05c4489c9eaa93c6b33a1759cabc5bd5fb6301c9929f8c241a2185cf9b775c"
+      "sha256": "73f8c434def82a812d4274ef375d34e92fa0c533a176036a7438a76aa69e16a2"
     },
     "README.md": {
       "sha256": "941719c6864f53c14aaa4897e13cb9f9ef109474d3fb9a0dc101c49296e10496"
@@ -17,29 +17,29 @@
   },
   "images": {
     "app": {
-      "reference": "emqx/mqttx-web@sha256:517fb312f9d8f015b2dc52f632d843aa6d4bd25ad2bc12901e600d3d1bca105e",
+      "reference": "emqx/mqttx-web@sha256:6a88bc240f8c1c1b26fe641dfb1963f5d3c9a5fc32630bb30d4de60f1091347d",
       "repository": "emqx/mqttx-web",
-      "tag": "v1.14.0",
+      "tag": "v1.14.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:e714d79dd2a1c66b09ecb307e4ced2bc71c23f16212f4d191f1fc84acb0b6956",
-      "appVersion": "1.14.0",
-      "imageCreated": "2026-12-23T07:20:28Z",
+      "platformDigest": "sha256:1d107859cdaee7b7ce59e7bc6d0005dabee57232ed53ec418d53b2d0afed2992",
+      "appVersion": "1.14.1",
+      "imageCreated": "2026-12-23T12:58:21Z",
       "source": "https://hub.docker.com/r/emqx/mqttx-web"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "1.14.0"
+      "app": "1.14.1"
     },
     "notes": [
-      "Digest of app resolved 2026-12-25 via registry API (scripts/catalog-pin.mjs; emqx/mqttx-web:v1.14.0); image config: ExposedPorts 80/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-25T12:29:32.293Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (1.13.3) healthy after 1 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 5 healthy after 1 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; emqx/mqttx-web:v1.14.1); image config: ExposedPorts 80/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-26T11:47:49.938Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (1.14.0) healthy after 2 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 6 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {

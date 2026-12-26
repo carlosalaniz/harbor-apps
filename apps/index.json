@@ -338,7 +338,7 @@
       "dir": "morphos"
     },
     "mqttx-web": {
-      "revision": "5",
+      "revision": "6",
       "dir": "mqttx-web"
     },
     "mstream": {
