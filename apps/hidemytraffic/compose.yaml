@@ -1,0 +1,10 @@
+services:
+  app:
+    image: ghcr.io/carlosalaniz/harbor-hidemytraffic@sha256:ff3bf23e1147f18a5d1b0f7badaaafea14226197cb143a8a189a6daa26d339e7 # tag: 0.2.0-4522874
+    environment:
+      PORT: "8080"
+      DATA_DIR: /data
+    volumes:
+      - {type: volume, source: data, target: /data}
+volumes:
+  data: {}
