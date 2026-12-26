@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "audiobookshelf",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "562d28e576262c2d28c3f2bf5e6d77d9a92eaeb64e737b12f9f8892ee5d50133"
+      "sha256": "3592dd6c3d93725b0aadf02ffd313d7bea374ba12076c8b0be71c724e98e9e2f"
     },
     "compose.yaml": {
-      "sha256": "45ec7a83a6d2bc1c0e7b1b3a800b4ac85125a48d6a137c084a26db622f1cb871"
+      "sha256": "3405f14bcd24a6bd74609c0799b21dd3cb9fd4e9f21005ad6fc21c55d5c68e74"
     },
     "README.md": {
       "sha256": "11c658f3678e8751d31f755eb4ed4a1165587db55ef9fe7cda91bc347652f691"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/advplyr/audiobookshelf@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed",
+      "reference": "ghcr.io/advplyr/audiobookshelf@sha256:75bb72d40f0bc36791f24c3a1aef95cd4ddab3e1e39ad5eab9ea4fca91a9ef69",
       "repository": "ghcr.io/advplyr/audiobookshelf",
-      "tag": "2.39.0",
+      "tag": "3.0.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:e7172e67329800de5fb0b9fe6e152e6bf568b5c5f7d28af427895610ca8d23a4",
-      "appVersion": "2.39.0",
-      "imageCreated": "2026-12-12T23:43:37Z",
+      "platformDigest": "sha256:e6a5a2e465f65b0aad71d098ef495531aa17ed17d48e09605f084de8f573c835",
+      "appVersion": "3.0.1",
+      "imageCreated": "2026-12-22T23:28:08Z",
       "source": "https://ghcr.io/advplyr/audiobookshelf"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-16",
+    "date": "2026-12-26",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.39.0"
+      "web": "3.0.1"
     },
     "notes": [
-      "Digest of web resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; ghcr.io/advplyr/audiobookshelf:2.39.0); image config: ExposedPorts 80/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-16T01:28:36.972Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (2.38.0) healthy after 4 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 6 healthy after 3 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; ghcr.io/advplyr/audiobookshelf:3.0.1); image config: ExposedPorts 80/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-26T11:55:04.591Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (2.39.0) healthy after 4 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 7 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
