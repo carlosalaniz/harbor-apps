@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "wavelog",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "273c8b75193a7ee17e22a23cd751a6cca4d51fd2cb41fc2f183db28de574bb2c"
+      "sha256": "af48d00ca0d28ffd384714773a8bc28414648f50b3bd6b84f5d93efa4bb0d2f5"
     },
     "compose.yaml": {
-      "sha256": "0c522ff00b4fbee7d1cd225bc94b73093fa545614882cce74a54d3243d25f2da"
+      "sha256": "dce9985451987535a9d79d1aa2d6bb3705758af419ab7e37ba6667eb3b52ce22"
     },
     "README.md": {
       "sha256": "0c81a2538d34ed081ccfda80dc29f42a59e31af03d7e35232429e0bae8eacbe1"
@@ -17,41 +17,41 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/wavelog/wavelog@sha256:731be913e9197584fbd6323bbc230625320b81cbdc1bd754b8055e816e4ebc94",
+      "reference": "ghcr.io/wavelog/wavelog@sha256:6f08d288d45a93f0f5cd45ca4c392effb1b960e3f9715f1b3b0c27cdaa05b39d",
       "repository": "ghcr.io/wavelog/wavelog",
-      "tag": "3.2.6",
+      "tag": "3.2.7",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:b8605a8ffaadabf3c2356c5455bb65ad8fdb2605ae6473ef02d12d7f2415b9ad",
-      "appVersion": "3.2.6",
-      "imageCreated": "2026-12-07T19:50:33Z",
+      "platformDigest": "sha256:668ddc0bbbd48af630c6e511701468d11ef5d2918679c4b21113260cce076271",
+      "appVersion": "3.2.7",
+      "imageCreated": "2026-12-24T09:31:28Z",
       "source": "https://ghcr.io/wavelog/wavelog"
     },
     "wavelog-db": {
-      "reference": "mariadb@sha256:f9c8e1499321d4fef75cd16828bfa6e64a108710ab50c27a27e27812f22afc24",
+      "reference": "mariadb@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8",
       "repository": "mariadb",
       "tag": "11.8",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:18a884978dccdcf201eafc7a38d0ca86fec6d37000abf68da951337e1abb4529",
+      "platformDigest": "sha256:8ae188b3e7aef0a748fdaa35dbb6274e3c5ebbc0b21a33aca97077f8d52143a5",
       "appVersion": "11.8",
-      "imageCreated": "2026-12-02T05:17:15Z",
+      "imageCreated": "2026-12-16T02:45:26Z",
       "source": "https://hub.docker.com/_/mariadb"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-11",
+    "date": "2026-12-26",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "3.2.6",
+      "app": "3.2.7",
       "wavelog-db": "11.8"
     },
     "notes": [
-      "Digest of app resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; ghcr.io/wavelog/wavelog:3.2.6); image config: ExposedPorts 80/tcp, Volumes none, User root.",
-      "Digest of wavelog-db resolved 2026-12-11 via registry API (scripts/catalog-pin.mjs; mariadb:11.8); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
-      "Smoke run 2026-12-11T22:14:04.238Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (3.2.5) healthy after 6 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 6 healthy after 1 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; ghcr.io/wavelog/wavelog:3.2.7); image config: ExposedPorts 80/tcp, Volumes none, User root.",
+      "Digest of wavelog-db resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; mariadb:11.8); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
+      "Smoke run 2026-12-26T11:48:18.478Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (3.2.6) healthy after 2 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 7 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
