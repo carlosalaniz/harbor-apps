@@ -9,8 +9,8 @@ provisionedCredentials:
   passwordEnv: APP_ADMIN_PASSWORD
   username: umbrel@umbrel.local
 release:
-  revision: "5"
-  version: "6.4"
+  revision: "6"
+  version: "6.5"
 deployment:
   compose: compose.yaml
   multiInstance: true
