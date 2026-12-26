@@ -9,7 +9,7 @@
 #       has no login of its own: the endpoint declares `login: required` (decision 194).
 services:
   link:
-    image: ghcr.io/carlosalaniz/android-link@sha256:9ad3fad605accd80615d6da5a56454a7e7a1c3e0ad5f2cbb2247781f4d71c300 # tag: 0.3.0
+    image: ghcr.io/carlosalaniz/android-link@sha256:c7935220ebe065503b9a1359a39ef9a3b720093c00d48a3bfe1999aedb9927d9 # tag: 0.4.0
     environment:
       LINK_DATA: /data
       LINK_ADMIN_PORT: "8001"

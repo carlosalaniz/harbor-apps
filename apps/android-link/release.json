@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "android-link",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "322f07e5b8713c76b246b3a74b1b08efd18017d2efc7e081c1232d4a2a473d2a"
+      "sha256": "37688dc787f616947ba90a18c03ae20cce979ff68b81a8a3154d1de03a6e4212"
     },
     "compose.yaml": {
-      "sha256": "d85431bce3364ac3d75551ba0f5374121010c1dcae6a65ecaf26a5a9ea7cee33"
+      "sha256": "6d9978f7dc55ce51b0f731f4f1bfd5a12d4050b7ab211047f680f4f6b229c8cf"
     },
     "README.md": {
       "sha256": "9368dfa7319f41c1a99d44002f918f3c5d2856a864ec399f11f2b96d21aafa06"
@@ -17,29 +17,29 @@
   },
   "images": {
     "link": {
-      "reference": "ghcr.io/carlosalaniz/android-link@sha256:9ad3fad605accd80615d6da5a56454a7e7a1c3e0ad5f2cbb2247781f4d71c300",
+      "reference": "ghcr.io/carlosalaniz/android-link@sha256:c7935220ebe065503b9a1359a39ef9a3b720093c00d48a3bfe1999aedb9927d9",
       "repository": "ghcr.io/carlosalaniz/android-link",
-      "tag": "0.3.0",
+      "tag": "0.4.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f15cbb949b065295dd176a56fbe8e134157e6de7e5446d1e4abecdb4233c79eb",
-      "appVersion": "0.3.0",
-      "imageCreated": "2026-12-22T07:35:48Z",
+      "platformDigest": "sha256:6348d9f4da571a7a2a26b57bb157038f09fcf9066f4329f96448bdc9753ff474",
+      "appVersion": "0.4.0",
+      "imageCreated": "2026-12-23T23:25:11Z",
       "source": "https://ghcr.io/carlosalaniz/android-link"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-22",
+    "date": "2026-12-26",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "link": "0.3.0"
+      "link": "0.4.0"
     },
     "notes": [
-      "Digest of link resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/android-link:0.3.0); image config: ExposedPorts 8000/tcp,8001/tcp, Volumes none, User node.",
-      "Smoke run 2026-12-22T07:49:59.216Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.2.1) healthy after 7 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 4 healthy after 4 s, still healthy 60 s later."
+      "Digest of link resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/android-link:0.4.0); image config: ExposedPorts 8000/tcp,8001/tcp, Volumes none, User node.",
+      "Smoke run 2026-12-26T11:53:44.663Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.3.0) healthy after 8 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 5 healthy after 4 s, still healthy 60 s later."
     ]
   },
   "assets": {

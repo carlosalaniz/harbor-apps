@@ -5,8 +5,8 @@ metadata:
   name: Android Link
   description: "Your Android phones in the browser: find one on this machine's network and pair it with its code, then see and use its screen with a real keyboard and mouse, open a shell, and run automations like linking WhatsApp to a computer. Nothing to install on the phone."
 release:
-  revision: "4"
-  version: 0.3.0
+  revision: "5"
+  version: "0.4.0"
   # 0.41.1 is the first gate that serves an app whose health path answers before any account (decision 194)
   minHarbor: "0.41.1"
 deployment:
