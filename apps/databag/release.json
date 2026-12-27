@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "databag",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "797853c0e6dbf31c2dd6fb370d329ea049233de912ab6ac7e918bf9f684f50dc"
+      "sha256": "61a81945f12721765ab736c967b480cb62f67ce0ae7875838708dc727e9e64c4"
     },
     "compose.yaml": {
-      "sha256": "65e70a2949d91554747ac94dc8be261365437f516f8354f57551039e097fb877"
+      "sha256": "ffcd29b2c73cb64f937cd96e9c4792ef2a4cae24415947af8926461f89e1d906"
     },
     "README.md": {
       "sha256": "541c1ad6a482535faee663b8d9ee9fd47b2564b918682cc0c24e50570f1a587a"
@@ -17,32 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "balzack/databag@sha256:37c4ab38f64842afa44ed8aea0e47271112795180708f0cb7be8ee7c7defebac",
+      "reference": "balzack/databag@sha256:9fd14c493277a29ed751d6ad0c83a4adffc9d84b4d49ea528426ba05fb6bef98",
       "repository": "balzack/databag",
-      "tag": "0.1.18",
+      "tag": "0.1.19",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:1e36d8e969607de328a412a5820982e8ed7eb02afea5bdabd160abeef87fdbd5",
-      "appVersion": "0.1.18",
-      "imageCreated": "2025-10-15T20:59:03Z",
+      "platformDigest": "sha256:d791754d651cfe469ac50cc01cd350c0ada52cb6f3eb636e0eb59c681fe1e390",
+      "appVersion": "0.1.19",
+      "imageCreated": "2026-12-25T05:39:31Z",
       "source": "https://hub.docker.com/r/balzack/databag"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-12",
-    "node": "v24.12.0",
-    "dockerEngine": "29.9.0",
-    "dockerCompose": "5.6.0",
+    "date": "2026-12-27",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.1.18"
+      "web": "0.1.19"
     },
     "notes": [
-      "Drafted by scripts/umbrel-import.mjs from the Umbrel package databag (umbrel-apps 8c0026e); not yet run on a real Harbor host.",
-      "service web: stop_grace_period 1m dropped (Docker's default applies)",
-      "Digest of web resolved 2026-10-12 via registry API (scripts/catalog-pin.mjs; balzack/databag@sha256:37c4ab38f64842afa44ed8aea0e47271112795180708f0cb7be8ee7c7defebac); image config: ExposedPorts 7000/tcp, Volumes none, User root.",
-      "Live catalog run catalog-2026-10-12T18-21-42-harbor-q10: passed (healthy after 51s; page title \"Databag\"; health 200)",
-      "Revision 2 adds the app icon only (icon.png, presentation.icon); compose.yaml is byte-identical to the qualified revision 1."
+      "Digest of web resolved 2026-12-27 via registry API (scripts/catalog-pin.mjs; balzack/databag:0.1.19); image config: ExposedPorts 7000/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-27T12:02:55.197Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (0.1.18-patch.1) healthy after 1 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 3 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
