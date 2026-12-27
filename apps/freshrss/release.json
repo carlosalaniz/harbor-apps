@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "freshrss",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "5a23a8b81cdbc8f37b1f466e814b868fb41d80ab35d44f782d820591ecf96d0d"
+      "sha256": "31140189c26120b67d8772af1349c1f5ac74d56e7c5a68e0dcf5bb2560e50684"
     },
     "compose.yaml": {
-      "sha256": "eec4978543652ce72d4a3662f63880c5591979e3db8f26582f079070d9cf5d47"
+      "sha256": "1fa165de3d1949c65134c7f64d786a8db65cd0fa324aa8903a4565488b3c02c9"
     },
     "README.md": {
       "sha256": "b4d5c18b83fa4bf28918bdef1dbb07db754ebdea22c925b3aa36196128beb5fb"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "freshrss/freshrss@sha256:31b0acfcb8e11600aa6ce697ff8d9d7ea620c85d766e5e764f487b433d20d066",
+      "reference": "freshrss/freshrss@sha256:53369190b19f3df7a1eff4fbc950b32fb4adf38562869161ce4d6311c9d00c43",
       "repository": "freshrss/freshrss",
-      "tag": "1.31.0",
+      "tag": "1.31.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:0e96aa405358d6c85c4e99879693abdf21177f2898922fd4630b9a236715a241",
-      "appVersion": "1.31.0",
-      "imageCreated": "2026-11-23T08:27:54Z",
+      "platformDigest": "sha256:35dd4bff603b3a356b950537f4d168edc7347ba39b096d1375ebd091f7e0135d",
+      "appVersion": "1.31.1",
+      "imageCreated": "2026-12-24T13:59:33Z",
       "source": "https://hub.docker.com/r/freshrss/freshrss"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-25",
+    "date": "2026-12-27",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "1.31.0"
+      "web": "1.31.1"
     },
     "notes": [
-      "Digest of web resolved 2026-11-25 via registry API (scripts/catalog-pin.mjs; freshrss/freshrss:1.31.0); image config: ExposedPorts 80/tcp, Volumes none, User root.",
-      "Smoke run 2026-11-25T15:55:38.556Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (1.30.4) healthy after 2 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 5 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-27 via registry API (scripts/catalog-pin.mjs; freshrss/freshrss:1.31.1); image config: ExposedPorts 80/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-27T11:56:57.986Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (1.31.0) healthy after 1 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 6 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
