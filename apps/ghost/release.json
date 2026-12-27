@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "ghost",
-    "revision": "19"
+    "revision": "20"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "29f4d8265db22837250e24cef44887b2bcb8d8d63f5302802655bdc0cbeb8faf"
+      "sha256": "dd4e985647169d8b672f17bb169a7126d1d688bbfaab29b95af715ac717b92fd"
     },
     "compose.yaml": {
-      "sha256": "7804ad144a04d4b5dfc42e2bb044eb3f8d6f25dff7d2dfd0f721dbf90d6d268b"
+      "sha256": "90e2a5edde30194f98c680cb54007bee3b4dc20825a4a30dcc2b05366408cf84"
     },
     "README.md": {
       "sha256": "d23ede1554017f92cea18cc3dd83fb00f3a356d84bbfb20d52c7c408a3ac7e6a"
@@ -17,41 +17,41 @@
   },
   "images": {
     "web": {
-      "reference": "ghost@sha256:dcde808eec117c9780bd6eb50152016088e78d02e113fbf5d5b75075b76e2555",
+      "reference": "ghost@sha256:ed828750b117c82aa6d35fcb65e8581df2ac68a1820bc4cd10a0d81df1449295",
       "repository": "ghost",
-      "tag": "6.85.0",
+      "tag": "6.85.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:ba3d451c0fbd699cf669d4e83e37d117e032d4b069fd50246773b9ed7a6e9ba5",
-      "appVersion": "6.85.0",
-      "imageCreated": "2026-12-19T03:47:21Z",
+      "platformDigest": "sha256:1778c5748b438a3671d17ac88fe9ff1eb64a7218c8a06e8c6f62ba1ce595b224",
+      "appVersion": "6.85.1",
+      "imageCreated": "2026-12-24T22:23:06Z",
       "source": "https://hub.docker.com/_/ghost"
     },
     "db": {
-      "reference": "mysql@sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac",
+      "reference": "mysql@sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea",
       "repository": "mysql",
       "tag": "8.4.13",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:539c92df902f18a8128404ed8f13ed30a5fb12ae6b0849187aafaa0e278cf7c0",
+      "platformDigest": "sha256:5f6879400661ce93f2d9080c9855cb8b3e2a65b1a509986abb21e78f44268b00",
       "appVersion": "8.4.13",
-      "imageCreated": "2026-12-14T22:12:40Z",
+      "imageCreated": "2026-12-22T02:13:02Z",
       "source": "https://hub.docker.com/_/mysql"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-21",
+    "date": "2026-12-27",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "6.85.0",
+      "web": "6.85.1",
       "db": "8.4.13"
     },
     "notes": [
-      "Digest of web resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; ghost:6.85.0); image config: ExposedPorts 2368/tcp, Volumes /var/lib/ghost/content, User root.",
-      "Digest of db resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; mysql:8.4.13); image config: ExposedPorts 3306/tcp,33060/tcp, Volumes /var/lib/mysql, User root.",
-      "Smoke run 2026-12-21T13:12:32.078Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 18 (6.84.2) healthy after 19 s, still healthy 60 s later; updated to revision 19 without a rollback, healthy after 13 s, still healthy 60 s later; fresh install of revision 19 healthy after 19 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-27 via registry API (scripts/catalog-pin.mjs; ghost:6.85.1); image config: ExposedPorts 2368/tcp, Volumes /var/lib/ghost/content, User root.",
+      "Digest of db resolved 2026-12-27 via registry API (scripts/catalog-pin.mjs; mysql:8.4.13); image config: ExposedPorts 3306/tcp,33060/tcp, Volumes /var/lib/mysql, User root.",
+      "Smoke run 2026-12-27T11:56:38.694Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 19 (6.85.0) healthy after 22 s, still healthy 60 s later; updated to revision 20 without a rollback, healthy after 13 s, still healthy 60 s later; fresh install of revision 20 healthy after 13 s, still healthy 60 s later."
     ]
   },
   "assets": {
