@@ -462,7 +462,7 @@
       "dir": "pyload-ng"
     },
     "qbittorrent": {
-      "revision": "3",
+      "revision": "4",
       "dir": "qbittorrent"
     },
     "remmina": {
