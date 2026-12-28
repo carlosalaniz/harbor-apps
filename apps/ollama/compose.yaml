@@ -1,6 +1,6 @@
 services:
   ollama:
-    image: ollama/ollama@sha256:d77166071334b4e4f1047054cbf9492e444b2d34dcd4b4dea571ef3aeeed896d # tag: 0.40.25
+    image: ollama/ollama@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5 # tag: 0.40.26
     # The server settings (context length, keep-alive, parallel requests, ...) are manifest settings.
     # OLLAMA_IGPU_ENABLE admits integrated Intel/AMD graphics (Vulkan), which Ollama drops by default; it does not
     # change a discrete NVIDIA card. Vulkan itself is on by default in this release.
