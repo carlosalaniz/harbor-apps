@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: booklore
   name: BookLore
-  description: "BookLore: A self-hosted, multi-user digital library with smart shelves, auto metadata, Kobo & KOReader sync, BookDrop imports, OPDS support, and a built-in reader for EPUB, PDF, and comics."
+  description: "A library for your e-books, PDFs and comics, with covers, shelves and a reader in the browser. It can send books to Kobo and KOReader devices."
 release:
-  revision: "3"
+  revision: "4"
   version: 2.4.0
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,26 +33,32 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open BookLore and create the administrator account right after the install. Then make a library that points at /books and upload your first book."
 storage:
   - id: app
     composeVolume: app
-    purpose: Data at /app/data (web)
+    purpose: "Covers, reading progress and settings"
     retention: retain
   - id: books
     composeVolume: books
-    purpose: Data at /books (web)
+    purpose: "Your books"
     retention: retain
   - id: bookdrop
     composeVolume: bookdrop
-    purpose: Data at /bookdrop (web)
+    purpose: "New books wait here until you accept them"
     retention: retain
   - id: db
     composeVolume: db
-    purpose: Data at /var/lib/mysql (db)
+    purpose: "The book list, users and shelves"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: An app for managing and reading books
+  tagline: "Your e-books and comics in one library"
+  sizeHint: "About 280 MB to download, plus your books"
   category: files
+  keywords: [ebooks, books, comics, epub, pdf, kobo, reader, library, calibre]
   developer: BookLore
-  website: https://demo.booklore.dev/login
+  website: https://github.com/booklore-app/booklore
+  source: https://github.com/booklore-app/booklore

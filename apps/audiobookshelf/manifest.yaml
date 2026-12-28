@@ -5,7 +5,12 @@ metadata:
   name: "Audiobookshelf"
   description: "Self-hosted audiobook and podcast server with progress sync, mobile apps and a beautiful web player."
 release:
-  revision: "6"
+  revision: "7"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -52,6 +57,8 @@ presentation:
   tagline: "Audiobooks and podcasts, streamed from home"
   sizeHint: "About 300 MB, plus your audiobooks and podcasts"
   category: media
+  keywords: [audiobooks, podcasts, books, listen, audible, ebooks, library]
+  recommended: true
   icon: icon.svg
   gallery:
     - shot-1.jpg

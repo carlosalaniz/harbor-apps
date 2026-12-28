@@ -18,11 +18,11 @@
       "dir": "anythingllm"
     },
     "audiobookshelf": {
-      "revision": "6",
+      "revision": "7",
       "dir": "audiobookshelf"
     },
     "autobrr": {
-      "revision": "9",
+      "revision": "10",
       "dir": "autobrr"
     },
     "baikal": {
@@ -34,7 +34,7 @@
       "dir": "bark-wallet"
     },
     "bazarr": {
-      "revision": "3",
+      "revision": "4",
       "dir": "bazarr"
     },
     "bentopdf": {
@@ -54,7 +54,7 @@
       "dir": "blinko"
     },
     "booklore": {
-      "revision": "3",
+      "revision": "4",
       "dir": "booklore"
     },
     "btctracker": {
@@ -110,7 +110,7 @@
       "dir": "docuseal"
     },
     "downtify": {
-      "revision": "14",
+      "revision": "15",
       "dir": "downtify"
     },
     "drawio": {
@@ -134,7 +134,7 @@
       "dir": "element"
     },
     "emby": {
-      "revision": "4",
+      "revision": "5",
       "dir": "emby"
     },
     "enclosed": {
@@ -142,7 +142,7 @@
       "dir": "enclosed"
     },
     "ersatztv-legacy": {
-      "revision": "12",
+      "revision": "13",
       "dir": "ersatztv-legacy"
     },
     "etherpad": {
@@ -166,7 +166,7 @@
       "dir": "flatnotes"
     },
     "foldergram": {
-      "revision": "8",
+      "revision": "9",
       "dir": "foldergram"
     },
     "forgejo": {
@@ -238,7 +238,7 @@
       "dir": "idrive"
     },
     "immich": {
-      "revision": "11",
+      "revision": "12",
       "dir": "immich"
     },
     "influxdb": {
@@ -258,11 +258,11 @@
       "dir": "ip-lookup"
     },
     "jackett": {
-      "revision": "25",
+      "revision": "26",
       "dir": "jackett"
     },
     "jellyfin": {
-      "revision": "2",
+      "revision": "3",
       "dir": "jellyfin"
     },
     "jotty": {
@@ -274,7 +274,7 @@
       "dir": "karakeep"
     },
     "kavita": {
-      "revision": "2",
+      "revision": "3",
       "dir": "kavita"
     },
     "khoj": {
@@ -302,7 +302,7 @@
       "dir": "libreoffice"
     },
     "librephotos": {
-      "revision": "3",
+      "revision": "4",
       "dir": "librephotos"
     },
     "librespeed": {
@@ -330,7 +330,7 @@
       "dir": "memos"
     },
     "metube": {
-      "revision": "21",
+      "revision": "22",
       "dir": "metube"
     },
     "morphos": {

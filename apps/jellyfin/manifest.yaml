@@ -5,7 +5,12 @@ metadata:
   name: "Jellyfin"
   description: "Free media system: stream your movies, shows, music and photos to any device, no subscription, no tracking."
 release:
-  revision: "2"
+  revision: "3"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -49,6 +54,8 @@ presentation:
   tagline: "Your movies and music, streamed from your own machine"
   sizeHint: "About 1.5 GB, plus your media library"
   category: media
+  keywords: [movies, tv shows, streaming, media server, music, plex, netflix, tv]
+  recommended: true
   icon: icon.svg
   gallery:
     - shot-1.jpg

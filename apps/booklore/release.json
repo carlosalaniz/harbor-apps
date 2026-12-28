@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "booklore",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ba879b38680d6197c6ff65fd56881235ad00e746c767644a7c41bdc175638021"
+      "sha256": "35a5d069f154b3e11a9f18b44a86dbdd5c6b68923fca93509ff9d8afe216bb13"
     },
     "compose.yaml": {
       "sha256": "3c530b63aca518bd66b8e9d3abff1a799a99573e02dddacddf3cd948b93f0b53"
     },
     "README.md": {
-      "sha256": "f59168dde3729726f020e8bf151b648abb3eb6e26d8af3bf9479be560b456fbc"
+      "sha256": "6922cdc69868e90992e01570a9d81f72774762891c3be9f12cb4b3822aa2ccdd"
     }
   },
   "images": {

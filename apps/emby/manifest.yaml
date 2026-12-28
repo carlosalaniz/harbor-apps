@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: emby
   name: Emby
-  description: Emby Server is a personal media server with apps on just about every device.
+  description: "Streams your own films, series, music and photos to your TV, phone and browser. Some features need a paid Emby Premiere plan."
 release:
-  revision: "4"
+  revision: "5"
   version: "version-4.10.3.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,21 +32,26 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Emby and follow its setup: create your user, set a password for it, and add a library that points at /downloads (your media folder)."
 storage:
   - id: config
     composeVolume: config
-    purpose: Data at /config (server)
+    purpose: "Users, libraries, covers and settings"
     retention: retain
   - id: downloads
     composeVolume: downloads
-    purpose: Data at /downloads (server)
+    purpose: "Your films, series, music and photos"
     retention: retain
     external:
-      hint: "Optional: a folder on this machine to use for /downloads, such as a folder on a large drive"
+      hint: "Optional: the folder with your films, series and music. Inside Emby it is called /downloads."
       required: false
 presentation:
   icon: icon.png
-  tagline: A personal media server
+  tagline: "Your films and series on every screen at home"
+  sizeHint: "About 440 MB to download, plus your films and music"
   category: media
+  keywords: [movies, tv shows, streaming, media server, music, plex, jellyfin, tv]
   developer: Emby LLC
   website: https://emby.media/

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "downtify",
-    "revision": "14"
+    "revision": "15"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "fc1db24d19ccb15141b87f3bac0954325af9ce061905a4bce05507f4cf6eddef"
+      "sha256": "5f45106e886830064c6130072ae1af17351f9166fdefb60603cb0ae11a934be7"
     },
     "compose.yaml": {
       "sha256": "01bc01056998a38e4027e0e6d47c7f04e91f3e4b798e4472308784a67524844f"
     },
     "README.md": {
-      "sha256": "09d52a3bfd619c51aea96a18e462bc370d5d96bd64c5b8617bd86f83612c1d36"
+      "sha256": "d61a3ca4b2d089d1850e7192ba228869ae2219fe3140e164c05a4614bcc697b9"
     }
   },
   "images": {

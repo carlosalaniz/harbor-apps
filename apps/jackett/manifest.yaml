@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: jackett
   name: Jackett
-  description: API Support for your favorite torrent trackers
+  description: "Lets programs such as Sonarr and Radarr search many torrent sites through one place. On its own it is only a search page."
 release:
-  revision: "25"
+  revision: "26"
   version: "0.24.3078"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: optional
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,21 +32,27 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Press Add indexer and choose the torrent sites you use. Then set an Admin password lower on the same page."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /config (server)
+    purpose: "Your sites, their sign-ins and the settings"
     retention: retain
   - id: downloads
     composeVolume: downloads
-    purpose: Data at /downloads (server)
+    purpose: "Torrent files Jackett saves for other programs"
     retention: retain
     external:
-      hint: "Optional: a folder on this machine to use for /downloads, such as a folder on a large drive"
+      hint: "Optional: the folder where Jackett should save torrent files. Inside Jackett it is called /downloads."
       required: false
 presentation:
   icon: icon.png
-  tagline: API support for your favorite torrent trackers
+  tagline: "One search for all your torrent sites"
+  sizeHint: "About 81 MB to download"
   category: media
+  keywords: [torrent, indexer, search, sonarr, radarr, tracker]
   developer: Jackett
-  website: https://github.com/Jackett/Jackett/
+  website: https://github.com/Jackett/Jackett
+  source: https://github.com/Jackett/Jackett

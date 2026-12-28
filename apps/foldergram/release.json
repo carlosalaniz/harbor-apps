@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "foldergram",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bd65db0f2d8c8206f5ee0efaf0fa6f4e08bc5e7ac8a95ebd2546d788b47a28ec"
+      "sha256": "b5a78782fdea91c6c804a62373abad662eb7a508df153aac068d465fc98a855d"
     },
     "compose.yaml": {
       "sha256": "da390f7aeb6ae7707a9426bd513b0f6da9b98087f95e3b94a7d1a2486bb5bac6"
     },
     "README.md": {
-      "sha256": "e152b0150232f8c5a1cbca39ed2697bb30108f2ba19d765d12a7a1f93a8025ee"
+      "sha256": "4ff058b7a6d7f0da6bd97ffd18c2d91b904593059ed0a9c4aa1e96736638ba8c"
     }
   },
   "images": {

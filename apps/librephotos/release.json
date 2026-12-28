@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "librephotos",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e470f839d89fde334396f599a840662a437baeee5b4562a9bd3dd644f2c34090"
+      "sha256": "ef0567312074c7bc6b5e6863c3584d76d182685cc08b9f6eff5bcba701d0a530"
     },
     "compose.yaml": {
       "sha256": "35a0a18b49ca44ca8c39c703ed118fb04328b20fedf871e0587cd27597b0ff15"
     },
     "README.md": {
-      "sha256": "cc0263ce2cdf36cec6f386c099a33091ee186d0becfc218b1e2cac0fb7dc6f87"
+      "sha256": "39d1bea68adc5a028aca17e8954a34a1f1987f411fc6708caa93494f66df74fa"
     }
   },
   "images": {

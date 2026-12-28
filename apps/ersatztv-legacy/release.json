@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "ersatztv-legacy",
-    "revision": "12"
+    "revision": "13"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8bf9f9508a36fee7df1eae2a9598c4795e969569d1b5985dff9d9c2ba439d5dd"
+      "sha256": "d3a8910bde542a401d9d3bd1581800081ce5c83ca35fe5afb86378314e4afd67"
     },
     "compose.yaml": {
       "sha256": "9d395ba7284ab7408b6053bf9102cb880448b127570f4543433e42b48de66fca"
     },
     "README.md": {
-      "sha256": "96b0fbd28cef3ccb6560ecff9fa25fa9728592899a6593c1fdc690e6fb085a52"
+      "sha256": "2b3f814e14b9cab5f355ae61673bed750a4304acb07f7d71b49819c301c0cc4f"
     }
   },
   "images": {

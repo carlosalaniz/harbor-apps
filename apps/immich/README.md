@@ -27,3 +27,9 @@ High-performance photo and video backup for your phone, with search, faces, maps
 - Upstream recommends 128 MB shared memory for PostgreSQL; this profile uses the Docker default (64 MB), which is fine for small and medium libraries.
 
 Upstream: https://immich.app
+
+## Pictures
+
+- The shape of the icon is the one in [Simple Icons](https://simpleicons.org) (CC0).
+- The screenshots were added on 12 October 2026. They came from the project's own repository, documentation or website and were turned into JPEG files.
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

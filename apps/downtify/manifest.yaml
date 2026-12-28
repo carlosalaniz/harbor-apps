@@ -3,15 +3,19 @@ kind: Application
 metadata:
   id: downtify
   name: Downtify
-  description: Download and listen to your music, playlists, and podcasts, along with album art and metadata
+  description: "Paste a link from Spotify, YouTube Music, Deezer or SoundCloud and it saves the music on this machine, with covers and song details. It plays it in the browser too."
 defaultCredentials:
   username: admin
   password: downtify
-  note: Change it after the first login.
+  note: "Change it right after the first sign-in, under Settings, General."
 release:
-  revision: "14"
+  revision: "15"
   version: "3.16.1"
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -32,21 +36,27 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Sign in as admin with the password downtify, then change that password under Settings, General. After that, paste a Spotify link to try it."
 storage:
   - id: downloads-downtify
     composeVolume: downloads-downtify
-    purpose: Data at /downloads (downtify)
+    purpose: "Your downloaded music"
     retention: retain
     external:
-      hint: "Optional: a folder on this machine to use for /downloads, such as a folder on a large drive"
+      hint: "Optional: the folder where your music should go. Inside Downtify it is called /downloads."
       required: false
   - id: data
     composeVolume: data
-    purpose: Data at /data (downtify)
+    purpose: "Accounts, download history and settings"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Download Spotify music with album art and metadata
+  tagline: "Save songs and playlists from a Spotify link"
+  sizeHint: "About 230 MB to download, plus your music"
   category: media
+  keywords: [spotify, music, download, playlist, youtube music, mp3, songs]
   developer: Henrique Sebastião
-  website: https://github.com/henriquesebastiao/downtify
+  website: https://downtify.henriquesebastiao.com
+  source: https://github.com/henriquesebastiao/downtify
