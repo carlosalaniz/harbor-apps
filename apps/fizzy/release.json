@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "fizzy",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0f47cb4ba63f19b143a550f2fa5a9f8269fbae048b8a088c8be0632e2c988e79"
+      "sha256": "6335eab9d39cffddad09dcb202b29f9bf37862af1cb536ab0f3d00d439b173dd"
     },
     "compose.yaml": {
       "sha256": "fc3bf2b6c509c83752da45a53e8ccf889129e7b468dd053ee9da284503cf62e2"
     },
     "README.md": {
-      "sha256": "76a91cdb516b862f583c2c8534cfc1251e2eeba2cfb41d1da6587b34a9b48236"
+      "sha256": "f67d4a4a1d18ab3a7ec2c460e1cb7812d1ce8d3c56b09642e9a8cd8cbc5a6546"
     }
   },
   "images": {

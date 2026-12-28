@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "heimdall",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2b45e8c66bbab93d8224dc42c30f4c5519f828fe7293797851bab261d445d7cb"
+      "sha256": "cbe816ed9a12a7843af44d7f2b3b40f91eae7be80cfe874de3c8d464118b638f"
     },
     "compose.yaml": {
       "sha256": "b809bcbf932a71721d8721903d60404bf2970360b18491191593944a0c5d0b30"
     },
     "README.md": {
-      "sha256": "6317b4fa0c27c8065727e4ed0ed1ccbcc25ce14261efc5f32ea42429473bc5fa"
+      "sha256": "83f5115d6a383666361aeb741fde39a5e4dce2a98d24e17a58a433f254fa3c09"
     }
   },
   "images": {

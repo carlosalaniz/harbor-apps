@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "grocy",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "dbe257bfa98dd3436c1af7a40f9723b79b773f7ac1853d44ec038ad8d1c211fa"
+      "sha256": "3f1224a3bbf11ff34aabf7b5b66542598d27bb344e2896217970d8b6fa2ffc73"
     },
     "compose.yaml": {
       "sha256": "871a5722f0e88c09dd8b74bd54e814e31823c159114c537809b1c4162b0cb1a9"
     },
     "README.md": {
-      "sha256": "44411a14452517cdf3964bed2e835f9e001cdd964a815f4829a9153b2d4e5d66"
+      "sha256": "1687d98ec04207e75a2ea1a8261f6cb596664a04144bb787a9adfe3d3dd97fc1"
     }
   },
   "images": {

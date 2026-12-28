@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "mealie",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ee87dbe7defdf7c0e49b2d9c77a23f1fb4b08dc838da30149e447136cab46ac7"
+      "sha256": "21302026f1c2358979c12131eb40a1327eab53c90c08988a4b354809d68aa64e"
     },
     "compose.yaml": {
       "sha256": "e6a4b712aa412d2ce98592062e8d3996d4361b84b062a5092152de9341426c39"
     },
     "README.md": {
-      "sha256": "d73b238d03d869e94ee08676db5d10e5a31dd02a85d537aaca07454caa1223d0"
+      "sha256": "19fa73264b4a21453a05a04f0af07f29f2c3d1e2fa7b0764fb016a8ca94cc54c"
     }
   },
   "images": {

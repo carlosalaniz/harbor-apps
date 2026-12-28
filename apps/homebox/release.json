@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "homebox",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "aebdd81a143e29261e3dcc91a7973ae1932504f299c1a5781262cfec6d5b23ca"
+      "sha256": "0bca5848204a7509e57002436c29d1d203e44ea0c7edd3d8e839fa09724a8d30"
     },
     "compose.yaml": {
       "sha256": "7ed9c6265ed5d285e668eaa0129af354d3fbdb56262ba2a538379a59488699af"
     },
     "README.md": {
-      "sha256": "5d71d91962f89e2cce55e2067c2c561cdecc3f5ac6c38b87868f369eba98297a"
+      "sha256": "985fab0d560fb3724aadf9e99048603cc620813e6b71f8a8febd90f6cadd7f47"
     }
   },
   "images": {

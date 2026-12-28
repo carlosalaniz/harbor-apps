@@ -3,11 +3,15 @@ kind: Application
 metadata:
   id: homebox
   name: HomeBox
-  description: A continuation of HomeBox the inventory and organization system built for the Home User
+  description: "A list of the things you own: where they are, what they cost, and the receipt and warranty with them. Handy for insurance and for finding things."
 release:
-  revision: "3"
+  revision: "4"
   version: 0.26.2-patch.1
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,10 +32,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Press Register, create your account and sign in. Then add your rooms as locations and your first item."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /data (web)
+    purpose: "Items, pictures, documents and users"
     retention: retain
 secrets:
   - id: app-seed
@@ -47,7 +54,10 @@ presentation:
     - shot-1.jpg
     - shot-2.jpg
     - shot-3.jpg
-  tagline: An inventory and organization system built for the home user
+  tagline: "Know what you own and where it is"
+  sizeHint: "About 51 MB to download"
   category: files
+  keywords: [inventory, household, warranty, receipts, insurance, storage, labels, belongings]
   developer: SysAdmins Media
   website: https://homebox.software
+  source: https://github.com/sysadminsmedia/homebox

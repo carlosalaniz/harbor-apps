@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: databag
   name: Databag
-  description: fast & lightweight self-hosted messenger
+  description: "A private messenger for your family or friends, with your own server in the middle. It has phone apps, group chats and calls."
 release:
-  revision: "3"
+  revision: "4"
   version: "0.1.19-patch.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,10 +32,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Press the gear icon at the top right and enter the password Harbor showed after install. Then press the user icon to make a link for a new account, and open that link to create yours."
 storage:
   - id: databag
     composeVolume: databag
-    purpose: Data at /var/lib/databag (web)
+    purpose: "Accounts, messages, pictures and settings"
     retention: retain
 secrets:
   - id: app-password
@@ -43,7 +51,10 @@ secrets:
         environment: ADMIN
 presentation:
   icon: icon.png
-  tagline: A tiny self-hosted federated messenger for the decentralized web
+  tagline: "Your own messenger for family and friends"
+  sizeHint: "About 250 MB to download"
   category: other
+  keywords: [chat, messenger, whatsapp, signal, family, group chat, calls]
   developer: Pierre Balzack
   website: https://github.com/balzack/databag
+  source: https://github.com/balzack/databag

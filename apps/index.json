@@ -70,7 +70,7 @@
       "dir": "cashu-me"
     },
     "changedetection-io": {
-      "revision": "4",
+      "revision": "5",
       "dir": "changedetection-io"
     },
     "chatbot-ui": {
@@ -98,7 +98,7 @@
       "dir": "crossbar"
     },
     "databag": {
-      "revision": "3",
+      "revision": "4",
       "dir": "databag"
     },
     "docmost": {
@@ -130,7 +130,7 @@
       "dir": "duplicati"
     },
     "element": {
-      "revision": "10",
+      "revision": "11",
       "dir": "element"
     },
     "emby": {
@@ -154,7 +154,7 @@
       "dir": "excalidraw"
     },
     "fizzy": {
-      "revision": "2",
+      "revision": "3",
       "dir": "fizzy"
     },
     "flaresolverr": {
@@ -202,15 +202,15 @@
       "dir": "grafana"
     },
     "grocy": {
-      "revision": "4",
+      "revision": "5",
       "dir": "grocy"
     },
     "gupt": {
-      "revision": "5",
+      "revision": "6",
       "dir": "gupt"
     },
     "heimdall": {
-      "revision": "8",
+      "revision": "9",
       "dir": "heimdall"
     },
     "hermes-agent": {
@@ -218,19 +218,19 @@
       "dir": "hermes-agent"
     },
     "homarr": {
-      "revision": "15",
+      "revision": "16",
       "dir": "homarr"
     },
     "home-assistant": {
-      "revision": "8",
+      "revision": "9",
       "dir": "home-assistant"
     },
     "homebox": {
-      "revision": "3",
+      "revision": "4",
       "dir": "homebox"
     },
     "hortusfox": {
-      "revision": "6",
+      "revision": "7",
       "dir": "hortusfox"
     },
     "idrive": {
@@ -318,11 +318,11 @@
       "dir": "localai"
     },
     "lubelogger": {
-      "revision": "4",
+      "revision": "5",
       "dir": "lubelogger"
     },
     "mealie": {
-      "revision": "8",
+      "revision": "9",
       "dir": "mealie"
     },
     "memos": {

@@ -5,10 +5,13 @@ metadata:
   name: "Home Assistant"
   description: "Open-source home automation: control lights, sensors, heating and thousands of devices from one dashboard, with automations that run locally."
 release:
-  revision: "8"
+  revision: "9"
   version: "2026.12.3"
-  # endpoint `login: never` (decision 194)
-  minHarbor: "0.41.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -151,6 +154,8 @@ presentation:
   tagline: "Your smart home, run from your own machine"
   sizeHint: "About 2 GB, plus your history database"
   category: home
+  keywords: [smart home, lights, sensors, automation, thermostat, heating, alexa, google home]
+  recommended: true
   icon: icon.svg
   developer: "Open Home Foundation"
   website: https://www.home-assistant.io

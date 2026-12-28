@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "homarr",
-    "revision": "15"
+    "revision": "16"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "231dcaa6910f23f91a1826eb7816a2142a4ade6c88c932c3c7affb6afcf27964"
+      "sha256": "c01a55ee3785c8a659ead3deadcc1f3bb8aebeb1f7fa1a9d83b76e3650e08cd2"
     },
     "compose.yaml": {
       "sha256": "f464be4a69fb3dd8dd9a8c3e8d5a6223c9e0988dc739f5125a55c580c09545bf"
     },
     "README.md": {
-      "sha256": "3b8d070732dee2a502fcf57bc852b538ee568380371da4de5f32787ab3a830c9"
+      "sha256": "d2e0216f68f9d0bc36b6cc33936b9c79e70bd976d851441420112cfb74f1d2cc"
     }
   },
   "images": {

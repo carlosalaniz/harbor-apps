@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: lubelogger
   name: LubeLogger
-  description: LubeLogger is a web-based vehicle maintenance and fuel mileage tracker
+  description: "A logbook for your cars and motorbikes: services, repairs, fuel and costs, with reminders for the next service."
 release:
-  revision: "4"
+  revision: "5"
   version: "1.7.5-patch.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: optional
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,15 +35,18 @@ ui:
 storage:
   - id: app
     composeVolume: app
-    purpose: Data at /App/data (app)
+    purpose: "Vehicles, records, documents and settings"
     retention: retain
   - id: keys
     composeVolume: keys
-    purpose: Data at /root/.aspnet/DataProtection-Keys (app)
+    purpose: "Keys that keep you signed in"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A vehicle maintenance and fuel mileage tracker
+  tagline: "A logbook for your car, from fuel to repairs"
+  sizeHint: "About 120 MB to download"
   category: files
+  keywords: [car, vehicle, maintenance, fuel, mileage, service, repairs, motorcycle]
   developer: Hargata Softworks
   website: https://lubelogger.com/
+  source: https://github.com/hargata/lubelog

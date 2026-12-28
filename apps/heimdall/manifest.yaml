@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: heimdall
   name: Heimdall
-  description: An Application dashboard and launcher
+  description: "A page with big buttons for the websites and apps you use most. Some buttons can show live details from the app."
 release:
-  revision: "8"
+  revision: "9"
   version: "2.8.8"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: optional
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,11 +35,14 @@ ui:
 storage:
   - id: config
     composeVolume: config
-    purpose: Data at /config (server)
+    purpose: "Your buttons, pictures and users"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Organize your most used web sites in a simple way
+  tagline: "Big buttons for the sites you use most"
+  sizeHint: "About 53 MB to download"
   category: files
+  keywords: [dashboard, start page, bookmarks, links, launcher, home page]
   developer: LinuxServer.io
   website: https://heimdall.site
+  source: https://github.com/linuxserver/Heimdall

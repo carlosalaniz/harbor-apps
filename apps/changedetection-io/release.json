@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "changedetection-io",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "a459bcf6801cfcb7ac8cb7a1bce970a37e48005a30d66afef233ccce613a5911"
+      "sha256": "3fc1f18a48ce2c2f35513978656fd63e4cb752a06ce54ad1aa1de18305cca9d0"
     },
     "compose.yaml": {
       "sha256": "aec391b03ce142b5eb5c45937751df421a9de2808f74062004e83b823966ded3"
     },
     "README.md": {
-      "sha256": "98e40e394c110ae6bf5e8de127ab92e7f98ade6cd77cd4ba1f23462b18fbfa74"
+      "sha256": "87f23c6eb0cca5ca2b2b16391d7d5a688407a81f913a76bfd66aefdeaa1bbd4a"
     }
   },
   "images": {
