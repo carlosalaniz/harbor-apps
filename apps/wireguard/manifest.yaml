@@ -54,4 +54,5 @@ presentation:
   category: network
   developer: "wg-easy"
   website: https://wg-easy.github.io/wg-easy/latest/
+  source: https://github.com/wg-easy/wg-easy
   sizeHint: "About 100 MB"
