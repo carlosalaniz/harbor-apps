@@ -6,7 +6,7 @@
 # qdrant  The vector index, reachable only on the app's own network. It can be rebuilt from the files.
 services:
   kt:
-    image: ghcr.io/carlosalaniz/kt-stores@sha256:6fb2efe95a63778535f72577c70341d18f7d13595228fb2bd8420ceee6602b22 # tag: 0.2.4
+    image: ghcr.io/carlosalaniz/kt-stores@sha256:c551b7525d00892b8e74ab8f3ea0662769fca8991a2b23a00bf3298a697c78a3 # tag: 0.4.0
     environment:
       KT_DATA: /data
       KT_QDRANT_URL: http://qdrant:6333
