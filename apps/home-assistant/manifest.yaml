@@ -134,6 +134,14 @@ hooks:
         [ "$rc" = 3 ] || exit 1
         [ -d "$svc" ] || { echo "no Home Assistant service at $svc; restart the app in Harbor to apply the change"; exit 1; }
         old=$(s6-svstat -o pid "$svc")
+        # Home Assistant answers before it listens for the restart signal (SIGHUP, the lowest bit of SigCgt). A signal
+        # sent too early ends it, and the container with it.
+        i=0
+        while [ "$i" -lt 120 ]; do
+          case "$(sed -n 's/^SigCgt:[^0-9a-f]*//p' "/proc/$old/status")" in *[13579bdf]) break ;; esac
+          sleep 1
+          i=$((i+1))
+        done
         echo "restarting Home Assistant once to apply it"
         s6-svc -h "$svc" || exit 1
         i=0
