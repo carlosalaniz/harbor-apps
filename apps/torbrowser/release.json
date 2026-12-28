@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "torbrowser",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "30cee79f8f372316ef09aaedb8dfba6b72ed57187ef2d109d6f438331126d21d"
+      "sha256": "8c22faf934ba7432a73b5cf8550d7ae994643c25e14b9daadd537f497049eb29"
     },
     "compose.yaml": {
       "sha256": "b1e01df58b79a93ae81ceb338afb6eb1577a1099477aced1f89cf9399b1ea79e"
     },
     "README.md": {
-      "sha256": "c08a4f54bfa70f3c63bffb9e2912a918d85ed1e95867fe7de50c11c2557f4bfd"
+      "sha256": "55d721c93f28bb696fb7c840acee2b0d2341b81d54382f67fbc6dc19e74d8a7c"
     }
   },
   "images": {

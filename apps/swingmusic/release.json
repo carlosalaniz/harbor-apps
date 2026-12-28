@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "swingmusic",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f52ee3e01d5e5b8fdb7a485717c40e834e3b151d787b3d2b7713351a486faec5"
+      "sha256": "c2c9cfdb2c955a8c61ec8d7becefaaeb5a74e77c891fd11074f74c3928591c95"
     },
     "compose.yaml": {
       "sha256": "652b0af58965046b638069fd6fff7ed45c7241d437332cfe0b02dcd8fa5cc135"
     },
     "README.md": {
-      "sha256": "93c958dcf1ed2dcba2dfc9c3f52719c47e6b28a0939e6abec3388ac85bc1a817"
+      "sha256": "63f78c411a3a5773f8b010a9100576e8aecd5aeb5753d147c6e5615e38502a8e"
     }
   },
   "images": {

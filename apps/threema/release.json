@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "threema",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "61049b5602001955e5a04d76cd430437dc7ea9d09ae8bcd123989a5e51f74e42"
+      "sha256": "5bd411788450396bec46215839ccbd5a5753891ad960b839ff7c4cbdd25ed521"
     },
     "compose.yaml": {
       "sha256": "17f55a760b77f403812ee2ce79cea41dec5501416034e41f2867bb0bb72a4f2b"
     },
     "README.md": {
-      "sha256": "6ca831341124c30d916b35482a3c813654d10889f638c45c2342873652fcecb8"
+      "sha256": "b5b9b6af77aa6b7fd00e9e021b2e0456577bf99d6118bb23ba7e3a0251529b99"
     }
   },
   "images": {

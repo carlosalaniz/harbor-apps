@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: sqlitebrowser
   name: SQLite Browser
-  description: 'Official home of the DB Browser for SQLite (DB4S) project. Previously known as "SQLite Database Browser" and "Database Browser for SQLite". Website at:'
+  description: "Look inside SQLite database files and change them, like a spreadsheet with tables. This is the DB Browser for SQLite desktop program, shown in your browser."
 release:
-  revision: "2"
+  revision: "3"
   version: 3.13.1-patch.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 storage:
   - id: config
     composeVolume: config
@@ -34,7 +37,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A database browser for SQLite
+  tagline: "Open and edit SQLite database files"
+  keywords: ["sqlite", "database", "db browser", "sql", "tables", "db file"]
+  sizeHint: "About 600 MB to download"
   category: developer
   developer: SQLiteBrowser
   website: https://sqlitebrowser.org/
+  source: https://github.com/sqlitebrowser/sqlitebrowser

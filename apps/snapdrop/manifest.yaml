@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: snapdrop
   name: Snapdrop
-  description: "The easiest way to share files between devices. No longer maintained and not patched against PHP2Shell: keep it off public addresses."
+  description: "Sends files between phones and computers in the same home, in the browser. No longer updated, with a known security hole: keep it at home. LocalSend or PairDrop are newer."
 release:
-  revision: "3"
+  revision: "4"
   version: b8b78cc2-patch.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,9 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+  keepPrivate: true
 storage:
   - id: config
     composeVolume: config
@@ -34,7 +38,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Opensource Airdrop Alternative
+  tagline: "Send a file to the phone next to you"
+  keywords: ["airdrop", "airdrop alternative", "send files", "phone to computer", "transfer photos", "share files"]
+  sizeHint: "About 51 MB to download"
   category: files
   developer: RobinLinus
   website: https://snapdrop.net/
+  source: https://github.com/RobinLinus/snapdrop

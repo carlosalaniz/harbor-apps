@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: transmute
   name: Transmute
-  description: Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!
+  description: "Changes files from one format to another and makes them smaller: pictures, video, sound, documents and tables. Nothing is sent to an online service."
 release:
-  revision: "6"
+  revision: "7"
   version: "2.5.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Transmute and create the administrator account. Then add a file, pick the new format and convert it."
 storage:
   - id: data
     composeVolume: data
@@ -42,7 +48,10 @@ secrets:
         environment: AUTH_SECRET_KEY
 presentation:
   icon: icon.png
-  tagline: An efficient tool for transforming files on your Umbrel
+  tagline: "Turn any file into the format you need"
+  keywords: ["convert", "file converter", "video converter", "mp4", "mp3", "compress", "heic to jpg", "docx to pdf"]
+  sizeHint: "About 1.6 GB to download, plus your files"
   category: files
   developer: Transmute
   website: https://transmute.sh/
+  source: https://github.com/transmute-app/transmute

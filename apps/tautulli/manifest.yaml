@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: tautulli
   name: tautulli
-  description: A Python based monitoring and tracking tool for Plex Media Server.
+  description: "Shows who watches what on your Plex server, keeps the history and draws statistics. It needs a Plex server."
 release:
-  revision: "4"
+  revision: "5"
   version: "2.19.2"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: optional
+setup:
+  endpoint: web
+  instructions: "You need a Plex server. Follow the setup steps: choose a username and password for Tautulli, sign in to Plex and pick your server."
 storage:
   - id: config
     composeVolume: config
@@ -34,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Monitor your Plex Media Server
+  tagline: "See who watches what on your Plex"
+  keywords: ["plex", "statistics", "watch history", "plex monitor", "streaming", "media server"]
+  sizeHint: "About 63 MB to download"
   category: media
   developer: Tautulli
   website: https://tautulli.com/
+  source: https://github.com/Tautulli/Tautulli

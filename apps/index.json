@@ -478,39 +478,39 @@
       "dir": "rotki"
     },
     "satoshi-dashboard": {
-      "revision": "2",
+      "revision": "3",
       "dir": "satoshi-dashboard"
     },
     "seedtool": {
-      "revision": "2",
+      "revision": "3",
       "dir": "seedtool"
     },
     "shopstr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "shopstr"
     },
     "skybro": {
-      "revision": "2",
+      "revision": "3",
       "dir": "skybro"
     },
     "slink": {
-      "revision": "10",
+      "revision": "11",
       "dir": "slink"
     },
     "snapdrop": {
-      "revision": "3",
+      "revision": "4",
       "dir": "snapdrop"
     },
     "snort": {
-      "revision": "3",
+      "revision": "4",
       "dir": "snort"
     },
     "spacebot": {
-      "revision": "2",
+      "revision": "3",
       "dir": "spacebot"
     },
     "sqlitebrowser": {
-      "revision": "2",
+      "revision": "3",
       "dir": "sqlitebrowser"
     },
     "stash": {
@@ -518,15 +518,15 @@
       "dir": "stash"
     },
     "stirling-pdf": {
-      "revision": "12",
+      "revision": "13",
       "dir": "stirling-pdf"
     },
     "strix": {
-      "revision": "2",
+      "revision": "3",
       "dir": "strix"
     },
     "super-productivity": {
-      "revision": "2",
+      "revision": "3",
       "dir": "super-productivity"
     },
     "sure": {
@@ -534,7 +534,7 @@
       "dir": "sure"
     },
     "swingmusic": {
-      "revision": "3",
+      "revision": "4",
       "dir": "swingmusic"
     },
     "syncthing": {
@@ -542,31 +542,31 @@
       "dir": "syncthing"
     },
     "tautulli": {
-      "revision": "4",
+      "revision": "5",
       "dir": "tautulli"
     },
     "telegrapho": {
-      "revision": "2",
+      "revision": "3",
       "dir": "telegrapho"
     },
     "termix": {
-      "revision": "2",
+      "revision": "3",
       "dir": "termix"
     },
     "thinkdashboard": {
-      "revision": "2",
+      "revision": "3",
       "dir": "thinkdashboard"
     },
     "threema": {
-      "revision": "2",
+      "revision": "3",
       "dir": "threema"
     },
     "torbrowser": {
-      "revision": "2",
+      "revision": "3",
       "dir": "torbrowser"
     },
     "transmute": {
-      "revision": "6",
+      "revision": "7",
       "dir": "transmute"
     },
     "trilium": {
@@ -574,7 +574,7 @@
       "dir": "trilium"
     },
     "trip": {
-      "revision": "2",
+      "revision": "3",
       "dir": "trip"
     },
     "uptime-kuma": {
@@ -582,7 +582,7 @@
       "dir": "uptime-kuma"
     },
     "valorgrid": {
-      "revision": "3",
+      "revision": "4",
       "dir": "valorgrid"
     },
     "vaultwarden": {
@@ -590,7 +590,7 @@
       "dir": "vaultwarden"
     },
     "vert": {
-      "revision": "2",
+      "revision": "3",
       "dir": "vert"
     },
     "waha": {
@@ -602,27 +602,27 @@
       "dir": "waha-team"
     },
     "wallos": {
-      "revision": "12",
+      "revision": "13",
       "dir": "wallos"
     },
     "wavelog": {
-      "revision": "7",
+      "revision": "8",
       "dir": "wavelog"
     },
     "webcheck": {
-      "revision": "18",
+      "revision": "19",
       "dir": "webcheck"
     },
     "whoogle-search": {
-      "revision": "2",
+      "revision": "3",
       "dir": "whoogle-search"
     },
     "wikijs": {
-      "revision": "4",
+      "revision": "5",
       "dir": "wikijs"
     },
     "wingfit": {
-      "revision": "2",
+      "revision": "3",
       "dir": "wingfit"
     },
     "wireguard": {
@@ -630,27 +630,27 @@
       "dir": "wireguard"
     },
     "wizarr": {
-      "revision": "6",
+      "revision": "7",
       "dir": "wizarr"
     },
     "wordpress": {
-      "revision": "8",
+      "revision": "9",
       "dir": "wordpress"
     },
     "yamtrack": {
-      "revision": "6",
+      "revision": "7",
       "dir": "yamtrack"
     },
     "yuvomi": {
-      "revision": "16",
+      "revision": "17",
       "dir": "yuvomi"
     },
     "zen": {
-      "revision": "2",
+      "revision": "3",
       "dir": "zen"
     },
     "zeronote": {
-      "revision": "2",
+      "revision": "3",
       "dir": "zeronote"
     }
   }

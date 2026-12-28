@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "zeronote",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "885557bacb1694409b8e297c03e6c611aa149f00379e03ae24050c4dc4a71ac6"
+      "sha256": "00c7a9fa12b4e8b0d78e860e461dc6860a1a3d463db08364129d3c94af31d19b"
     },
     "compose.yaml": {
       "sha256": "fa8d5c7431a3f29432635a198e6fc353ed3d927215489dc23740fbefb50f4859"
     },
     "README.md": {
-      "sha256": "6cc681032ab4b27521bbb003289311a3dfa8e9b74c72a275376125fcf43a662c"
+      "sha256": "06cf06f7aee260bebdca5112383b6fa7b63caae272c5681061189553e0148d9e"
     }
   },
   "images": {

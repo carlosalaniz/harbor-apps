@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "tautulli",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0355b47baa4ebfd6ab6c8e13109891c4913527bdb778b07950c5c87a6fab1d49"
+      "sha256": "9e90729d09dd55733edb2908d3ac40821dc3b2794658360a95379c4e67a42a41"
     },
     "compose.yaml": {
       "sha256": "8a1f3fb140485766fd9f753236b0a01ec167a67ac674910e8ab59757fb2a6c75"
     },
     "README.md": {
-      "sha256": "9da6cdc42c7b48c5efd8d658a8e6b358ff138754f4a04c99c31e7843e6d84332"
+      "sha256": "5bf1d01697afdef253f5ba88e7e5ef5953dc8f3a536d587d1e66d4dbb4437086"
     }
   },
   "images": {

@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: webcheck
   name: WebCheck
-  description: 🕵️‍♂️ All-in-one OSINT tool for analysing any website
+  description: "Type the address of a website and see what can be found out about it: where it runs, its security settings, its certificates and the trackers it uses."
 release:
-  revision: "18"
+  revision: "19"
   version: "2.4.10"
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 storage:
   - id: data
     composeVolume: data
@@ -35,7 +37,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: An all-in-one Open Source Intelligence tool for analyzing any website
+  tagline: "See what a website gives away"
+  keywords: ["website check", "security scan", "dns", "ssl certificate", "whois", "osint", "headers", "trackers"]
+  sizeHint: "About 540 MB to download"
   category: network
   developer: Alicia Sykes
   website: https://web-check.xyz/
+  source: https://github.com/Lissy93/web-check

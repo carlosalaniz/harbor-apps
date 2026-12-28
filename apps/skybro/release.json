@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "skybro",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "9cb3ab586c1e8bbf8554905810114136c106cb45d7359d1f7788666891ccc8f7"
+      "sha256": "8ee6d724e9d7825cbab1a4c76182bbc27601e30616358b2a9dc9a05bd55c2212"
     },
     "compose.yaml": {
       "sha256": "d4c43838ba78df4aeba12970cbc0f6e325e41eee1197a242b73866f73d788b63"
     },
     "README.md": {
-      "sha256": "cb4c03acd751cc6be627fa6f87675ec6b7b36a5083154e8059e6fb9d00fbc955"
+      "sha256": "711b7d170fafef4bca3d5ea098440577986636b816df6b411c4893315ea7bf44"
     }
   },
   "images": {

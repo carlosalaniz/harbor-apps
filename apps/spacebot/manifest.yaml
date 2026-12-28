@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: spacebot
   name: Spacebot
-  description: An AI agent for teams, communities, and multi-user environments.
+  description: "An AI helper for a group of people. It can answer in Discord, Slack or Telegram and carry out tasks. You need a key from an AI provider."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.5.0-patch.1
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "Open Settings, Secrets and add the key of your AI provider. Then connect a chat service if you want the bot there."
 storage:
   - id: data
     composeVolume: data
@@ -35,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: AI agent for teams, communities, and multi-user environments
+  tagline: "An AI helper for your group chat"
+  keywords: ["ai agent", "discord bot", "slack bot", "telegram bot", "chatbot", "assistant", "team"]
+  sizeHint: "About 210 MB to download"
   category: ai
   developer: Spacedrive Technology Inc.
   website: https://spacebot.sh
+  source: https://github.com/spacedriveapp/spacebot

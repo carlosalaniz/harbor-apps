@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: yamtrack
   name: Yamtrack
-  description: A self hosted media tracker.
+  description: "Keep a list of the films, series, anime, books and games you finished or still want to try, with your own scores."
 release:
-  revision: "6"
+  revision: "7"
   version: 0.26.3-patch.1
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -29,6 +29,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Yamtrack and register your account. Then search for a film, series, book or game and add it."
 storage:
   - id: db
     composeVolume: db
@@ -48,7 +53,10 @@ secrets:
         environment: SECRET
 presentation:
   icon: icon.png
-  tagline: A self hosted media tracker
+  tagline: "Remember what you watched, read and played"
+  keywords: ["movies", "tv shows", "anime", "books", "games", "watchlist", "trakt alternative", "letterboxd", "goodreads"]
+  sizeHint: "About 140 MB to download"
   category: media
   developer: Xila Cai
-  website: https://github.com/FuzzyGrim/Yamtrack
+  website: https://fuzzygrim.github.io/Yamtrack/
+  source: https://github.com/FuzzyGrim/Yamtrack

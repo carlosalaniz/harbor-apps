@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: satoshi-dashboard
   name: Satoshi Dashboard
-  description: Real-time Bitcoin analytics dashboard
+  description: "A wall of live Bitcoin figures: price, network activity, fees and how Bitcoin compares with other markets. Only shows data; it holds no money."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.1.0-patch.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 storage:
   - id: data
     composeVolume: data
@@ -34,7 +37,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Real-time Bitcoin analytics dashboard
+  tagline: "Bitcoin price and network at a glance"
+  keywords: ["bitcoin", "btc price", "crypto", "mempool", "fees", "charts", "lightning"]
+  sizeHint: "About 100 MB to download"
   category: finance
   developer: Satoshi-Dashboard
   website: https://www.satoshidashboard.com
+  source: https://github.com/Satoshi-Dashboard/main

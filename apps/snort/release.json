@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "snort",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "fb45939661f129a0509650cfdae5583ae2fcb4430a7d69348e4cfb7cb91886e9"
+      "sha256": "4d23eaa74056b4e9cdfd1f52678d4c8471c7756ae1c8e493037eb546da656984"
     },
     "compose.yaml": {
       "sha256": "76df728e28fd957937f76ce2d5582ebdcc9d57024a18faad0aa175ecf07d88d8"
     },
     "README.md": {
-      "sha256": "44c160b8ab433e30e31203d89d2c5ff75769741b2b20a72ca2f20aa9956ff9e4"
+      "sha256": "735e0ec49a5a68fbbcb765dc99b1fae361082c9b3a15c79f8adca2cc11669d30"
     }
   },
   "images": {

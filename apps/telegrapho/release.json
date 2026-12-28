@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "telegrapho",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "258f2d5bab045ca50b11b9a3ef0aafd32a03ae0e1069577a4deb6b632e2ce58a"
+      "sha256": "6029aa5acc4b37cae9d8eaf18c55dde7aec3abb14e655a57dca36146f082acb3"
     },
     "compose.yaml": {
       "sha256": "a0e8338a671d603347ce3ccc7a8d7c5adcd54e54fee4205c921a0e5acf9b9ea5"
     },
     "README.md": {
-      "sha256": "9a17898074de237f9d309fa01e65754177e825feec634c34098d6a3ea05a9d41"
+      "sha256": "df136e630c9dd4dd19711e6466f09aa559aa49442cac9b27c15e509567642849"
     }
   },
   "images": {
