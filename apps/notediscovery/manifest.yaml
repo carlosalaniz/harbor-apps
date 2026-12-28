@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: notediscovery
   name: NoteDiscovery
-  description: Your Self-Hosted Knowledge Base
+  description: "Write notes in the browser and find them again fast. Each note is a plain Markdown text file, so you can always take them with you."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.31.7
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 storage:
   - id: data
     composeVolume: data
@@ -35,7 +37,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A lightweight, privacy-focused note-taking application
+  tagline: "Notes you can always find again"
+  keywords: ["notes", "note taking", "markdown", "obsidian alternative", "evernote alternative", "knowledge base", "second brain", "wiki"]
+  sizeHint: "About 64 MB to download, plus your notes"
   category: files
   developer: Guillermo Villar
   website: https://www.notediscovery.com/
+  source: https://github.com/gamosoft/NoteDiscovery

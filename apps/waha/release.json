@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "waha",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "23f10c0ad7167795613103bcba612ece3beb6b9974ed13e1c183e4db2f9312a1"
+      "sha256": "e42bba0dd677831033e8b45a0bf9d7eab21d762adb7468e49c6e35ddddd2db1c"
     },
     "compose.yaml": {
       "sha256": "bd8de2f6a189b5eedda88a5f9e51e839ba00ed24ba7fefa4baae4a165fda4c89"
     },
     "README.md": {
-      "sha256": "39e53b9ca740af3f496fb55a199d5006db7109d6efb04f5051601ad19defde0f"
+      "sha256": "e58ca85fc09439fa98551f22768c3da6ac6f0c51a99c6a5db16745b72fc1de69"
     }
   },
   "images": {

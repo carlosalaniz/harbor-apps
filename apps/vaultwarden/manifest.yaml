@@ -5,7 +5,8 @@ metadata:
   name: "Vaultwarden"
   description: "Lightweight password manager server compatible with the Bitwarden apps and browser extensions."
 release:
-  revision: "4"
+  revision: "5"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,11 @@ health:
   deadlineSeconds: 180
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 setup:
   endpoint: web
-  instructions: "Open the web vault and create your account. Afterwards consider disabling further sign-ups (see the README)."
+  instructions: "Open the web vault and create your account. Then turn new accounts off: on this app's page in Harbor, open Settings, Change, and switch off New accounts. The people you want in should create their accounts first."
 storage:
   - id: data
     composeVolume: data
@@ -37,11 +40,22 @@ storage:
     retention: retain
 configuration:
   - {service: web, environment: DOMAIN, endpoint: web, format: origin}
+settings:
+  - id: signups
+    label: New accounts
+    help: "On: anyone who can open the page can create an account. Turn it off once you and the people you trust have one. Accounts that exist keep working."
+    type: boolean
+    default: true
+    bindings:
+      - {service: web, environment: SIGNUPS_ALLOWED}
 presentation:
   tagline: "Your passwords, on your own server"
+  keywords: ["passwords", "password manager", "bitwarden", "1password alternative", "lastpass alternative", "logins", "passkeys", "vault"]
+  recommended: true
   sizeHint: "About 100 MB"
   category: security
   icon: icon.svg
   developer: "Vaultwarden contributors"
   website: https://github.com/dani-garcia/vaultwarden
-  releaseNotes: "Vaultwarden 1.38.0 (alpine). Sign-ups are open until you turn them off."
+  source: https://github.com/dani-garcia/vaultwarden
+  releaseNotes: "Vaultwarden 1.38.0 (alpine). New: you can turn new accounts off on the app page (Settings, Change). They stay on until you do."

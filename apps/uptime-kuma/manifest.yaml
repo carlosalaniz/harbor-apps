@@ -5,7 +5,8 @@ metadata:
   name: "Uptime Kuma"
   description: "Self-hosted monitoring: watch websites, ports and services and get notified when they go down."
 release:
-  revision: "9"
+  revision: "10"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -26,9 +27,11 @@ health:
   deadlineSeconds: 180
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 setup:
   endpoint: web
-  instructions: "Open Uptime Kuma and create the admin account, then add your first monitor."
+  instructions: "Open Uptime Kuma. It first asks where to keep its data: SQLite is the simple choice. Then create the admin account and add your first monitor."
 storage:
   - id: data
     composeVolume: data
@@ -36,6 +39,8 @@ storage:
     retention: retain
 presentation:
   tagline: "Know when your services go down"
+  keywords: ["monitoring", "uptime", "website down", "status page", "alerts", "ping", "server monitor", "pingdom alternative"]
+  recommended: true
   sizeHint: "About 500 MB"
   category: network
   icon: icon.svg
@@ -44,4 +49,5 @@ presentation:
     - shot-2.jpg
   developer: "Louis Lam"
   website: https://uptime.kuma.pet
+  source: https://github.com/louislam/uptime-kuma
   releaseNotes: "Uptime Kuma 2.5.13."

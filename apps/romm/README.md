@@ -87,3 +87,7 @@ on the app page under *Values you provided*:
   notes, update with a fresh backup, and restore that backup if the update fails.
 - Not set up here: emulator streaming, SSH sync to handheld devices, and OpenID Connect sign-in.
 - Bring only games you own. RomM ships no games or BIOS files.
+
+## Pictures
+
+The icon is the same file as `romm.svg` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0). Names and logos belong to their owners.

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "wordpress",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "5591ee2c6133c296f14d713929bd15074ca83f82e98bb78de20b5932c47704fa"
+      "sha256": "c99f7f6b6f93a1a8522a24cd845cda003941400b1fdfb0b9414da690b458d17c"
     },
     "compose.yaml": {
       "sha256": "dda921c9d34031fc41eb7d907dd3b4c5bec8ac1f3a6fb982eb890fc2f61766e4"
     },
     "README.md": {
-      "sha256": "e4b0ef1235b9863816f8599fd6bd32d0f22e9042cd8a213b6da7e8dca04b960c"
+      "sha256": "2c3c37bbed74251c02e27efe940b00432128a96a21f276298be21caa40d10278"
     }
   },
   "images": {

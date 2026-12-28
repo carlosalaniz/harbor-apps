@@ -109,3 +109,7 @@ Restart (the Network card lists the apps waiting for one).
 - **Browser notifications** need HTTPS: open ntfy over the secure LAN, Tailscale or a domain address.
   Background Web Push (notifications with the tab closed) is not set up; the phone apps cover that.
 - E-mail and phone-call notifications, and paid tiers, are not configured.
+
+## Pictures
+
+The icon is the same file as `web/public/static/images/pwa-512x512.png` in [the project's repository](https://github.com/binwiederhier/ntfy). The screenshots are files from [the project's repository](https://github.com/binwiederhier/ntfy). Names and logos belong to their owners.

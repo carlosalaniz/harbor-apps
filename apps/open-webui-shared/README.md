@@ -54,3 +54,7 @@ app's README has them.
 - Nothing leaves this machine unless you add an external API key.
 
 Upstream: https://openwebui.com
+
+## Pictures
+
+The icon is the same file as `static/favicon.png` in [the project's repository](https://github.com/open-webui/open-webui). The screenshots come from the project's own repository, documentation or website, saved as JPEG. Names and logos belong to their owners.

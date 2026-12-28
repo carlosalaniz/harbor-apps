@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "trip",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "080e6e2d474a6bfc2ef638706b8054596b097269413fb92d4ad6387a9684e290"
+      "sha256": "5a99e8fdc6677ac15c549e58e97faa5752b492ff1cd47a6db5e38fcfd16128de"
     },
     "compose.yaml": {
       "sha256": "9bb4ad48713e849699021b4795879e2f82eb481d93941dabf3c979822ee7a165"
     },
     "README.md": {
-      "sha256": "390065bc0f898358995b2e8a17273dee9a93785edd190cfbd15df19768302305"
+      "sha256": "2905ec02afd8cc89af87ba29e9a76a9a5cff07bfaba0fb567b82a49cab7bbaf9"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "yamtrack",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "b40e60252fb47edd3e6715e60a8a1cba3d44c9caaa33368963fc7f3a5995a7b9"
+      "sha256": "b1a6d8efd459396b1110fb42e3a0917ef1a492db16a1c42d13e51987ddde3350"
     },
     "compose.yaml": {
       "sha256": "68243d1b79b2bf27580760f538c69a812bb4d238bf5fbe7512d890f92ee1fd1c"
     },
     "README.md": {
-      "sha256": "9756323142d141408ef1f7a20704e43f4032a57b14529527cc4c2425a4230f55"
+      "sha256": "5ef3f7c3ef2c7ebac4c3324859e150e94ba191e89ae5c06b2700c0975316441b"
     }
   },
   "images": {

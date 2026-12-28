@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: termix
   name: Termix
-  description: Self-hosted, plugin-based server management.
+  description: "Reach your servers from the browser: a command line (SSH), a file manager and remote desktop, with your logins saved in one place."
 release:
-  revision: "2"
+  revision: "3"
   version: 2.9.2
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -29,6 +29,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Termix and create your account: the first one is the administrator. Then add your first server. Turn off registration in the admin settings if nobody else should make an account."
 storage:
   - id: data
     composeVolume: data
@@ -36,7 +41,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Manage your servers with built-in SSH, tunnels, and file access
+  tagline: "Your servers in one browser tab"
+  keywords: ["ssh", "terminal", "server", "sftp", "termius alternative", "putty", "remote desktop", "command line"]
+  sizeHint: "About 330 MB to download"
   category: developer
   developer: LukeGus
-  website: https://docs.termix.site/
+  website: https://docs.termix.site/install/
+  source: https://github.com/Termix-SSH/Termix

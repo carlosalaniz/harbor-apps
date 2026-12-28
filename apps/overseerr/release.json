@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "overseerr",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "097e03c14992a00c611d2341d40158340f4d431d919d680be1c4377598fe5be2"
+      "sha256": "46b6d2277566e9dc08362f76344f433f1850937bd21049bfaff367dfeefcdd61"
     },
     "compose.yaml": {
       "sha256": "ee2ff4aa4caf826c5e0fce3b725d83a810282069615615903221be38e1f1e150"
     },
     "README.md": {
-      "sha256": "002e7a03476c8e03f031390ed474edaca4f73ea98f68c2e3c54d861b234d438d"
+      "sha256": "dbaf82a36c6e417c1bfb51d18363b5e7790996696e22ffb3f631126dd278aa0f"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "slink",
-    "revision": "10"
+    "revision": "11"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ee9bda282a9b82da97621797976fba94eaa7a77266d7014d4065d718f8b73bef"
+      "sha256": "7c917f644837924c7997f46c89222961ffbf31cb403f9155395a124e09702a80"
     },
     "compose.yaml": {
       "sha256": "019bd94b9c600b682ba7805edfd25e962bbe6df07d4e409b3d55f4065b909666"
     },
     "README.md": {
-      "sha256": "808e73f8d6f426cd4fc5a6885ebd72e6f1c2e08514cf482560ce617fe77436f1"
+      "sha256": "99465245cd0177e409f8caa9446aca1ae25e1d449a678f31f134e29073023647"
     }
   },
   "images": {

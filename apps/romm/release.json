@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "romm",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0284b8e6855b75e32ef6b772f01a5cd542201631045a74abb19250f4d7c166c8"
+      "sha256": "09b6695a12674af391d3e33b7f24f8037f265bb12951c01bf57ad164b2c6e4a1"
     },
     "compose.yaml": {
       "sha256": "8800b1869349d787a5c1750d3b6ac2f1d8d2d21341573370cd45d0ede6f97692"
     },
     "README.md": {
-      "sha256": "80df1fc76561afd9d95bb879f0ddac59dbdc2506b9007100a7c655817bdd1695"
+      "sha256": "d7d94af3424d64dd64135e403d8b9729f5138131daa33c70226bf093416d4319"
     }
   },
   "images": {

@@ -5,7 +5,8 @@ metadata:
   name: "Open WebUI for Ollama"
   description: "Private ChatGPT-style assistant for the separate Ollama app: chat with the models every AI app on this machine shares, or connect your own API keys."
 release:
-  revision: "4"
+  revision: "5"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -26,6 +27,8 @@ health:
   deadlineSeconds: 420
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 setup:
   endpoint: web
   instructions: "Create the first account (it becomes the admin). Then download a model under Admin Panel, Settings, Models (for example llama3.2:1b; it is stored in the Ollama app) or add an API key under Connections."
@@ -67,6 +70,7 @@ configuration:
   - {service: web, environment: WEBUI_URL, endpoint: web, format: origin}
 presentation:
   tagline: "Your private AI assistant, on the shared Ollama"
+  keywords: ["ai", "chatgpt", "chatgpt alternative", "llm", "chatbot", "local ai", "llama", "gpt", "ollama"]
   sizeHint: "About 4 GB; models are stored in the Ollama app"
   category: ai
   icon: icon.png
@@ -75,4 +79,5 @@ presentation:
     - shot-2.jpg
   developer: "Open WebUI contributors"
   website: https://openwebui.com
+  source: https://github.com/open-webui/open-webui
   releaseNotes: "Open WebUI v0.14.1 without a model server of its own: it uses the Ollama app, so models are downloaded once and shared with your other AI apps. Optional link to ComfyUI to make images in chats. Telemetry off."

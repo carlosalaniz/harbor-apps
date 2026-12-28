@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "vaultwarden",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cfd0c18c6098b91e6d52b6318776c06801a2aaf794921005b99f4c18e1a8b7b9"
+      "sha256": "cb62c5d082dc7932a69773be9fd0739e2909b76592bdb5e27546e9db180e7d9e"
     },
     "compose.yaml": {
-      "sha256": "2649a7f468ffb990aa87bdd42ac243a7e31bba1004e3fb2b62e21e44120591f8"
+      "sha256": "f10cc0d5a55d16b9291d5b3881c4621571902457ba9a75e9e71de3d6649b6323"
     },
     "README.md": {
-      "sha256": "fb0854b9e13d98919f2af8ab60c78a6f2767c23378d15f099939bbdef2475662"
+      "sha256": "b14407f5821eb5f88fac453a41351ae199b8a194718b570731e5ff500430a1ef"
     }
   },
   "images": {

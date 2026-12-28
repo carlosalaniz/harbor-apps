@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "nutstash-wallet",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e0fa0d80c4c0c9e6446419c8631a9dea061f99e859ed98cab21dadd8d01e8ff7"
+      "sha256": "9db7ea623b31507afe6d233e1a899a5e6dcc55cd892df7b403e6eec7d4ed3eeb"
     },
     "compose.yaml": {
       "sha256": "d0485c4fd0b6ad2de7d210f1cf20e60e313bbc8875923fb12520fac6686f65a4"
     },
     "README.md": {
-      "sha256": "8c717a3318ec8ba36703732bada04e285040de3a6fc7abe2fb702a5186ea3d1d"
+      "sha256": "acc7b0fee5899b724d35c1e6cae3703579887cab2e57bdcf3e11058620451842"
     }
   },
   "images": {

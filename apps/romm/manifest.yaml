@@ -5,8 +5,8 @@ metadata:
   name: "RomM"
   description: "Turns a folder of your own game backups into a library with covers and descriptions, and plays most classic consoles right in the browser, with saves kept for each player."
 release:
-  revision: "3"
-  minHarbor: "0.30.0"
+  revision: "4"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,6 +30,8 @@ health:
   deadlineSeconds: 600
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 setup:
   endpoint: web
   instructions: "Open RomM and follow its setup wizard: it creates the admin account and a folder for each console you pick. Put games in roms/<platform>/ inside your games folder (or upload them in RomM), then press Scan."
@@ -132,6 +134,7 @@ configuration:
   - {service: romm, environment: ROMM_BASE_URL, endpoint: web, format: origin}
 presentation:
   tagline: "Your retro game library, playable in the browser"
+  keywords: ["games", "retro games", "emulator", "roms", "nintendo", "playstation", "game library", "console"]
   sizeHint: "About 2 GB, plus your games"
   category: media
   icon: icon.svg

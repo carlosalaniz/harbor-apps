@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: pastefy
   name: Pastefy
-  description: Pastefy is an feature-rich Open Source self-hostable Pastebin.
+  description: "Paste a piece of text or code and share it with a link. Shows code in colour and can preview tables, diagrams and more."
 release:
-  revision: "6"
+  revision: "7"
   version: "7.2.7-patch.1"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +29,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 storage:
   - id: db
     composeVolume: db
@@ -40,7 +43,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: An easy paste for seamless sharing
+  tagline: "Share text and code with a link"
+  keywords: ["pastebin", "paste", "share text", "code snippets", "gist", "snippet"]
+  sizeHint: "About 390 MB to download"
   category: developer
   developer: InteraApps
   website: https://pastefy.app/
+  source: https://github.com/interaapps/pastefy

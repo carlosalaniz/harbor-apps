@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: pinchflat
   name: Pinchflat
-  description: Your next YouTube media manager
+  description: "Downloads YouTube channels and playlists to this machine and keeps checking for new videos. Watch them in Plex, Jellyfin or Kodi."
 release:
-  revision: "2"
+  revision: "3"
   version: 2025.6.6-patch.1
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "Follow the three steps on the page: make a Media Profile (quality and file names), add a Source (a channel or playlist), then press Let's Go."
 storage:
   - id: config
     composeVolume: config
@@ -42,7 +47,10 @@ storage:
       required: false
 presentation:
   icon: icon.png
-  tagline: A automated media backup solution, for online media sources
+  tagline: "Keep YouTube channels on your own disk"
+  keywords: ["youtube", "download videos", "youtube downloader", "channel", "playlist", "yt-dlp", "archive", "podcast"]
+  sizeHint: "About 270 MB to download, plus your videos"
   category: media
   developer: Kieran Eglin
   website: https://github.com/kieraneglin/pinchflat
+  source: https://github.com/kieraneglin/pinchflat

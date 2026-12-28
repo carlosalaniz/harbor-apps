@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "omnitools",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2242f2446bdabb94fd9bf12b643ffa6718f043f6135eeabbb22353c10b0bbe4a"
+      "sha256": "73f488c74456e62f738c0bef5ddcf25b7c26117581f6719d7dae2723ad8ed622"
     },
     "compose.yaml": {
       "sha256": "08d655ecd4af50b5facba246b9eb67666b7111655d60c430bc4b1ebc74903fa8"
     },
     "README.md": {
-      "sha256": "f7986645202eee8023072525923fc0d2fd0fde3f7591b569a5502da59c2334b5"
+      "sha256": "418a7acf67eaa2353767be10bebb4800f5ce9413d90168be1f15b31847f210b6"
     }
   },
   "images": {

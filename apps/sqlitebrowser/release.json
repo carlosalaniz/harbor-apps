@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "sqlitebrowser",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c98a1224e3f26355ff15e24eb3dbe399824a2b27ebda113b858d632f447a4b4e"
+      "sha256": "6ee09ce47c2506b04a10cfd94a3c68aa16ba563455c061790ae03986d397caee"
     },
     "compose.yaml": {
       "sha256": "4983b74b83095e9dac57aafcfa6d247bf94f5cbb44df7ff4802b2e15c0fdda31"
     },
     "README.md": {
-      "sha256": "f148689e884ac2c5013154d012d5c1d61853d962083ae14d2cfd38f03d46c800"
+      "sha256": "827f9dedbe381b2bcf06323635394243ac347fd041021937fe2aa7184220da1f"
     }
   },
   "images": {

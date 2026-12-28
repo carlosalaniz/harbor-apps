@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "picoclaw",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8e29931168569ef403c5919d24f913bd6cad29f5f7ee5bd0a414892334d36533"
+      "sha256": "9d0cddfbe7d61970cebe73a75e419ec9f17ef155fbbc9ce9f094fed86bfba367"
     },
     "compose.yaml": {
       "sha256": "1a83245d252397e90427aa73e2d47a762b8fac280ca129969e8258a50bbe97c0"
     },
     "README.md": {
-      "sha256": "0b72921c2eee95ee4896e440bce56342e29730205fbc56d7395023e6d8775550"
+      "sha256": "25e3ce987e96aaaf2e83ae58ecc032ac6274572b81da57b48ce77eae6c4bea8d"
     }
   },
   "images": {

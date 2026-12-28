@@ -1,4 +1,11 @@
-# n8n with PostgreSQL (Harbor package)
+# n8n
+
+Connects your apps and services so that boring jobs run by themselves, for example: save every email attachment, or send yourself a message when something changes.
+
+**First run.** Open n8n and create the owner account: the first person to open it becomes the owner. Then add a
+workflow and press **Execute** to try it.
+
+## Details for technical users
 
 Workflow automation (`n8nio/n8n`) backed by a private PostgreSQL 16 database. Both services run in
 one Compose project on a private bridge network; only n8n's HTTP port is published, on loopback.
@@ -41,3 +48,7 @@ installation does not send usage telemetry or poll for version notices. Everythi
   Source: https://github.com/n8n-io/n8n (Sustainable Use License).
 - `postgres` tag `16.15` (Docker Official Image), pinned by digest. Image declares `VOLUME /var/lib/postgresql/data`, claimed as `database`.
 - Platform: linux/amd64.
+
+## Pictures
+
+The icon is the app's logo. Which file it was made from was not recorded. The screenshots come from the project's own repository, documentation or website, saved as JPEG. Names and logos belong to their owners.

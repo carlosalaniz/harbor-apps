@@ -334,323 +334,323 @@
       "dir": "metube"
     },
     "morphos": {
-      "revision": "2",
+      "revision": "3",
       "dir": "morphos"
     },
     "mqttx-web": {
-      "revision": "6",
+      "revision": "7",
       "dir": "mqttx-web"
     },
     "mstream": {
-      "revision": "10",
+      "revision": "11",
       "dir": "mstream"
     },
     "myspeed": {
-      "revision": "2",
+      "revision": "3",
       "dir": "myspeed"
     },
     "n8n": {
-      "revision": "8",
+      "revision": "9",
       "dir": "n8n"
     },
     "navidrome": {
-      "revision": "3",
+      "revision": "4",
       "dir": "navidrome"
     },
     "networkingtoolbox": {
-      "revision": "2",
+      "revision": "3",
       "dir": "networkingtoolbox"
     },
     "nextcloud": {
-      "revision": "8",
+      "revision": "9",
       "dir": "nextcloud"
     },
     "nitter": {
-      "revision": "3",
+      "revision": "4",
       "dir": "nitter"
     },
     "nostrudel": {
-      "revision": "2",
+      "revision": "3",
       "dir": "nostrudel"
     },
     "notediscovery": {
-      "revision": "2",
+      "revision": "3",
       "dir": "notediscovery"
     },
     "ntfy": {
-      "revision": "8",
+      "revision": "9",
       "dir": "ntfy"
     },
     "nutstash-wallet": {
-      "revision": "3",
+      "revision": "4",
       "dir": "nutstash-wallet"
     },
     "ollama": {
-      "revision": "16",
+      "revision": "17",
       "dir": "ollama"
     },
     "omnitools": {
-      "revision": "2",
+      "revision": "3",
       "dir": "omnitools"
     },
     "open-webui": {
-      "revision": "9",
+      "revision": "10",
       "dir": "open-webui"
     },
     "open-webui-shared": {
-      "revision": "4",
+      "revision": "5",
       "dir": "open-webui-shared"
     },
     "opencode": {
-      "revision": "2",
+      "revision": "3",
       "dir": "opencode"
     },
     "overseerr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "overseerr"
     },
     "palmr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "palmr"
     },
     "paperless": {
-      "revision": "3",
+      "revision": "4",
       "dir": "paperless"
     },
     "papra": {
-      "revision": "5",
+      "revision": "6",
       "dir": "papra"
     },
     "passky-client": {
-      "revision": "2",
+      "revision": "3",
       "dir": "passky-client"
     },
     "passky-server": {
-      "revision": "3",
+      "revision": "4",
       "dir": "passky-server"
     },
     "pastefy": {
-      "revision": "6",
+      "revision": "7",
       "dir": "pastefy"
     },
     "pearcircle-seeder": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pearcircle-seeder"
     },
     "perplexica": {
-      "revision": "3",
+      "revision": "4",
       "dir": "perplexica"
     },
     "picoclaw": {
-      "revision": "2",
+      "revision": "3",
       "dir": "picoclaw"
     },
     "pinchflat": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pinchflat"
     },
     "pingvin-share": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pingvin-share"
     },
     "plane": {
-      "revision": "7",
+      "revision": "8",
       "dir": "plane"
     },
     "pyload-ng": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pyload-ng"
     },
     "qbittorrent": {
-      "revision": "4",
+      "revision": "5",
       "dir": "qbittorrent"
     },
     "remmina": {
-      "revision": "3",
+      "revision": "4",
       "dir": "remmina"
     },
     "romm": {
-      "revision": "3",
+      "revision": "4",
       "dir": "romm"
     },
     "rotki": {
-      "revision": "4",
+      "revision": "5",
       "dir": "rotki"
     },
     "satoshi-dashboard": {
-      "revision": "2",
+      "revision": "3",
       "dir": "satoshi-dashboard"
     },
     "seedtool": {
-      "revision": "2",
+      "revision": "3",
       "dir": "seedtool"
     },
     "shopstr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "shopstr"
     },
     "skybro": {
-      "revision": "2",
+      "revision": "3",
       "dir": "skybro"
     },
     "slink": {
-      "revision": "10",
+      "revision": "11",
       "dir": "slink"
     },
     "snapdrop": {
-      "revision": "3",
+      "revision": "4",
       "dir": "snapdrop"
     },
     "snort": {
-      "revision": "3",
+      "revision": "4",
       "dir": "snort"
     },
     "spacebot": {
-      "revision": "2",
+      "revision": "3",
       "dir": "spacebot"
     },
     "sqlitebrowser": {
-      "revision": "2",
+      "revision": "3",
       "dir": "sqlitebrowser"
     },
     "stash": {
-      "revision": "3",
+      "revision": "4",
       "dir": "stash"
     },
     "stirling-pdf": {
-      "revision": "12",
+      "revision": "13",
       "dir": "stirling-pdf"
     },
     "strix": {
-      "revision": "2",
+      "revision": "3",
       "dir": "strix"
     },
     "super-productivity": {
-      "revision": "2",
+      "revision": "3",
       "dir": "super-productivity"
     },
     "sure": {
-      "revision": "7",
+      "revision": "8",
       "dir": "sure"
     },
     "swingmusic": {
-      "revision": "3",
+      "revision": "4",
       "dir": "swingmusic"
     },
     "syncthing": {
-      "revision": "3",
+      "revision": "4",
       "dir": "syncthing"
     },
     "tautulli": {
-      "revision": "4",
+      "revision": "5",
       "dir": "tautulli"
     },
     "telegrapho": {
-      "revision": "2",
+      "revision": "3",
       "dir": "telegrapho"
     },
     "termix": {
-      "revision": "2",
+      "revision": "3",
       "dir": "termix"
     },
     "thinkdashboard": {
-      "revision": "2",
+      "revision": "3",
       "dir": "thinkdashboard"
     },
     "threema": {
-      "revision": "2",
+      "revision": "3",
       "dir": "threema"
     },
     "torbrowser": {
-      "revision": "2",
+      "revision": "3",
       "dir": "torbrowser"
     },
     "transmute": {
-      "revision": "6",
+      "revision": "7",
       "dir": "transmute"
     },
     "trilium": {
-      "revision": "2",
+      "revision": "3",
       "dir": "trilium"
     },
     "trip": {
-      "revision": "2",
+      "revision": "3",
       "dir": "trip"
     },
     "uptime-kuma": {
-      "revision": "9",
+      "revision": "10",
       "dir": "uptime-kuma"
     },
     "valorgrid": {
-      "revision": "3",
+      "revision": "4",
       "dir": "valorgrid"
     },
     "vaultwarden": {
-      "revision": "4",
+      "revision": "5",
       "dir": "vaultwarden"
     },
     "vert": {
-      "revision": "2",
+      "revision": "3",
       "dir": "vert"
     },
     "waha": {
-      "revision": "4",
+      "revision": "5",
       "dir": "waha"
     },
     "waha-team": {
-      "revision": "50",
+      "revision": "51",
       "dir": "waha-team"
     },
     "wallos": {
-      "revision": "12",
+      "revision": "13",
       "dir": "wallos"
     },
     "wavelog": {
-      "revision": "7",
+      "revision": "8",
       "dir": "wavelog"
     },
     "webcheck": {
-      "revision": "18",
+      "revision": "19",
       "dir": "webcheck"
     },
     "whoogle-search": {
-      "revision": "2",
+      "revision": "3",
       "dir": "whoogle-search"
     },
     "wikijs": {
-      "revision": "4",
+      "revision": "5",
       "dir": "wikijs"
     },
     "wingfit": {
-      "revision": "2",
+      "revision": "3",
       "dir": "wingfit"
     },
     "wireguard": {
-      "revision": "4",
+      "revision": "5",
       "dir": "wireguard"
     },
     "wizarr": {
-      "revision": "6",
+      "revision": "7",
       "dir": "wizarr"
     },
     "wordpress": {
-      "revision": "8",
+      "revision": "9",
       "dir": "wordpress"
     },
     "yamtrack": {
-      "revision": "6",
+      "revision": "7",
       "dir": "yamtrack"
     },
     "yuvomi": {
-      "revision": "16",
+      "revision": "17",
       "dir": "yuvomi"
     },
     "zen": {
-      "revision": "2",
+      "revision": "3",
       "dir": "zen"
     },
     "zeronote": {
-      "revision": "2",
+      "revision": "3",
       "dir": "zeronote"
     }
   }

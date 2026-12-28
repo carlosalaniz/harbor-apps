@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "nostrudel",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "5c8a08bbd8927c50a867f3d5ee3c748bd48e52b4d4749f4e703befa333c6c8a7"
+      "sha256": "6ea9b2adc1fcf879608aa0210f55b52a3b4035f5877922d279b4cb5528cb6f6c"
     },
     "compose.yaml": {
       "sha256": "2493788bc462d13dd0bee175a3d5aa41e91a8a73a335fc3e3b6bbbfd1b437619"
     },
     "README.md": {
-      "sha256": "e06fdcf54e497f87e3a36941abaf8c692ea384a79bf4aac06f83b2b34485bbcd"
+      "sha256": "515986448ba3786d208193c3a567b994bf7c727f82618e4cb1d9859017bb80ce"
     }
   },
   "images": {

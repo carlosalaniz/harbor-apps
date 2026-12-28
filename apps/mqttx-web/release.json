@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "mqttx-web",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "4fbb8120feab66a1385c113892d53e4c3ab44357f788fb5a321cbaacaccf2e0f"
+      "sha256": "d16323d2d6fa0909e1f9faf3cc0f47abaf1026d35fd8e044705b0fcc546a5fb6"
     },
     "compose.yaml": {
       "sha256": "73f8c434def82a812d4274ef375d34e92fa0c533a176036a7438a76aa69e16a2"
     },
     "README.md": {
-      "sha256": "941719c6864f53c14aaa4897e13cb9f9ef109474d3fb9a0dc101c49296e10496"
+      "sha256": "5376f83ce2357ed19db291d47aa0f7527df5bdd39db750b0962fe964d39441a0"
     }
   },
   "images": {

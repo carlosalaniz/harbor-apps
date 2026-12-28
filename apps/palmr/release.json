@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "palmr",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c90c65cf8bf52c2389e91d026e8971cd3b0c630b6e79e0bb725092afaf130445"
+      "sha256": "a6000e44765fd9c78a5e493d8b4bc51dc660aff74d3c0e2d0f7ebf0a4bb28a4a"
     },
     "compose.yaml": {
       "sha256": "e5a480d20160b57b6d7c51724d4840cf2c3de3002bb928251a7c6120a8303afc"
     },
     "README.md": {
-      "sha256": "5a4397e91a62e18005836751a3c646183246741fa9130ed867e191439b5ded5f"
+      "sha256": "56679c9d476ed556edcee870bef3a52c99477da4ec7eea9a178f5019a92d4c5b"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "pastefy",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e4a56ae219935a88d6c829a36d04d364b95c19143723f3eb54d56261b62dbc6e"
+      "sha256": "a561164bb662da995ec3b60e302d6e786fd97603af13bc801534f34030d6325e"
     },
     "compose.yaml": {
       "sha256": "20fd4a8798b048f7131793e5e34d69ed860b0c4460dd8690d47a2a64b98170c1"
     },
     "README.md": {
-      "sha256": "e04d76fcc6354938af1ed9bf4628f80da5b088009376077064068fe1b384d194"
+      "sha256": "1b1467e66d5a73702ea213cfd63a5fd6f466c5bb0f874b9175c14ed482d7294d"
     }
   },
   "images": {

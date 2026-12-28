@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: slink
   name: Slink
-  description: Self-hosted image hosting and sharing platform with private links, collections, S3/SMB storage, OIDC SSO and ShareX support.
+  description: "Your own place to put pictures online and share them by link, like Imgur. You can group pictures, add a password to a link or let a link expire."
 release:
-  revision: "10"
+  revision: "11"
   version: "1.14.9"
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,9 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Slink and sign up to make your account."
 storage:
   - id: var
     composeVolume: var
@@ -44,7 +47,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: A powerful, privacy-first image sharing platform
+  tagline: "Share pictures from your own machine"
+  keywords: ["image hosting", "imgur alternative", "share photos", "screenshots", "picture link", "sharex"]
+  sizeHint: "About 170 MB to download, plus your pictures"
   category: files
   developer: Andrii Kryvoviaz
   website: https://docs.slinkapp.io/
+  source: https://github.com/andrii-kryvoviaz/slink

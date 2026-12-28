@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "wikijs",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ef54eaefade12032f81b9e370cf436ce1056c029fa2b9a1f7434ed1e9d9c2852"
+      "sha256": "2fdc8f89459648b56609a2400d7427e51f1cc8e8b0d8b5107d270f2e2b444db8"
     },
     "compose.yaml": {
       "sha256": "c882fe34fa9a0e4ae90a748c383eff82b46bf107feaea483db81ac8c2af99ae0"
     },
     "README.md": {
-      "sha256": "841539fe42f61b7ab8fb8c5548a324bfa9a329b747f52f86fe95e78a2228ba15"
+      "sha256": "b29b752cee127a8f07d424d952b78096017720570a8b9984fd302cf4843d1147"
     }
   },
   "images": {

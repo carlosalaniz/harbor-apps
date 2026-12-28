@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: wallos
   name: Wallos
-  description: "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money."
+  description: "Lists all your subscriptions, what they cost and when the next payment is due, so nothing renews without you knowing."
 release:
-  revision: "12"
+  revision: "13"
   version: "5.13.1"
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -31,6 +31,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Wallos and create your account: the first one is the administrator. Choose your main currency, then add your first subscription."
 storage:
   - id: db
     composeVolume: db
@@ -47,7 +52,10 @@ presentation:
     - shot-2.jpg
     - shot-3.jpg
     - shot-4.jpg
-  tagline: Track your recurring subscriptions and expenses
+  tagline: "Know what your subscriptions cost you"
+  keywords: ["subscriptions", "budget", "expenses", "recurring payments", "netflix", "bills", "money", "reminders"]
+  sizeHint: "About 77 MB to download"
   category: finance
   developer: Wallos
   website: https://wallosapp.com
+  source: https://github.com/ellite/Wallos

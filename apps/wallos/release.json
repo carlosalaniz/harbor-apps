@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "wallos",
-    "revision": "12"
+    "revision": "13"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f2207a1f70e867d0c96604d26a878f1ec04594f97a6ef0552884222e4f2660a8"
+      "sha256": "67388802f7979a22fa889a51617f957cacaed97dee2734eab3144229327c16c9"
     },
     "compose.yaml": {
       "sha256": "72ca3047f9fccef1b2d8503cef12a3df26ad10e108be0d489502a258911c8c47"
     },
     "README.md": {
-      "sha256": "2c33e972b683e27ae266c92e2bd297984fd1a50069f79b49c42fba581c852fa3"
+      "sha256": "f4dbe348a13d65b4d4c32e42cac8f60212129db600a11c19e081576ea565935b"
     }
   },
   "images": {

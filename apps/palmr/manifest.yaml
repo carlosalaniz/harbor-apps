@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: palmr
   name: Palmr
-  description: 🌴 Palmr. is an open-source file-sharing platform focused on privacy and security. It enables users to upload, manage, and share files with features like password protection, custom links, and access control without tracking or limitations. Designed for seamless and secure sharin
+  description: "Send big files with a link, like WeTransfer but from your own machine. You can add a password or an end date to a link. The project is archived and never left its beta stage."
 release:
-  revision: "2"
+  revision: "3"
   version: 3.3.2-beta
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Palmr, press Login and create your account: the first one is the administrator. After that, only an administrator can add people."
 storage:
   - id: data
     composeVolume: data
@@ -35,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Open-Source File Transfer
+  tagline: "Send big files with a link"
+  keywords: ["wetransfer alternative", "send files", "file transfer", "share files", "upload link", "big files"]
+  sizeHint: "About 290 MB to download, plus your files"
   category: files
   developer: kyantech
-  website: https://palmr.kyantech.com.br/
+  website: https://github.com/kyantech/Palmr
+  source: https://github.com/kyantech/Palmr

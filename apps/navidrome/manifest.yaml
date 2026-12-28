@@ -5,7 +5,8 @@ metadata:
   name: "Navidrome"
   description: "Modern music server and streamer compatible with Subsonic and Airsonic apps. Point it at your music folder and play anywhere."
 release:
-  revision: "3"
+  revision: "4"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -26,6 +27,8 @@ health:
   deadlineSeconds: 180
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 setup:
   endpoint: web
   instructions: "Open Navidrome and create the admin user. Your music folder is scanned automatically."
@@ -41,6 +44,8 @@ storage:
     external: {hint: "The folder with your music, mounted read-only at /music.", readOnly: true}
 presentation:
   tagline: "Stream your music collection anywhere"
+  keywords: ["music", "mp3", "spotify alternative", "stream music", "flac", "subsonic", "audio player", "albums", "phone app"]
+  recommended: true
   sizeHint: "About 100 MB, plus your music"
   category: media
   icon: icon.png
@@ -50,4 +55,5 @@ presentation:
     - shot-3.jpg
   developer: "Navidrome contributors"
   website: https://www.navidrome.org
+  source: https://github.com/navidrome/navidrome
   releaseNotes: "Navidrome 0.64.2; scans hourly."

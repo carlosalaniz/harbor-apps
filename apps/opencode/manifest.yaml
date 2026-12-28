@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: opencode
   name: OpenCode
-  description: The open source coding agent.
+  description: "An AI helper that writes and changes code for you, in the browser. It needs an account or key from an AI provider. It can also run commands inside its own container."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.19.0
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "Open Settings and connect an AI provider, then press Add project."
 storage:
   - id: opencode
     composeVolume: opencode
@@ -34,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: The open source AI coding agent
+  tagline: "Let AI write and fix code with you"
+  keywords: ["ai coding", "code assistant", "programming", "copilot alternative", "claude code alternative", "developer agent"]
+  sizeHint: "About 74 MB to download, plus your projects"
   category: ai
   developer: Anomaly
   website: https://opencode.ai/
+  source: https://github.com/anomalyco/opencode

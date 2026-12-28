@@ -63,3 +63,7 @@ API key.
 - Anyone with the API key can read and send messages as your number. Keep it out of shared workflows and screenshots.
 
 Upstream: https://waha.devlike.pro
+
+## Pictures
+
+The icon is the same file as `logo.png` in [the project's repository](https://github.com/devlikeapro/waha). Names and logos belong to their owners.

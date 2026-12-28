@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: snort
   name: Snort
-  description: Fast Nostr UI
+  description: "A quick web app for Nostr, a social network with no company behind it. Read and write posts with your own Nostr key."
 release:
-  revision: "3"
+  revision: "4"
   version: "0.5.4"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: Fast Nostr UI
+  tagline: "A quick app for the Nostr network"
+  keywords: ["nostr", "social network", "twitter alternative", "decentralized", "nostr client"]
+  sizeHint: "About 36 MB to download"
   category: other
   developer: Snort
   website: https://snort.social
+  source: https://github.com/v0l/snort

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "nitter",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "5a99ed8dd0de2745150d31560c3ee5c47e7c14e6575e9add05998667ffe956d1"
+      "sha256": "e55cc6e4c5cf93d080c5c76c745c2fb804ed78ca361b10991f335fc3a4e6fd75"
     },
     "compose.yaml": {
       "sha256": "aa83ce8b13c4f8a2e1bf5ec871ff54fb9bbdee1a6cad3d5b4d8f09b35ea50350"
     },
     "README.md": {
-      "sha256": "22202bae6f5cf442537e0d3fb828bf235869c988df3fd45da4a7cdad875594c5"
+      "sha256": "274e7de5503f5985e8ffca4cb036f3e517688553571ea7caf3f23b192c063980"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "valorgrid",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "795024635134dca942aec71ec15deb19822c6ebc310ae4f9e233ba7cdf56734b"
+      "sha256": "ef8f7b4248e0cffd93d9e79a4849c2bbe625d5aae8ed93c84444bf16b2f1a2e8"
     },
     "compose.yaml": {
       "sha256": "dbe3e1f03701fd68980addd4df0b52b1d40bdbe84b7d83b6e84763b9ef98c776"
     },
     "README.md": {
-      "sha256": "6e6a54c942799de8e3508c347a99b129fe6e950203b6b2d3408cd68f29fffe46"
+      "sha256": "1567144334caf38a7db1085b942166ade9081e98da0560e5f1174e1e4d19a011"
     }
   },
   "images": {

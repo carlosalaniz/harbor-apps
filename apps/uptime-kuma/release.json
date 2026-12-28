@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "uptime-kuma",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "00bbc3b68556f7b5506a6d11e53c13d21a398fb1947c6e33b53f656d38ee4c4e"
+      "sha256": "4cbed89fe2fa3051292405932f4aa2ff549ccbca0246bcd94a4aebb1e88e6f40"
     },
     "compose.yaml": {
       "sha256": "0e4842f70c7bd89c11a7d805b1872aea86dbc72d560ed2c238fe59b1d7902adf"
     },
     "README.md": {
-      "sha256": "805276192b82b95ca6be9fe43ca7a686d1eca873d87af3887325f6e8cade3101"
+      "sha256": "79f617556dce74dba29d824ff74ad293f208b1f874bf9ec8f338c3d753680364"
     }
   },
   "images": {

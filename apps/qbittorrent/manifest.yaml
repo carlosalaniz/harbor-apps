@@ -5,10 +5,10 @@ metadata:
   name: "qBittorrent"
   description: "A free, open-source BitTorrent client you run from the browser: add torrent files or magnet links, choose which files to fetch, set speed limits, search and follow RSS feeds. No ads."
 release:
-  revision: "4"
+  revision: "5"
   # ports (0.29.0), presentation.source (0.30.0), and 0.32.0's secure LAN relay: it drops a client's own
   # X-Forwarded-For and sends the real peer, which the hook below trusts for qBittorrent's login ban
-  minHarbor: "0.32.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   # one copy only: the peer port below is a fixed port of the machine
@@ -40,6 +40,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: account
 setup:
   endpoint: web
   instructions: "Sign in as admin with the password Harbor showed when the install finished. Torrents save to /downloads, which is the folder you picked for downloads (or the app's own volume). For more peers, forward UDP 6881 on your router to this machine."
@@ -203,6 +205,7 @@ storage:
     external: {hint: "Recommended: a folder on a large drive, not inside another app's folder, e.g. /mnt/downloads. Its top level becomes owned by uid 1000. Downloads in the app's own volume are copied by every backup.", required: false}
 presentation:
   tagline: "Download torrents from your browser, into a folder you choose"
+  keywords: ["torrent", "downloads", "bittorrent", "magnet", "linux iso", "download client"]
   sizeHint: "About 250 MB, plus your downloads"
   category: media
   icon: icon.svg

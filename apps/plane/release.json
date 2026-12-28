@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "plane",
-    "revision": "7"
+    "revision": "8"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2abd118f2964a9e7aeb999d8312dc0f4cadb94ebfd6bc0d8cdace13871ab7a2b"
+      "sha256": "881b791696484e9d5a2b0de633cd24bfd4d77c976bb50ad37626f1ae667829a6"
     },
     "compose.yaml": {
       "sha256": "c414567c1e041eceb9213855ca5c5698c3adb063b996bb58a7862777da356d7b"
     },
     "README.md": {
-      "sha256": "eda148b000d0c5d3f69de367312a6ce1435542d9c94be6ddbcc7faffb484db5c"
+      "sha256": "3423e5112c729c5e8f0f5dd2d40c3be9b1d473c0eea5cef8a170e676d6292a3c"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "strix",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "107e563bd5b110c16606ec68d9ce884818b5a5199f13eb16820ffa6f4df81bc4"
+      "sha256": "9b882a6a110b4a57b03c9d1ecfbdf7da5eec191f01bb065d0c6001a2fd93a1dd"
     },
     "compose.yaml": {
       "sha256": "7b18af621d05b37a5f8ad1f3a2dd296171cc7324c7786fb1fcbcbe6d84d269c4"
     },
     "README.md": {
-      "sha256": "22a079f981c5fc5a479c1a09227137b021c155a5ecc077c6f4d8b686a7386eb2"
+      "sha256": "7d956a5aa41f91be41be294b2d37b8d80c633f76e96fcd757774b627f9310383"
     }
   },
   "images": {

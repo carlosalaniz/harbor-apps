@@ -13,7 +13,7 @@ WAHA Team sends and receives through WAHA (the WAHA app on this machine, or any 
 WhatsApp linked by itself: when WhatsApp unlinks WAHA, WAHA Team asks WAHA for a pairing code and Android Link types
 it on the phone.
 
-- Source code: https://github.com/carlosalaniz/waha-team
+- Source code: not public
 
 ## What it does
 
@@ -118,4 +118,6 @@ connection page instead of linking. An Android Link behind Harbor's login needs 
   linked devices (WAHA Team logs out its own old device if WhatsApp is full).
 - Push notifications go through the browsers' push services (Google, Mozilla, Apple), end-to-end encrypted.
 
-Upstream: https://github.com/carlosalaniz/waha-team
+## Pictures
+
+The icon was made for this app. Names and logos belong to their owners.

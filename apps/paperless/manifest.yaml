@@ -3,15 +3,15 @@ kind: Application
 metadata:
   id: paperless
   name: Paperless-ngx
-  description: "A community-supported supercharged document management system: scan, index and archive all your documents"
+  description: "Turns your paper into a searchable archive. Scan or upload letters, invoices and receipts: it reads the text in them, so you can find any document by a word inside it."
 provisionedCredentials:
   service: webserver
   passwordEnv: PAPERLESS_ADMIN_PASSWORD
   username: admin
 release:
-  revision: "3"
+  revision: "4"
   version: 3.3.0
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -36,6 +36,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: account
+setup:
+  endpoint: web
+  instructions: "Sign in as admin with the password Harbor showed after the install. Drag a PDF or a photo of a letter into the page, wait until it has been read, then search for a word in it."
 storage:
   - id: redisdata
     composeVolume: redisdata
@@ -82,7 +87,11 @@ presentation:
     - shot-2.jpg
     - shot-3.jpg
     - shot-4.jpg
-  tagline: Transform your physical documents into a searchable online archive
+  tagline: "Find any letter, invoice or receipt in seconds"
+  keywords: ["documents", "scan", "scanner", "invoice", "receipts", "ocr", "paperwork", "archive", "pdf", "letters", "tax"]
+  recommended: true
+  sizeHint: "About 1.9 GB to download, plus your documents"
   category: files
   developer: Paperless-ngx Community
   website: https://docs.paperless-ngx.com/
+  source: https://github.com/paperless-ngx/paperless-ngx

@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: mstream
   name: mStream
-  description: The easiest music streaming server available
+  description: "Plays your own music collection in the browser or in the mStream phone app. Browse by folder, artist or album."
 release:
-  revision: "10"
+  revision: "11"
   version: "6.36.1"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: optional
+setup:
+  endpoint: web
+  instructions: "Open mStream, then Admin Panel in the menu. Add the folder /music (your music is there), and add a user if you want mStream to ask for a login."
 storage:
   - id: data
     composeVolume: data
@@ -41,7 +47,10 @@ storage:
       required: false
 presentation:
   icon: icon.png
-  tagline: A private music server
+  tagline: "Your own music, on every device"
+  keywords: ["music", "mp3", "stream music", "spotify alternative", "audio player", "flac", "subsonic", "phone app"]
+  sizeHint: "About 400 MB to download, plus your music"
   category: media
   developer: Iros Software
   website: https://mstream.io/
+  source: https://github.com/IrosTheBeggar/mStream

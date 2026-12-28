@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "navidrome",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e67391a9bbf6369aa05364832af48dd93ebded48b950c38814d555a0a07afb02"
+      "sha256": "5634cc5507d36d12dd71420c349f823a76ef60197653e58d559cd0cd1cc8aabe"
     },
     "compose.yaml": {
       "sha256": "f53a06e88f0d434240bdbfa6f1ff45adc5ca9ec37f4ee9f802df29fc87364404"
     },
     "README.md": {
-      "sha256": "d223af28264e750869559a2cfde38d07799b631f3d2c1aee2345f158d0f36a01"
+      "sha256": "6ae26bc4c8da69b46e33977e908a9cee00f571b79867319c807f261d71b0e405"
     }
   },
   "images": {

@@ -3,14 +3,15 @@ kind: Application
 metadata:
   id: passky-server
   name: Passky Server
-  description: "Server for Passky (password manager). Not patched against PHP2Shell yet: keep it off public addresses."
+  description: "Server for the Passky password manager. It has a known security hole that is not fixed: never give it a public address. Vaultwarden is the better choice for a new start."
 provisionedCredentials:
   service: server
   passwordEnv: ADMIN_PASSWORD
   username: admin
 release:
-  revision: "3"
+  revision: "4"
   version: 8.1.8-patch.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -31,6 +32,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  keepPrivate: true
+setup:
+  endpoint: web
+  instructions: "Harbor shows the admin password once after the install. In a Passky app or the Passky Client app, enter this server's address and create your account."
 storage:
   - id: passky
     composeVolume: passky
@@ -38,7 +44,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Simple, modern, lightweight, open source and secure password manager
+  tagline: "Stores passwords for the Passky apps"
+  keywords: ["passky"]
+  sizeHint: "About 130 MB to download"
   category: files
   developer: Rabbit Company LLC
   website: https://passky.org
+  source: https://github.com/Rabbit-Company/Passky-Server

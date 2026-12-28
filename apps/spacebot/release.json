@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "spacebot",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e9b8176f19a66ce02fc9df25888882c25e941ad9d33a444590078890007c5000"
+      "sha256": "5833f6b8259477303a226855c9927d110ef5110efa1bd90d6750c2a8fec419b3"
     },
     "compose.yaml": {
       "sha256": "24c8e5ead476f4787692adb363bf2bdb4e43121af1d10573b0f6476d465dd3d4"
     },
     "README.md": {
-      "sha256": "2ea6da0911d56a88853070ad5f79594d079a583e2391d576c2aecb51e547b978"
+      "sha256": "f5c2bc977fbd61f1d8c3d53c7e696abea694976eddc1624e07811c30226e7707"
     }
   },
   "images": {

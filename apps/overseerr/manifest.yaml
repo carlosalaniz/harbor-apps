@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: overseerr
   name: Overseerr
-  description: Request management and media discovery tool for the Plex ecosystem
+  description: "Friends and family ask for films and series here, and you approve them. Works with a Plex server, Radarr and Sonarr. No longer updated: the project continues as Seerr."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.35.0
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "You need a Plex server. Open Overseerr and sign in with your Plex account: the first person to do it becomes the administrator. Then connect your Plex server, and Radarr or Sonarr if you use them."
 storage:
   - id: config
     composeVolume: config
@@ -34,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Beautiful media discovery
+  tagline: "Film and series requests for your Plex"
+  keywords: ["plex", "requests", "movies", "series", "radarr", "sonarr", "seerr", "jellyseerr"]
+  sizeHint: "About 180 MB to download"
   category: media
   developer: Ryan Cohen
-  website: https://overseerr.dev/
+  website: https://seerr.dev/
+  source: https://github.com/sct/overseerr

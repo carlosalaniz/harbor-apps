@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "networkingtoolbox",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "170d1c6681127daf0f15003e8833f979d08f5240242d478ff9710497f8de0e10"
+      "sha256": "e0cf55733a1400c9e7ad1500953c18cd9e6f8646b3dcf3a41e2b1f5ed4ee8c04"
     },
     "compose.yaml": {
       "sha256": "e1abe7d9a54a8ac5db6c137d41dcf202470122736f7227fb60187f837b7441b5"
     },
     "README.md": {
-      "sha256": "f034c8708f192c70bf2b123c58131bc8bfe7fa59f5348ae4591fd34b3b4a21cb"
+      "sha256": "c0f21c9d2a7b8da78e6e3fe9869a445e4f7f2960dd2abe73b21a78f94e00ec96"
     }
   },
   "images": {

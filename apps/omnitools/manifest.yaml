@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: omnitools
   name: OmniTools
-  description: Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!
+  description: "A box of small everyday tools: resize pictures, trim videos, split and merge PDFs, tidy lists, convert dates and more. Your files stay on your own device."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.6.0
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: An all-in-one collection of powerful web-based tools for everyday tasks
+  tagline: "Everyday tools for pictures, PDFs and text"
+  keywords: ["pdf", "merge pdf", "split pdf", "resize image", "video trimmer", "text tools", "converter", "calculator"]
+  sizeHint: "About 31 MB to download"
   category: files
   developer: Ibrahima Gaye Coulibaly
   website: https://omnitools.app/
+  source: https://github.com/iib0011/omni-tools

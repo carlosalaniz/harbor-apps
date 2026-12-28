@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: wavelog
   name: Wavelog
-  description: Webbased Amateur Radio Logging Software - Log your contacts from everywhere!
+  description: "A logbook for radio amateurs. Write down your contacts from any browser and see them on a map. You need a call sign to make sense of it."
 release:
-  revision: "7"
+  revision: "8"
   version: "3.2.7"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +29,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Follow the installer. On the database page enter host wavelog-db, and wavelog as database name, user and password. Create your account in the First User step, then sign in."
 storage:
   - id: config
     composeVolume: config
@@ -47,7 +53,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Amateur radio logging software
+  tagline: "The logbook for your ham radio contacts"
+  keywords: ["ham radio", "amateur radio", "qso", "logbook", "call sign", "cloudlog", "adif"]
+  sizeHint: "About 380 MB to download"
   category: other
   developer: DF2ET, DJ7NT, HB9HIL, LA8AJA
   website: https://www.wavelog.org
+  source: https://github.com/wavelog/wavelog

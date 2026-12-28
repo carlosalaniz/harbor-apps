@@ -5,9 +5,9 @@ metadata:
   name: "Open WebUI"
   description: "Private ChatGPT-style assistant with a bundled Ollama model server. Chat with local models on this machine or connect your own API keys."
 release:
-  revision: "9"
+  revision: "10"
   # gpu permission for the bundled Ollama (decision 179)
-  minHarbor: "0.34.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -32,6 +32,8 @@ health:
   deadlineSeconds: 420
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 setup:
   endpoint: web
   instructions: "Create the first account (it becomes the admin). Then pull a model under Settings, Models (for example llama3.2:1b) or add an API key under Connections."
@@ -67,6 +69,8 @@ configuration:
   - {service: web, environment: WEBUI_URL, endpoint: web, format: origin}
 presentation:
   tagline: "Your private AI assistant, with local models"
+  keywords: ["ai", "chatgpt", "chatgpt alternative", "llm", "chatbot", "local ai", "llama", "gpt", "ask ai"]
+  recommended: true
   sizeHint: "About 6 GB, plus each model you download (1 to 40 GB)"
   category: ai
   icon: icon.png
@@ -75,4 +79,5 @@ presentation:
     - shot-2.jpg
   developer: "Open WebUI contributors"
   website: https://openwebui.com
+  source: https://github.com/open-webui/open-webui
   releaseNotes: "Open WebUI v0.14.3 with Ollama 0.34.4, which now uses the graphics card when Harbor finds one (NVIDIA needs its container toolkit; otherwise it runs on the CPU as before). Telemetry off. Optional link to ComfyUI to make images in chats. To share one Ollama between several AI apps, see Open WebUI for Ollama."
