@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "open-webui",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "178aed04d5b81bc7fcce123b464a474c176f41e9eebe6607c800b83e0e2a84ae"
+      "sha256": "97c72bd7b898bca1be448f55119577de3c503b358e1b2fa55779cd77111f29ae"
     },
     "compose.yaml": {
       "sha256": "5db8932390a34a22b2d6d883052bb141545c14f960bac035192bc100cbd66bde"
     },
     "README.md": {
-      "sha256": "7ec6286d321ca5b6e7ac837e246e3f97d7e356634ec8c1c6d15692ab1a47f8e2"
+      "sha256": "040c0678d575df8595a5d277fd4f4732fe9de655cbef7ef68b449a1fa117ad3c"
     }
   },
   "images": {

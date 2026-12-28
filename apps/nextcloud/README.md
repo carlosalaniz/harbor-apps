@@ -33,3 +33,7 @@ Files, calendar, contacts and office documents on your own machine. Sync clients
 - The `db` volume is the PostgreSQL data directory; the `data` claim holds user files and can live on a folder you choose.
 
 Upstream: https://nextcloud.com
+
+## Pictures
+
+The icon is the one from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). The screenshots come from the project's own repository, documentation or website, saved as JPEG. Names and logos belong to their owners.

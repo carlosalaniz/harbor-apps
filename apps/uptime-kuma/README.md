@@ -13,11 +13,16 @@ Self-hosted monitoring: watch websites, ports and services and get notified when
 
 ## First run
 
-1. Open the app and create the admin account.
-2. Add monitors and notification channels.
+1. Open the app. It first asks where to keep its data: SQLite is the simple choice.
+2. Create the admin account.
+3. Add monitors and notification channels.
 
 ## Notes
 
 - Monitors run from this machine; ping-type monitors need ICMP, which works in the container.
 
 Upstream: https://uptime.kuma.pet
+
+## Pictures
+
+The icon is the one from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). The screenshots come from the project's own repository, documentation or website, saved as JPEG. Names and logos belong to their owners.

@@ -5,9 +5,9 @@ metadata:
   name: Plane
   description: Open-source project management for tasks, sprints, docs and triage, an alternative to Jira, Linear and Asana.
 release:
-  revision: "7"
+  revision: "8"
   version: "1.4.3"
-  minHarbor: "0.30.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -40,6 +40,8 @@ health:
   deadlineSeconds: 600
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 storage:
   - id: pgdata
     composeVolume: pgdata
@@ -122,6 +124,7 @@ setup:
   instructions: Open Plane at its main address and choose Get started to set up the instance in God mode (/god-mode/), where you create the instance administrator. Then sign in and create your first workspace. Email (SMTP) is set up in God mode too.
 presentation:
   tagline: Projects, sprints and docs for teams
+  keywords: ["project management", "jira alternative", "tasks", "kanban", "issues", "sprint", "linear alternative", "asana alternative", "roadmap"]
   category: productivity
   icon: icon.svg
   gallery: [shot-1.jpg, shot-2.jpg]

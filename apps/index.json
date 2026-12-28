@@ -350,11 +350,11 @@
       "dir": "myspeed"
     },
     "n8n": {
-      "revision": "8",
+      "revision": "9",
       "dir": "n8n"
     },
     "navidrome": {
-      "revision": "3",
+      "revision": "4",
       "dir": "navidrome"
     },
     "networkingtoolbox": {
@@ -362,7 +362,7 @@
       "dir": "networkingtoolbox"
     },
     "nextcloud": {
-      "revision": "8",
+      "revision": "9",
       "dir": "nextcloud"
     },
     "nitter": {
@@ -378,7 +378,7 @@
       "dir": "notediscovery"
     },
     "ntfy": {
-      "revision": "8",
+      "revision": "9",
       "dir": "ntfy"
     },
     "nutstash-wallet": {
@@ -386,7 +386,7 @@
       "dir": "nutstash-wallet"
     },
     "ollama": {
-      "revision": "16",
+      "revision": "17",
       "dir": "ollama"
     },
     "omnitools": {
@@ -394,11 +394,11 @@
       "dir": "omnitools"
     },
     "open-webui": {
-      "revision": "9",
+      "revision": "10",
       "dir": "open-webui"
     },
     "open-webui-shared": {
-      "revision": "4",
+      "revision": "5",
       "dir": "open-webui-shared"
     },
     "opencode": {
@@ -454,7 +454,7 @@
       "dir": "pingvin-share"
     },
     "plane": {
-      "revision": "7",
+      "revision": "8",
       "dir": "plane"
     },
     "pyload-ng": {
@@ -462,7 +462,7 @@
       "dir": "pyload-ng"
     },
     "qbittorrent": {
-      "revision": "4",
+      "revision": "5",
       "dir": "qbittorrent"
     },
     "remmina": {
@@ -470,7 +470,7 @@
       "dir": "remmina"
     },
     "romm": {
-      "revision": "3",
+      "revision": "4",
       "dir": "romm"
     },
     "rotki": {
@@ -530,7 +530,7 @@
       "dir": "super-productivity"
     },
     "sure": {
-      "revision": "7",
+      "revision": "8",
       "dir": "sure"
     },
     "swingmusic": {
@@ -538,7 +538,7 @@
       "dir": "swingmusic"
     },
     "syncthing": {
-      "revision": "3",
+      "revision": "4",
       "dir": "syncthing"
     },
     "tautulli": {
@@ -570,7 +570,7 @@
       "dir": "transmute"
     },
     "trilium": {
-      "revision": "2",
+      "revision": "3",
       "dir": "trilium"
     },
     "trip": {
@@ -578,7 +578,7 @@
       "dir": "trip"
     },
     "uptime-kuma": {
-      "revision": "9",
+      "revision": "10",
       "dir": "uptime-kuma"
     },
     "valorgrid": {
@@ -594,11 +594,11 @@
       "dir": "vert"
     },
     "waha": {
-      "revision": "4",
+      "revision": "5",
       "dir": "waha"
     },
     "waha-team": {
-      "revision": "50",
+      "revision": "51",
       "dir": "waha-team"
     },
     "wallos": {
@@ -626,7 +626,7 @@
       "dir": "wingfit"
     },
     "wireguard": {
-      "revision": "4",
+      "revision": "5",
       "dir": "wireguard"
     },
     "wizarr": {

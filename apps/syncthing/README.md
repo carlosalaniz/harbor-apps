@@ -72,3 +72,7 @@ never online at the same time.
   receive buffer it asks for, which can slow large transfers. Raise it once on the host with
   `sudo sysctl -w net.core.rmem_max=7500000 net.core.wmem_max=7500000`, and keep it across reboots with a
   file in `/etc/sysctl.d/`. See https://github.com/quic-go/quic-go/wiki/UDP-Buffer-Sizes.
+
+## Pictures
+
+The icon is the app's logo. Which file it was made from was not recorded. Names and logos belong to their owners.

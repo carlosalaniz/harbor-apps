@@ -33,3 +33,7 @@ kept across restarts), RabbitMQ (background tasks) and MinIO (uploaded files). H
 key. Plane's one-shot migrator runs as the first step of the API instead of as a service of its own.
 
 Uploads are limited to 5 MB per file (Plane's default).
+
+## Pictures
+
+The icon is the app's logo. Which file it was made from was not recorded. Where the screenshots came from was not recorded. Names and logos belong to their owners.

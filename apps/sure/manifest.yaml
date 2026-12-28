@@ -5,9 +5,9 @@ metadata:
   name: "Sure"
   description: "Your whole financial life in one private place: bank and investment accounts, transactions, budgets and net worth. The community-maintained successor of Maybe Finance."
 release:
-  revision: "7"
+  revision: "8"
   # presentation.source is accepted from Harbor 0.30.0 on
-  minHarbor: "0.30.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -33,6 +33,8 @@ health:
   deadlineSeconds: 600
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
 setup:
   endpoint: web
   instructions: "Open Sure and press Create your account (email and password): the first account is the administrator. Then close sign-ups under Settings, Self-Hosting, Onboarding (Closed or Invite-only), so nobody else who reaches the page can create an account."
@@ -74,6 +76,7 @@ configuration:
   - {service: web, environment: WEBAUTHN_ALLOWED_ORIGINS, endpoint: web, format: origin}
 presentation:
   tagline: "Personal finance and net worth, privately"
+  keywords: ["money", "budget", "bank", "net worth", "investments", "mint alternative", "ynab alternative", "maybe finance", "expenses"]
   sizeHint: "About 2.5 GB"
   category: finance
   icon: icon.png

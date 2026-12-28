@@ -5,10 +5,10 @@ metadata:
   name: "WAHA Team"
   description: "WhatsApp and Signal numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
 release:
-  revision: "50"
+  revision: "51"
   version: 0.19.4
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
-  minHarbor: "0.43.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -34,6 +34,8 @@ health:
   deadlineSeconds: 120
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: account
 setup:
   endpoint: web
   instructions: "Sign in as admin with the password shown after install. Open WhatsApp connection (the phone icon): with the WAHA app linked and its API key given at install, it lists WAHA's sessions: use one, or create one. Pick the Android Link phone that has WhatsApp, type the account's number and press Link with the phone now (or link by hand with the QR code): once linked, WAHA Team links it again by itself whenever WhatsApp unlinks it. Add your team under People."
@@ -124,10 +126,9 @@ settings:
       - {service: app, environment: HISTORY_DEPTH}
 presentation:
   tagline: "One WhatsApp number, your whole team"
+  keywords: ["whatsapp", "shared inbox", "customer service", "team chat", "signal", "support", "whatsapp business"]
   sizeHint: "About 900 MB with the bundled Signal bridge, plus copies of media files"
   category: productivity
   icon: icon.png
   developer: "Carlos Alaniz"
-  website: https://github.com/carlosalaniz/waha-team
-  source: https://github.com/carlosalaniz/waha-team
   releaseNotes: "0.19.4: the number switcher shows each number's unread chats beside it, not a total that looked like this number's. 0.19.3: the AI summary moves to the AI menu by the message box; the number switcher fits a narrow menu. 0.19.2: an edited message keeps its original text (click \"edited\"); relinking a number never removes messages. 0.19.1: Signal numbers: add a number on Signal, link it by QR, and the team answers it like a WhatsApp one (texts, files, voice notes, groups, reactions, edits); replying accepts a message request; the Signal bridge comes bundled. 0.18.0: Sales Agent v3 has a Routing tab: pick the playbook for new chats by business hours, and for leads by the Leads list they came from. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."

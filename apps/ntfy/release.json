@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "ntfy",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "af3a6703337e801f6f08df83d4132afa30a7cc05bcb88a72b6211cad8c5f8ba0"
+      "sha256": "27198b7df6cbfede46ccb7b92fda2778a6098fdc4ef412b0c13cae841266544e"
     },
     "compose.yaml": {
       "sha256": "23c15386c839cd67817a40b651e3050bf28ee1bad25b225b34983f137a8790a0"
     },
     "README.md": {
-      "sha256": "442349f47ee30c83fd0799c741b55c29a3e4095cd09b9ec15934c8cdc75dc7fc"
+      "sha256": "442c99177994ebe65e24bdc3b43dcda3d0150c5433aa25af8de1a15da884695c"
     }
   },
   "images": {

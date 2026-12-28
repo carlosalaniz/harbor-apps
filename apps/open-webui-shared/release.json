@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "open-webui-shared",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "3c6b71e8b1b682d69bdb5765538057456fcbd73de0b80ba6305e6d715660a3fc"
+      "sha256": "e4f3129932bc6455d8425f0ea56fa093b92029ecd32fbbacefa92396bb2d9d25"
     },
     "compose.yaml": {
       "sha256": "53d4e5ec86afb1529e6406970c8bae903104eb67ab1133f009cd39eaf6f2f0aa"
     },
     "README.md": {
-      "sha256": "846c6bf4a368f6050b6146c9c6e4e7216f59f97d7ecca154b61b0819b0fa1021"
+      "sha256": "e39b7df90cb644626d7709cd80769697f3e564ce4eb4cb99628084cc52b81cc8"
     }
   },
   "images": {

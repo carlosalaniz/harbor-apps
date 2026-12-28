@@ -35,3 +35,7 @@ Your whole financial life in one private place: bank and investment accounts, tr
 - Website: https://sure.am
 - Source code: https://github.com/we-promise/sure (AGPL-3.0)
 - Self-hosting guide: https://github.com/we-promise/sure/blob/main/docs/hosting/docker.md
+
+## Pictures
+
+The icon is the same file as `public/android-chrome-512x512.png` in [the project's repository](https://github.com/we-promise/sure). Names and logos belong to their owners.
