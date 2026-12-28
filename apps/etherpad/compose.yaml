@@ -1,6 +1,6 @@
 services:
   app:
-    image: etherpad/etherpad@sha256:6120af0f1a8882c0927681eb9d54be257664b86a92a3b9bf0dd7ef5dbfecbffd # tag: 3.3.31
+    image: etherpad/etherpad@sha256:0651f5a6b283430062cb211023693afa339fbb84ba7309032c0df1d7f0dae125 # tag: 3.4.0
     environment:
       NODE_ENV: production
       CI: "true"
