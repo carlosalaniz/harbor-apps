@@ -163,3 +163,12 @@ that does not validate, and keeps the one it has.
 What goes into a release rests on this repository's reviewed commits and on published Harbor releases (the
 latest one, plus the ones apps declare), each checked out at its tag commit on Harbor's `main` and installed
 from its lockfile with the toolchain it names.
+
+## Licence
+
+The packages and scripts in this repository are under the [AGPL-3.0-or-later](LICENSE). A pull request goes in under the
+same licence.
+
+That covers what is written here, not the apps: each app and its images keep the licence of their own project. Names,
+logos and screenshots belong to their owners and are only used to show which app a package installs; the README of each
+package says where its pictures come from.
