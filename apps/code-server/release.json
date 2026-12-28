@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "code-server",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f09bfdde0535f22e59d9ae90ce6fb56284b3ed3eb571b6ab1daeab1e78c93e3c"
+      "sha256": "c45398cead292e264bd2674c0ef4a3b43e46e1105b66544f6a3c4e6cf481ae91"
     },
     "compose.yaml": {
       "sha256": "1d456666a626b526e9cb50c4adecb57afbdfcaaa06845dd5fcba3d534ed58d1e"
     },
     "README.md": {
-      "sha256": "460d8670de80a30efeed7fe2c9daaf5a9e548fc9d79dcb0366d54a4688d4fb50"
+      "sha256": "5017c5c73e1e801d11b0ef6f5d24d4a2ee007d9bc9f0dad8ec3138e371cbbf5d"
     }
   },
   "images": {

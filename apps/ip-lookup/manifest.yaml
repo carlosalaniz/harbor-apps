@@ -5,10 +5,13 @@ metadata:
   name: "IP Lookup"
   description: "Ask online services about an address that tried to reach your public apps: who runs it, where it is, and whether others reported it for abuse. Adds Ask online to Settings → Allowed addresses. It only goes online through your VPN."
 release:
-  revision: "1"
+  revision: "2"
   version: "0.1.0"
-  # network.requireVpn and provides.ipLookup (decisions 208–209)
-  minHarbor: "0.48.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: false
@@ -71,8 +74,9 @@ presentation:
   tagline: "Who is behind an address, through your VPN"
   sizeHint: "About 60 MB, no data kept"
   category: security
+  keywords: [ip address, whois, location, abuse, security, vpn]
   icon: icon.svg
   developer: "Harbor"
   website: https://github.com/carlosalaniz/harbor/tree/main/images/ip-lookup
   source: https://github.com/carlosalaniz/harbor/tree/main/images/ip-lookup
-  releaseNotes: "First release: ipinfo and AbuseIPDB, answers combined and kept for 24 hours. Needs Harbor 0.48.0 and a VPN in Settings → VPN."
+  releaseNotes: "First release: ipinfo and AbuseIPDB, answers combined and kept for 24 hours. Needs a VPN in Settings → VPN."

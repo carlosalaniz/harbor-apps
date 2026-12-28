@@ -32,3 +32,7 @@ Opening the app shows which services are on and a box to look an address up by h
 machine only (`GET /v1/lookup?ip=…`), never through the internet.
 
 Source: [carlosalaniz/harbor `images/ip-lookup`](https://github.com/carlosalaniz/harbor/tree/main/images/ip-lookup).
+
+## Pictures
+
+- The icon was drawn for Harbor. It belongs to no other project.

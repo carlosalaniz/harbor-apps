@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "android-link",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "322f07e5b8713c76b246b3a74b1b08efd18017d2efc7e081c1232d4a2a473d2a"
+      "sha256": "a3bf3478255bbe7479401bd67a9153ab3584125b6e42d4f6624fa1d9656a7b33"
     },
     "compose.yaml": {
       "sha256": "d85431bce3364ac3d75551ba0f5374121010c1dcae6a65ecaf26a5a9ea7cee33"
     },
     "README.md": {
-      "sha256": "9368dfa7319f41c1a99d44002f918f3c5d2856a864ec399f11f2b96d21aafa06"
+      "sha256": "8896e6dca6d9adbf16d0a1fa84f82bc3e22ec53293c503dc56e5256c64656fa2"
     }
   },
   "images": {

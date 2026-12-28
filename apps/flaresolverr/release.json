@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "flaresolverr",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0e91805b2d1369d3383b92db980ff6322fbddd999d6aaf59c4e9ffea11f9d73f"
+      "sha256": "2b991ba517ee90a5cadde913cf279e3d6cce12c26a394a8f83c5035b94839ad8"
     },
     "compose.yaml": {
       "sha256": "04485a5e81c53ed880aac80c20ae240a81830a147290ea69dd75050b33ce2a12"
     },
     "README.md": {
-      "sha256": "653225e2ac02714b26c273e360f97c7c01f4734c87c1dcc60a2bbd19823474fc"
+      "sha256": "67b803d05d64c31453d8f781dacc10767f6ac5ff365bf9c569fe2b78ffdeaa23"
     }
   },
   "images": {

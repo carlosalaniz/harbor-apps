@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "ip-lookup",
-    "revision": "1"
+    "revision": "2"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c092303ca777b3d630b843dc2542b4d95183be31169ae28ebaddd40d57a97bda"
+      "sha256": "3e6c194a1d7c50429955aef2bade39bd1675ee023119faa4f919e754752e9491"
     },
     "compose.yaml": {
       "sha256": "fdc8f24d536cc4df7b6aa3a94ddce96b588105328fc39a7f85327b246cc46907"
     },
     "README.md": {
-      "sha256": "deef9d4c48e80214c84f25a7e0a166b42bf879270ce80da70b1d73b89e6b4975"
+      "sha256": "2687855f152cf03b1d55b38ab5e618ef7b41b743dc93aa9f2efbf8620a39f180"
     }
   },
   "images": {

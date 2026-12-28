@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "influxdb2",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2a90a055d7268d8a59cc2f811f1612bb98e7dec545afc5a1c393d0e0731fb68f"
+      "sha256": "e54f960515332704e31e25806d8207c4163673095930e4aed55fc899438aae45"
     },
     "compose.yaml": {
       "sha256": "f531b8f7773c557126bad7552fa40742d262fdd7edcbd833987a51d12cc1900b"
     },
     "README.md": {
-      "sha256": "3fc774f197fe9a241a55e69cdffbf2637247f1cb85aa81756437bfb414dce688"
+      "sha256": "140e67d983ae7ad5d8258e39662f776b8bd748ea59fd644988871b371d9e6fae"
     }
   },
   "images": {

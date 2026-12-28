@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "gitea",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "3cd1eaa10b7c4d4034aa4e75f45b0ac5db4247602e3b15e82c5161b917306784"
+      "sha256": "e9cf66aa65479541ffb0a3ae3f1747fc5cb26734e1fd5e43653160df54595305"
     },
     "compose.yaml": {
       "sha256": "2b1d26699d89fd0b5f3a706509fbe3e46829208a84f1b6ee2813655e600636b5"
     },
     "README.md": {
-      "sha256": "979c165eabaeb9273e24681df1eca911570d14292148fe38b0f1a66d3b750cdd"
+      "sha256": "0ac2fe4b9324fc65eac77ec50f2880a5bca8f8e86e329edb760cba9be184fa4b"
     }
   },
   "images": {

@@ -5,10 +5,13 @@ metadata:
   name: Android Link
   description: "Your Android phones in the browser: find one on this machine's network and pair it with its code, then see and use its screen with a real keyboard and mouse, open a shell, and run automations like linking WhatsApp to a computer. Nothing to install on the phone."
 release:
-  revision: "4"
+  revision: "5"
   version: 0.3.0
-  # 0.41.1 is the first gate that serves an app whose health path answers before any account (decision 194)
-  minHarbor: "0.41.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: false
@@ -59,8 +62,7 @@ presentation:
   tagline: "Your phones in the browser"
   sizeHint: "About 900 MB (a 200 MB download); a little memory per open screen"
   category: developer
+  keywords: [android, phone, remote control, screen, whatsapp, automation]
   icon: icon.svg
   developer: "Carlos Alaniz (phone screen: scrcpy by Genymobile)"
-  website: https://github.com/carlosalaniz/android-link
-  source: https://github.com/carlosalaniz/android-link
   releaseNotes: "0.2.1: finds phones on this machine's network from inside Harbor (0.2.0 searched only its own container network and could not hear phones). Pairing may ask for the phone port shown on the Wireless debugging screen. 0.2.0: a new app on one address. Phones on the network show up by themselves (pair with the code alone) and reconnect after a restart. The screen runs on scrcpy 5 with a hardware keyboard and mouse (your own, an on-screen keyboard, a touchpad), which apps that ignore injected input accept. A shell with history on each phone. Automations: scripts you write in TypeScript, run safely on the server; the first links WhatsApp to a computer with its code. An API for programs and AI agents (Swagger at /api/docs, /api/discovery). The old ws-scrcpy screens page is gone from this app."

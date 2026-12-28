@@ -23,3 +23,8 @@ Lightweight, self-hosted Git forge with issues, pull requests, wikis and CI hook
 - Registration is closed by default; the admin creates accounts.
 
 Upstream: https://forgejo.org
+
+## Pictures
+
+- The shape of the icon is the one in [Simple Icons](https://simpleicons.org) (CC0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

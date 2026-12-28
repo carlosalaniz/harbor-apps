@@ -24,3 +24,8 @@ Painless self-hosted Git service with issues, pull requests, wikis, packages and
 - Gitea Actions runners are not included; register an external `act_runner` if you want CI.
 
 Upstream: https://about.gitea.com
+
+## Pictures
+
+- The icon is `assets/logo.svg` from [the project's own repository](https://github.com/go-gitea/gitea).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

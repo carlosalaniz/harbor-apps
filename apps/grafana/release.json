@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "grafana",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "de31e7809b24f3f398f00c447022fa569227e357e4beac3bffb3b498e420bd87"
+      "sha256": "35fe801dba27b208894b9c19054cdafe103eb215f3b8de48dd03cb07c20926ed"
     },
     "compose.yaml": {
       "sha256": "355cac5fa2f34bbb28f4e110832d44c14d2d6a946136a9908f637c444293a72f"
     },
     "README.md": {
-      "sha256": "d013aeb8c11920963ffb904cbb759fa0a66c367e374fe53351aac8a3309dfc7d"
+      "sha256": "d63b7846da4742c936489d93e86796c327c8fbf7db1a6d36ebd8d026a0384544"
     }
   },
   "images": {

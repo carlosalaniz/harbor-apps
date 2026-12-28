@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: fossflow
   name: FossFLOW
-  description: Make beautiful isometric infrastructure diagrams
+  description: "Draw your network or your servers as a 3D-looking plan: drag blocks onto a grid and join them with lines."
 release:
-  revision: "2"
+  revision: "3"
   version: b69fc2e-patch.1
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,11 +35,13 @@ ui:
 storage:
   - id: diagrams
     composeVolume: diagrams
-    purpose: Data at /data/diagrams (web)
+    purpose: "Your saved diagrams"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Make beautiful isometric infrastructure diagrams
+  tagline: "Draw your network as a 3D-looking plan"
+  sizeHint: "About 61 MB to download"
   category: network
+  keywords: [diagram, network map, drawing, isometric, plan, servers]
   developer: stan-smith
-  website: https://github.com/stan-smith/FossFLOW
+  website: https://hub.docker.com/r/stnsmith/fossflow
