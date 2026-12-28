@@ -5,8 +5,8 @@ metadata:
   name: KT Stores
   description: "Separate knowledge stores any AI agent can discover and search through MCP. Drop in your documents, and KT Stores indexes them in the background, describes each store, and lets agents pick the right one."
 release:
-  revision: "13"
-  version: 0.4.0
+  revision: "14"
+  version: 0.4.1
   # 0.47.0 is the first Harbor that accepts `cpus` in compose (decision 205); it already serves an app whose health
   # path answers before any account (0.41.1, decision 194)
   minHarbor: "0.47.0"
@@ -87,4 +87,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/kt-stores
   source: https://github.com/carlosalaniz/kt-stores
-  releaseNotes: "0.4.0: Stores can hold chat messages from any platform, and you can search them by conversation, sender and date. Images can be read as text by a model you choose, and readings it is unsure of wait for you on a Reviews page. Reading images costs OpenRouter credits and is off until you turn it on in Settings. New: your content now goes only to AI providers that do not collect it. If a model stops working for that reason, choose another one or turn this off in Settings."
+  releaseNotes: "0.4.1: Fewer images wait on the Reviews page. An image goes there when a price, date, code or other number could not be read, or when its text looks wrong or incomplete. Smaller doubts stay listed with the image. The Stores page offers to read earlier images again and shows the price; nothing is read again until you ask. 0.4.0 added chat messages and reading images, and sends your content only to AI providers that do not collect it."
