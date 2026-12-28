@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "gitea-mirror",
-    "revision": "31"
+    "revision": "32"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f0752cf83ff4adda01f13e0ac8a6c0287f1430e455bcfbbee03dfee2560c942a"
+      "sha256": "09d0f1f8c814a28be6368f395cdcc5ffea4ae20af8043b73360c2ed995279892"
     },
     "compose.yaml": {
-      "sha256": "6f6af870424416df5558af547c2e2c0910e6a10f3f8bd9e6ff814bba420eebe5"
+      "sha256": "c62bdde661d69113080af86b5e6a4b2148daab41a02a8a2154b88f6200f49f99"
     },
     "README.md": {
       "sha256": "562536fcf2f0713f2e94f3a953446f6d20d9a4b2423e0a22735bb607e3f0eb27"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/raylabshq/gitea-mirror@sha256:a21396f47ce8796e68b2cb3ae0bf4ca320490442a9f37faf99a7c787e4a74db7",
+      "reference": "ghcr.io/raylabshq/gitea-mirror@sha256:f91398610b3bd63d6f46fbf90b824118be7fdc1c78321efc984d48e73edfcdd3",
       "repository": "ghcr.io/raylabshq/gitea-mirror",
-      "tag": "v3.99.0",
+      "tag": "v3.99.4",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:b5949284093ed474efb361521df2714557630c372493e58232db242471717605",
-      "appVersion": "3.99.0",
-      "imageCreated": "2026-12-25T01:49:01Z",
+      "platformDigest": "sha256:c1d862fafb1ac66d77a6d505c828d7e57373cf884968037d658b2d76aff832a9",
+      "appVersion": "3.99.4",
+      "imageCreated": "2026-12-26T05:52:35Z",
       "source": "https://ghcr.io/raylabshq/gitea-mirror"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "3.99.0"
+      "web": "3.99.4"
     },
     "notes": [
-      "Digest of web resolved 2026-12-27 via registry API (scripts/catalog-pin.mjs; ghcr.io/raylabshq/gitea-mirror:v3.99.0); image config: ExposedPorts 4321/tcp, Volumes /app/data, User gitea-mirror.",
-      "Smoke run 2026-12-27T12:04:15.820Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 30 (3.92.1) healthy after 2 s, still healthy 60 s later; updated to revision 31 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 31 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; ghcr.io/raylabshq/gitea-mirror:v3.99.4); image config: ExposedPorts 4321/tcp, Volumes /app/data, User gitea-mirror.",
+      "Smoke run 2026-12-28T14:30:28.748Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 31 (3.99.0) healthy after 3 s, still healthy 60 s later; updated to revision 32 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 32 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {
