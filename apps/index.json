@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "packages": {
     "actual": {
-      "revision": "5",
+      "revision": "6",
       "dir": "actual"
     },
     "akaunting": {
-      "revision": "9",
+      "revision": "10",
       "dir": "akaunting"
     },
     "android-link": {
@@ -30,7 +30,7 @@
       "dir": "baikal"
     },
     "bark-wallet": {
-      "revision": "3",
+      "revision": "4",
       "dir": "bark-wallet"
     },
     "bazarr": {
@@ -42,11 +42,11 @@
       "dir": "bentopdf"
     },
     "bitaxe-sentry": {
-      "revision": "2",
+      "revision": "3",
       "dir": "bitaxe-sentry"
     },
     "bitwatch": {
-      "revision": "2",
+      "revision": "3",
       "dir": "bitwatch"
     },
     "blinko": {
@@ -58,7 +58,7 @@
       "dir": "booklore"
     },
     "btctracker": {
-      "revision": "2",
+      "revision": "3",
       "dir": "btctracker"
     },
     "budibase": {
@@ -66,7 +66,7 @@
       "dir": "budibase"
     },
     "cashu-me": {
-      "revision": "2",
+      "revision": "3",
       "dir": "cashu-me"
     },
     "changedetection-io": {
@@ -186,7 +186,7 @@
       "dir": "ghost"
     },
     "ghostfolio": {
-      "revision": "20",
+      "revision": "21",
       "dir": "ghostfolio"
     },
     "gitea": {
@@ -250,7 +250,7 @@
       "dir": "influxdb2"
     },
     "invio": {
-      "revision": "9",
+      "revision": "10",
       "dir": "invio"
     },
     "ip-lookup": {

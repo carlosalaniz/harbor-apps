@@ -3,14 +3,20 @@ kind: Application
 metadata:
   id: akaunting
   name: Akaunting
-  description: "Online Accounting Software. Not patched against PHP2Shell yet: keep it off public addresses."
+  description: "Bookkeeping for a small business or a freelancer: invoices, expenses, bank accounts, customers, suppliers and reports."
 provisionedCredentials:
   service: app
   passwordEnv: ADMIN_PASSWORD
   username: umbrel@umbrel.local
 release:
-  revision: "9"
+  revision: "10"
   version: "3.3.3"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
+  keepPrivate: true
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -32,14 +38,20 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Sign in with the email umbrel@umbrel.local and the password Harbor showed after install. Then open your user profile and choose your own password. Keep the email as it is: the package makes that login again when the app starts."
 storage:
   - id: db
     composeVolume: db
-    purpose: Data at /var/lib/mysql (db)
+    purpose: "Everything you enter: companies, invoices, expenses, contacts and settings"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: An intuitive accounting solution for small businesses and freelancers
+  tagline: "Invoices, expenses and reports for your small business"
+  sizeHint: "About 440 MB to download"
   category: finance
+  keywords: [accounting, bookkeeping, invoice, expenses, small business, freelancer, taxes, quickbooks]
   developer: Akaunting Inc.
   website: https://akaunting.com/
+  source: https://github.com/akaunting/akaunting

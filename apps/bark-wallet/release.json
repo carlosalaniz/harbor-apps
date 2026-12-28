@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "bark-wallet",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e45f5018460654ffd8b6c40c8ebc64b2bc1f8d86e2c7afedf65baa4c38b6998a"
+      "sha256": "631d7f4d0cc405f4d8bd9ada505d4e5171f88d1f3358da2842a96e8ebb4444a9"
     },
     "compose.yaml": {
       "sha256": "24a070fcf2c4117192f96456e2400f52b9481d788ab66a5cc617b6d8ad4f4efb"
     },
     "README.md": {
-      "sha256": "53e6c0c0f5f5e7ea22f3f8269bae4f982d1aa99785834128ec43982c576efe18"
+      "sha256": "1f85b8826c4f1243cfa0879caf0e92d74984b006d892b62dd84717330b31fb1f"
     }
   },
   "images": {

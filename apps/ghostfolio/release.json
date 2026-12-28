@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "ghostfolio",
-    "revision": "20"
+    "revision": "21"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "dcc2fe4e396f16d18204a7d679d853e372d2566f349ae66c7794f6cce63998ed"
+      "sha256": "29fec39b6057f75c6af74619c3dd5a4de22456f0dc22d01f0a442829ddb05038"
     },
     "compose.yaml": {
       "sha256": "8ebbf5e680039bfe2362b1e58377d873e0587f40419c1c20ee4f8a63a301c039"
     },
     "README.md": {
-      "sha256": "a05027ee4e6d6e419e88a4520106ff3ab792251f1081626a9956489147449d85"
+      "sha256": "62f5ad97124835a51cd86d862404ea827d7e1007c7d3b874950229c03aab786f"
     }
   },
   "images": {

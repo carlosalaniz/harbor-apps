@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "bitwatch",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "dd960c68c56dc18d490f41eea8b31abfd3522689d3f19257945881066480a088"
+      "sha256": "73aea46cb46f73c424d4b281c2bac2344a9e8caca6d3e45286d76f8488c663bf"
     },
     "compose.yaml": {
       "sha256": "626d36e6174e322e70dc054beb22ec20be2241feed22feec34d582b16ce4d19c"
     },
     "README.md": {
-      "sha256": "c990a4fa2389b551ee74c689383fb3b871ddae930549c1fa4cb4cdde978c2906"
+      "sha256": "9b7060c9e187ca882b8dc4399132ec8de75ba2ef6923723ee111eed41754dabb"
     }
   },
   "images": {

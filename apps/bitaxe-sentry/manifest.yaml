@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: bitaxe-sentry
   name: Bitaxe Sentry
-  description: A monitoring system for Bitaxe miners that tracks performance metrics, sends alerts, and provides a web dashboard
+  description: "Watches your Bitaxe Bitcoin miners: speed, temperature, voltage and errors on one page, with a Discord message when a miner gets hot or goes offline."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.8.0-patch.1
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,14 +33,20 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open the Settings page in Bitaxe Sentry and add the address of each miner. For alerts, add a Discord webhook address there too."
 storage:
   - id: sentry
     composeVolume: sentry
-    purpose: Data at /var/lib/bitaxe (sentry)
+    purpose: "Your miners, their history and the settings"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Bitaxe stats and alerts, all in one
+  tagline: "Watch your Bitaxe miners and get told when one needs you"
+  sizeHint: "About 130 MB to download"
   category: finance
+  keywords: [bitaxe, miner, bitcoin mining, hashrate, temperature, monitoring, discord alerts]
   developer: Zach Price
   website: https://github.com/zachchan105/bitaxe-sentry
+  source: https://github.com/zachchan105/bitaxe-sentry

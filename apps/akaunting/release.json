@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "akaunting",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0c4a8b36495f8ef7ef2f4d44d2b1f944392707500771542499226456c2b13f48"
+      "sha256": "497f7b211dab06400e1d1f9d48f649475f88675cf95dbb54e021f0fd60d5f1f3"
     },
     "compose.yaml": {
       "sha256": "69f7e1bda7af98e4246fb5ee54bc5290f1f3115c50ddb0dc78168f7cd4a797e9"
     },
     "README.md": {
-      "sha256": "f4f2fe4ef922c1e31fe057ff9387cad7a2bc60ad42783169eda6488d2e78dd0d"
+      "sha256": "6b53349bbd0e856ead3bc0fdc9b2f7241227e74ec9da21b2513d7162dc167a56"
     }
   },
   "images": {

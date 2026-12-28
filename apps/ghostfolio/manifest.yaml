@@ -5,9 +5,12 @@ metadata:
   name: "Ghostfolio"
   description: "Track your stocks, ETFs and crypto in one private dashboard: net worth, allocation, performance and dividends, with free market prices from Yahoo Finance and CoinGecko."
 release:
-  revision: "20"
-  # presentation.source is accepted from Harbor 0.30.0 on
-  minHarbor: "0.30.0"
+  revision: "21"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -69,6 +72,7 @@ presentation:
   tagline: "Your stocks, ETFs and crypto, privately"
   sizeHint: "About 1 GB"
   category: finance
+  keywords: [stocks, etf, investments, portfolio, dividends, crypto, net worth, shares]
   icon: icon.svg
   developer: "Ghostfolio contributors"
   website: https://ghostfol.io

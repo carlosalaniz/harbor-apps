@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "btctracker",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "7e9bb99c7cbb1ff03040b911f67481b1f1e45c4f1c0fd681f3e9b5e8bb4e9312"
+      "sha256": "5780f8e48e670e4310a586c95150b0a859c45137824a30eb1bf926dc3234a65f"
     },
     "compose.yaml": {
       "sha256": "6b13318576d60500421a6e628416af89c297cc29e7cbd7e5b46bc7537b559fe3"
     },
     "README.md": {
-      "sha256": "5ab65d2adb8da4f67347fb53b008ee01ce93e0ee105a6eaaffc53bc3a6a75488"
+      "sha256": "fd9e7492f9471ef9543822c3fa21e57be4ea5826b7d97e4874a91db346f21eeb"
     }
   },
   "images": {

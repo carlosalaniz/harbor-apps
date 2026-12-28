@@ -5,7 +5,12 @@ metadata:
   name: "Actual Budget"
   description: "Local-first personal finance: envelope budgeting with bank import, fast and private, synced through your own server."
 release:
-  revision: "5"
+  revision: "6"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -38,6 +43,8 @@ presentation:
   tagline: "Budgeting that stays on your machine"
   sizeHint: "About 200 MB"
   category: finance
+  keywords: [budget, money, personal finance, expenses, envelope budgeting, ynab, savings, spending]
+  recommended: true
   icon: icon.svg
   gallery:
     - shot-1.jpg
