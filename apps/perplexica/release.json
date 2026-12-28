@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "perplexica",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "234f970b2d4fba1409a1481c7be1cad76e34d2d9edf102af5f59270ab6430936"
+      "sha256": "852d9f8a74f1912396f84380d6f7823499ae3f67a1858553ad0b45aad4e2cbd4"
     },
     "compose.yaml": {
       "sha256": "78c99b811c647bfe72645ab881a3c646a97cdfbd7c006e9188d5b9ea1fe873a6"
     },
     "README.md": {
-      "sha256": "9e246df10e8c8df5ccef4598c1c2ada50225cf7b93e3e4a6c9f071fafd35594c"
+      "sha256": "9fabee73887b13ebc75ff592029d7db84dd1137a27cf57fc6068b9eda8170c57"
     }
   },
   "images": {

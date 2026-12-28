@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "pinchflat",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "754bb792d3b19ed0deed0b162e1b776dc1fc3ae5f05cee6e3d4692f08195a8a3"
+      "sha256": "712cafb54cc6e64b0df9b470ee058c686981368b54e06bc7bf2e7d41a365a3e8"
     },
     "compose.yaml": {
       "sha256": "d784320d6fa53597535cdff6bb185f759837dda56306ebf836148f7aef1d9d63"
     },
     "README.md": {
-      "sha256": "cb02a32538c8dae63013875ffc83fb1f247e95a83c2bc87e0525b2c7b8cee402"
+      "sha256": "62ececde923b8148c2ac8c44646db15cae4217b43d085de666ec1dbfaf9d7bd0"
     }
   },
   "images": {

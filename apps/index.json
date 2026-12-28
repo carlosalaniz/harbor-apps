@@ -334,19 +334,19 @@
       "dir": "metube"
     },
     "morphos": {
-      "revision": "2",
+      "revision": "3",
       "dir": "morphos"
     },
     "mqttx-web": {
-      "revision": "6",
+      "revision": "7",
       "dir": "mqttx-web"
     },
     "mstream": {
-      "revision": "10",
+      "revision": "11",
       "dir": "mstream"
     },
     "myspeed": {
-      "revision": "2",
+      "revision": "3",
       "dir": "myspeed"
     },
     "n8n": {
@@ -358,7 +358,7 @@
       "dir": "navidrome"
     },
     "networkingtoolbox": {
-      "revision": "2",
+      "revision": "3",
       "dir": "networkingtoolbox"
     },
     "nextcloud": {
@@ -366,15 +366,15 @@
       "dir": "nextcloud"
     },
     "nitter": {
-      "revision": "3",
+      "revision": "4",
       "dir": "nitter"
     },
     "nostrudel": {
-      "revision": "2",
+      "revision": "3",
       "dir": "nostrudel"
     },
     "notediscovery": {
-      "revision": "2",
+      "revision": "3",
       "dir": "notediscovery"
     },
     "ntfy": {
@@ -382,7 +382,7 @@
       "dir": "ntfy"
     },
     "nutstash-wallet": {
-      "revision": "3",
+      "revision": "4",
       "dir": "nutstash-wallet"
     },
     "ollama": {
@@ -390,7 +390,7 @@
       "dir": "ollama"
     },
     "omnitools": {
-      "revision": "2",
+      "revision": "3",
       "dir": "omnitools"
     },
     "open-webui": {
@@ -402,55 +402,55 @@
       "dir": "open-webui-shared"
     },
     "opencode": {
-      "revision": "2",
+      "revision": "3",
       "dir": "opencode"
     },
     "overseerr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "overseerr"
     },
     "palmr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "palmr"
     },
     "paperless": {
-      "revision": "3",
+      "revision": "4",
       "dir": "paperless"
     },
     "papra": {
-      "revision": "5",
+      "revision": "6",
       "dir": "papra"
     },
     "passky-client": {
-      "revision": "2",
+      "revision": "3",
       "dir": "passky-client"
     },
     "passky-server": {
-      "revision": "3",
+      "revision": "4",
       "dir": "passky-server"
     },
     "pastefy": {
-      "revision": "6",
+      "revision": "7",
       "dir": "pastefy"
     },
     "pearcircle-seeder": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pearcircle-seeder"
     },
     "perplexica": {
-      "revision": "3",
+      "revision": "4",
       "dir": "perplexica"
     },
     "picoclaw": {
-      "revision": "2",
+      "revision": "3",
       "dir": "picoclaw"
     },
     "pinchflat": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pinchflat"
     },
     "pingvin-share": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pingvin-share"
     },
     "plane": {
@@ -458,7 +458,7 @@
       "dir": "plane"
     },
     "pyload-ng": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pyload-ng"
     },
     "qbittorrent": {
@@ -466,7 +466,7 @@
       "dir": "qbittorrent"
     },
     "remmina": {
-      "revision": "3",
+      "revision": "4",
       "dir": "remmina"
     },
     "romm": {
@@ -474,7 +474,7 @@
       "dir": "romm"
     },
     "rotki": {
-      "revision": "4",
+      "revision": "5",
       "dir": "rotki"
     },
     "satoshi-dashboard": {

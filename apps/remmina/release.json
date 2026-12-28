@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "remmina",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "6f84323e8cbf2db79e7cc70b319b076a38b11c616e1e6e95a67db4610a4b4f06"
+      "sha256": "bb294e2d1d7b1e5bdd13051f145fc0294365ed5ff83526d11d479e72ea5e3e25"
     },
     "compose.yaml": {
       "sha256": "647be12e39c2cf5aa9ab39556e1f4e531ac65b3f51ae83c06eca3d6b59c98453"
     },
     "README.md": {
-      "sha256": "fb5868671e1e2ab8b493998a15da79c80dbd357ee1b880e534b0ded86005e1ce"
+      "sha256": "6b275493f04b71460bbf9374560e4b2335c55ccf8937528cb85bbbf7da944bc7"
     }
   },
   "images": {

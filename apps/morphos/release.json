@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "morphos",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "37dbb8854fd47a6e805878fe511d42ac2f9de48e1247dc77afb1cb0945b7369e"
+      "sha256": "2e27da1e07f0dc9521c9fe0b6af96825c046386253aa33b1ba987f46f3ab2391"
     },
     "compose.yaml": {
       "sha256": "b8b464dc994fcf00618ac757b857277d263abbad821a01e80a7c2bab79ddc52c"
     },
     "README.md": {
-      "sha256": "5cbdc23eee068a39a234e0dd632edb79d4ba8636c561668fac9848811037dec2"
+      "sha256": "2bb1b72a09bb273e978c1a6df84321f41651b7adaf0b8d4e3772aaa0ac54e7ce"
     }
   },
   "images": {

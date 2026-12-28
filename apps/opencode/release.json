@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "opencode",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "fd35f060a977c4fac7c8d4c8ff1e10089b73c3e993ba0123eaea10aa5f33be67"
+      "sha256": "2e5ea12b979a471a2ccf988850ec45ca38824f3ba0da67ec5e1c99ebaf61a9a4"
     },
     "compose.yaml": {
       "sha256": "52fe0554f393736cbc59b590a5f635bdd20fac79c8910adf75ae0eb1a18170f6"
     },
     "README.md": {
-      "sha256": "f928439c876dbfe733790c603bc47021b8c0d054d273a7e538e50a71875f7bfb"
+      "sha256": "80e39930886cfae8e4955fe973440ac6a63f54f3d87c882ae551928f02b505d6"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "mstream",
-    "revision": "10"
+    "revision": "11"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "b1b61723be9a06154631cc51022651cfc641af74692816aef8026653dd755d7d"
+      "sha256": "54f18fc3f8647d8ffe5b1d9d18b74a8fdb78f1c7dd06816a025a88474f6594c5"
     },
     "compose.yaml": {
       "sha256": "1848b0469de93fbd41757aae1cbd49daa82718da71921507b6a14bb41c603b05"
     },
     "README.md": {
-      "sha256": "4cffa0ef442fd86524b5401761ad61ae73c1bff444e1e87573c1b6042f7ffc78"
+      "sha256": "54282fcd6129c770ebc03b554702cbe4ffbf293b86c3ea67acea06282092c4f9"
     }
   },
   "images": {

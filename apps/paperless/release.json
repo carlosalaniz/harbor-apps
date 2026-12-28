@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "paperless",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "36f3a65cfc2fcb340033571616c674f58b19d176fd558fc8b0e45343a4bf9713"
+      "sha256": "6f41a099da63e1ae9ab74dacc49058963a49c7794209be616cddf478125239d4"
     },
     "compose.yaml": {
       "sha256": "955b8121d73851edb847443e98ecc545af75453147bc2f51445cf47222ebb724"
     },
     "README.md": {
-      "sha256": "0cad51819961658a056339bfd6875cb97de722650e0326fa034477bca0c5a559"
+      "sha256": "28f891109cea999a8038cf3b4546a017d949e51f839b18a35cf4175c7ef011ac"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "pingvin-share",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "08dd0ca366ad8b00e9ee362a28e48a0ae2b323bac9552a65dc33698f82a5af46"
+      "sha256": "0bc0fe31aada93f9006e9fc7691ecc4bfbafeac4c985784bc0e5c06d1477e332"
     },
     "compose.yaml": {
       "sha256": "920a2d7b73042104f5a150afcb0ec0dc461b39d0e93457b7a61eaabffe78403c"
     },
     "README.md": {
-      "sha256": "d822025e884dd8901b789a7d35f29c15d17f30e1048d3ceeae3f21e67aa90bc3"
+      "sha256": "08bd7a8e0df9bd73ae4704d5aea37e576960a1e1e97dafe4b9cc98b72aeac2df"
     }
   },
   "images": {

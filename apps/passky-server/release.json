@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "passky-server",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8bb31edc092953c3522fe92eed155fbfb89efd2a77d4aaadf29e08d7fc9c1228"
+      "sha256": "a18a9670e7df5bb7f1fcafb5fe7ef6f6881471bb5b4cbb48c0c865eeae5a6a26"
     },
     "compose.yaml": {
       "sha256": "354e30fb85de7ca35579ca89d29e2822bbbbe9fb0d907237a5b82aaec2973df9"
     },
     "README.md": {
-      "sha256": "9ac41aeeb4edbe08907db142afe4f8eee0534a0147cab3761565ad6f7c716573"
+      "sha256": "67680da6c5246872a264a422df0f1e769c704f38fa67522496d2bdc1c5d8841b"
     }
   },
   "images": {
