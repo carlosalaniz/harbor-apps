@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "metube",
-    "revision": "20"
+    "revision": "21"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e564cf5fbb6458e96f04783cef30cc86464b54eedb07cf1e6ccf2b0d7c51e2d5"
+      "sha256": "aa109f9ada1f0dfd71d1214fd828a6beb0cfbf8f0c25586ee8aefe93ab27abb8"
     },
     "compose.yaml": {
-      "sha256": "8744d531d43933ce3e5cada25eb34398fa7e6fa8b781c62fbb4608de8c68229b"
+      "sha256": "58e16c5e9c3247e3b2b1bd515a606f36c2e137551ed1c408aa4ad0b85519e215"
     },
     "README.md": {
       "sha256": "80a53bfa1a03186b84aa129feb178f30255b8050f15cb908507654e61bbab5e3"
@@ -17,29 +17,29 @@
   },
   "images": {
     "metube": {
-      "reference": "ghcr.io/alexta69/metube@sha256:fe1db8c44aab65141376a7e4057fee1bc42e5ed3277cada2432cf83992566132",
+      "reference": "ghcr.io/alexta69/metube@sha256:15d846d0d1f1aefc49f8b8e1f975023bd5701a1c9d3e2c45c6005f26196232df",
       "repository": "ghcr.io/alexta69/metube",
-      "tag": "2026.12.24",
+      "tag": "2026.12.25",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:92d68341e7ecd7cb26264787cd82f3e5e6f8a6618bce76ed58234fdf2094859f",
-      "appVersion": "2026.12.24",
-      "imageCreated": "2026-12-24T09:58:39Z",
+      "platformDigest": "sha256:9c10a90b1b9cdbae4ed190c1d759f6cc2b7c76d46e536497a4302e4cf80ed031",
+      "appVersion": "2026.12.25",
+      "imageCreated": "2026-12-25T14:58:30Z",
       "source": "https://ghcr.io/alexta69/metube"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "metube": "2026.12.24"
+      "metube": "2026.12.25"
     },
     "notes": [
-      "Digest of metube resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; ghcr.io/alexta69/metube:2026.12.24); image config: ExposedPorts 8081/tcp, Volumes /downloads, User root.",
-      "Smoke run 2026-12-26T11:48:42.241Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 19 (2026.12.17) healthy after 4 s, still healthy 60 s later; updated to revision 20 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 20 healthy after 3 s, still healthy 60 s later."
+      "Digest of metube resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; ghcr.io/alexta69/metube:2026.12.25); image config: ExposedPorts 8081/tcp, Volumes /downloads, User root.",
+      "Smoke run 2026-12-28T14:30:37.451Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 20 (2026.12.24) healthy after 4 s, still healthy 60 s later; updated to revision 21 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 21 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {
