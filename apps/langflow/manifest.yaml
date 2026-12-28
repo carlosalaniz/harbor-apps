@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: langflow
   name: Langflow
-  description: Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
+  description: "Build AI helpers by drawing: join blocks for a model, your documents and other services, and try the result in a chat next to it."
 release:
-  revision: "14"
+  revision: "15"
   version: "1.14.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,14 +33,17 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Press New Flow and start from a template. Add a key for an AI service, or choose Ollama if you linked it at install, then try the flow in the Playground."
 storage:
   - id: app
     composeVolume: app
-    purpose: Data at /app/langflow (app)
+    purpose: "Your flows, uploaded files and settings"
     retention: retain
   - id: db
     composeVolume: db
-    purpose: Data at /var/lib/postgresql/data (db)
+    purpose: "The list of flows, keys and chats"
     retention: retain
 secrets:
   - id: app-password
@@ -59,8 +67,11 @@ links:
       - {service: app, environment: OLLAMA_BASE_URL, format: url}
 presentation:
   icon: icon.png
-  tagline: Build AI agents and workflows visually
+  tagline: "Draw your own AI helpers, block by block"
+  sizeHint: "About 1.0 GB to download"
   category: ai
+  keywords: [ai agent, workflow, automation, chatbot, ollama, no code, rag]
   developer: Langflow
   website: https://www.langflow.org/
+  source: https://github.com/langflow-ai/langflow
   releaseNotes: "Langflow 1.14.1. Can link to the Ollama app for local models (optional): choose Ollama as the provider in a Language Model or Embedding Model component."

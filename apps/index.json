@@ -14,7 +14,7 @@
       "dir": "android-link"
     },
     "anythingllm": {
-      "revision": "6",
+      "revision": "7",
       "dir": "anythingllm"
     },
     "audiobookshelf": {
@@ -74,11 +74,11 @@
       "dir": "changedetection-io"
     },
     "chatbot-ui": {
-      "revision": "2",
+      "revision": "3",
       "dir": "chatbot-ui"
     },
     "chatpad-ai": {
-      "revision": "2",
+      "revision": "3",
       "dir": "chatpad-ai"
     },
     "code-server": {
@@ -86,7 +86,7 @@
       "dir": "code-server"
     },
     "comfyui": {
-      "revision": "12",
+      "revision": "13",
       "dir": "comfyui"
     },
     "convertx": {
@@ -94,7 +94,7 @@
       "dir": "convertx"
     },
     "crossbar": {
-      "revision": "6",
+      "revision": "7",
       "dir": "crossbar"
     },
     "databag": {
@@ -214,7 +214,7 @@
       "dir": "heimdall"
     },
     "hermes-agent": {
-      "revision": "2",
+      "revision": "3",
       "dir": "hermes-agent"
     },
     "homarr": {
@@ -278,7 +278,7 @@
       "dir": "kavita"
     },
     "khoj": {
-      "revision": "2",
+      "revision": "3",
       "dir": "khoj"
     },
     "kiwix": {
@@ -286,11 +286,11 @@
       "dir": "kiwix"
     },
     "kt-stores": {
-      "revision": "12",
+      "revision": "13",
       "dir": "kt-stores"
     },
     "langflow": {
-      "revision": "14",
+      "revision": "15",
       "dir": "langflow"
     },
     "leafwiki": {
@@ -310,11 +310,11 @@
       "dir": "librespeed"
     },
     "llama-gpt": {
-      "revision": "2",
+      "revision": "3",
       "dir": "llama-gpt"
     },
     "localai": {
-      "revision": "3",
+      "revision": "4",
       "dir": "localai"
     },
     "lubelogger": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "kt-stores",
-    "revision": "12"
+    "revision": "13"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bf4fbf4e118407e1ddabd16313769c4b349cbaddf3acc9106fa94f19768e6443"
+      "sha256": "75ca11f402dacfbdb1cd0dbf8f838adee8d9dd1fbfa9756e5c4e87e3f1b1fd16"
     },
     "compose.yaml": {
       "sha256": "037334b564736a373c8b3d123252078eba7017599e55c5319ea0697c71750024"
     },
     "README.md": {
-      "sha256": "2136b7f1c0679175d973379ecdc05e1cc0e18dd031ac590e072d121817005d31"
+      "sha256": "a49ca663e1217831e405e0927f1cbb2955e2d87b293ace6af16cc1904ddcab13"
     }
   },
   "images": {

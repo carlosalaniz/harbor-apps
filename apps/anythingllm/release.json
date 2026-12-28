@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "anythingllm",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "060c8f63c9695cdbeecb0a6b897413775ff124847913594a4dfa31ff94c63e41"
+      "sha256": "41fc304d8f77da78c8fdb5e64e03731013d048d1a310705742076d0c4e3d2ac7"
     },
     "compose.yaml": {
       "sha256": "5d34da16da77abaf9b7fb3e570d1e346f6d59603a93615e0c841b3d57b816da3"
     },
     "README.md": {
-      "sha256": "1a6176eadd737902332c8a47de445f0dfd2f19dabca13eb31e8c0c6ee4dad89d"
+      "sha256": "6b37e6f8cc481fd9c0ebff35c2f1db48a083de8b18b3deb1f0af3b37bb2c9ef0"
     }
   },
   "images": {

@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: llama-gpt
   name: LlamaGPT
-  description: "A self-hosted, offline, ChatGPT-like chatbot. Powered by Llama 2. 100% private, with no data leaving your device. New: Code Llama support!"
+  description: "A chat like ChatGPT that runs on this machine, without the internet. It uses Llama 2, an AI model from 2023 that is weak by today's standards."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.0.0
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,7 +35,10 @@ ui:
   primaryEndpoint: web
 presentation:
   icon: icon.png
-  tagline: Self-hosted, offline ChatGPT-like chatbot powered by Llama 2
+  tagline: "An offline chat with the older Llama 2 model"
+  sizeHint: "About 4.1 GB to download and 6 GB of memory"
   category: ai
+  keywords: [chatgpt, offline ai, llama, chat, local ai]
   developer: Umbrel
-  website: https://umbrel.com
+  website: https://github.com/getumbrel/llama-gpt
+  source: https://github.com/getumbrel/llama-gpt

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "comfyui",
-    "revision": "12"
+    "revision": "13"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "9f0060ac23158629352b10a9531926b5aa055f1733267fde86e86582f4b3ea3a"
+      "sha256": "d1511ebc3d1afec0098f404d5f0e10410c0df45ff7973c15301a23476043264a"
     },
     "compose.yaml": {
       "sha256": "7474c8529eb40f92ddb148575f37fd8abf99d81ab8b2d5f662dbe67169e984e3"
     },
     "README.md": {
-      "sha256": "c3afef518e12584f725a9264d12cec0a6f1dcc8dc48f9adec4e11e08a957a593"
+      "sha256": "e5dd972d8a6b8fb2815b25db8123fcdf2f9568971759d2299d10097d3c5c7202"
     }
   },
   "images": {

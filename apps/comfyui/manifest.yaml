@@ -5,10 +5,13 @@ metadata:
   name: ComfyUI
   description: Make images with Stable Diffusion, FLUX and other open models on this machine's graphics card, in a node editor or from Open WebUI.
 release:
-  revision: "12"
+  revision: "13"
   version: "cu130-slim-v2-20261224"
-  # gpu permission (decision 179)
-  minHarbor: "0.34.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -32,8 +35,7 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
-# No `setup:` on purpose: ComfyUI has no accounts, and Harbor reads `setup` as "has its own login" (it would then
-# publish a public domain without basic-auth protection by default). First steps are in the README.
+# No `setup:`: ComfyUI has no accounts. The first steps are in the README.
 storage:
   - id: models
     composeVolume: models
@@ -67,8 +69,9 @@ storage:
 presentation:
   icon: icon.svg
   tagline: "Make images with open models on your own graphics card"
-  sizeHint: "About 17 GB (a 5 GB download), plus each model you download (2 to 25 GB)"
+  sizeHint: "About 17 GB (a 6 GB download), plus each model you download (2 to 25 GB)"
   category: ai
+  keywords: [image generation, stable diffusion, flux, ai art, pictures, gpu]
   developer: "Comfy Org (image by YanWenKun)"
   website: https://www.comfy.org/
   releaseNotes: "ComfyUI 0.40.0 with ComfyUI-Manager, on the graphics card when Harbor finds one (NVIDIA needs driver 580 or newer and its container toolkit; otherwise it runs on the CPU). Open WebUI can link to it to make images in chats."

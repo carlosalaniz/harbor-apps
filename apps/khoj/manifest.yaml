@@ -5,9 +5,13 @@ metadata:
   name: Khoj
   description: "Your AI second brain: chat with your notes and documents, search the web, run code and schedule research, with local models through Ollama or an API provider."
 release:
-  revision: "2"
-  version: "2.11.9"
-  minHarbor: "0.30.0"
+  revision: "3"
+  version: "2.0.0-beta.28"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -105,6 +109,7 @@ presentation:
   tagline: "Your AI second brain"
   sizeHint: "About 5 GB, plus your documents"
   category: ai
+  keywords: [ai assistant, second brain, notes, documents, chat, search, ollama, research]
   icon: icon.svg
   developer: "Khoj Inc."
   website: https://khoj.dev

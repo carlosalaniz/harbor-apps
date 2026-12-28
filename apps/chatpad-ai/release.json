@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "chatpad-ai",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "52336b4a550e67508a33b80ab13bc2141c1bf1fd3b015a7e1290c9c27b8cd07e"
+      "sha256": "e676199e759666d24a4476a323f40aec5e7928c656bedf34dc3a8ae771a29034"
     },
     "compose.yaml": {
       "sha256": "0c834e65468b40bac47276fdac0c19fc83f142a85b0bcf6a998be66bb29d5df3"
     },
     "README.md": {
-      "sha256": "9fa42511d4a9fb2dba7407e211ba3da2387dae1df7b820f5c0b2872f253bad82"
+      "sha256": "24dd2566df3191417d7fa091f261e63444f469ca1996c58c4304e9df5d6d47b2"
     }
   },
   "images": {

@@ -12,8 +12,7 @@ schedule research that runs on its own. It works with local models through the O
 
 The first start takes a few minutes: Khoj sets up its database and downloads its search models (a few hundred MB).
 Then open Khoj and start chatting. There is no sign-in: this package runs Khoj in single-user mode, so anyone who can
-reach its address can use it. Keep it on your home network or Tailscale, or put it behind a domain only if you accept
-that.
+reach its address can use it. Harbor puts its own password in front of new installs: keep it on.
 
 ## Chat models
 
@@ -48,3 +47,8 @@ Telemetry is off. Khoj's optional "computer use" (operator) feature is not inclu
 - `models`: the search models Khoj downloads at its first start (kept so later starts are fast).
 - `search`: SearXNG's settings.
 - Managed volumes are retained on remove; Harbor never deletes them.
+
+## Pictures
+
+- Where the icon came from was not written down. It is the Khoj logo.
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

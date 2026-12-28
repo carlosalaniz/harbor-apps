@@ -5,7 +5,12 @@ metadata:
   name: "AnythingLLM"
   description: "All-in-one AI workspace: chat with your documents, build agents and connect any model provider, including a local Ollama."
 release:
-  revision: "6"
+  revision: "7"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: optional
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -68,6 +73,7 @@ presentation:
   tagline: "Chat with your documents and build AI agents"
   sizeHint: "About 2 GB, plus your documents"
   category: ai
+  keywords: [chat, documents, ai assistant, chatgpt, ollama, agents, pdf]
   icon: icon.png
   developer: "Mintplex Labs"
   website: https://anythingllm.com

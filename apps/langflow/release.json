@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "langflow",
-    "revision": "14"
+    "revision": "15"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "aab7a983057d4865937129b23d3576aae11e675f39551a6666e87cbd5791132a"
+      "sha256": "9bfc57417c782ef252387c53ab3fe7a90dc8fa9d25bd926bb638664f9b5b8066"
     },
     "compose.yaml": {
       "sha256": "2081fd64525dced698a61cc9d1bde4d3c3e3903d982b92ba30ccf51a7126a39c"
     },
     "README.md": {
-      "sha256": "1e3834cb647655023f7f385126d308f6ff625c4e2e0c6bd7e82a94ea00db8834"
+      "sha256": "9f57f39811bc1a77af8cb3cd74edd820e65570065b812fdd325a3b724b9a87b4"
     }
   },
   "images": {

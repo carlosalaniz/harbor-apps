@@ -34,3 +34,8 @@ All-in-one AI workspace: chat with your documents, build agents and connect any 
 - Multi-user mode can be enabled in the app settings once you publish it.
 
 Upstream: https://anythingllm.com
+
+## Pictures
+
+- The icon is `frontend/public/favicon.png` from [the project's own repository](https://github.com/Mintplex-Labs/anything-llm).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.
