@@ -39,19 +39,19 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "kt": "0.2.4",
+      "kt": "0.4.0",
       "qdrant": "1.21.0"
     },
     "notes": [
-      "Smoke run 2026-12-24T12:46:36.905Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 11 (0.2.4) healthy after 8 s, still healthy 60 s later; updated to revision 12 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 12 healthy after 4 s, still healthy 60 s later.",
       "Digest of kt resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/kt-stores:0.4.0); image config: ExposedPorts 8001/tcp,8002/tcp, Volumes none, User node.",
-      "Digest of qdrant resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; qdrant/qdrant:v1.21.0); image config: ExposedPorts 6333/tcp,6334/tcp, Volumes none, User 0:0."
+      "Digest of qdrant resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; qdrant/qdrant:v1.21.0); image config: ExposedPorts 6333/tcp,6334/tcp, Volumes none, User 0:0.",
+      "Smoke run 2026-12-28T16:41:08.707Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 12 (0.2.4) healthy after 7 s, still healthy 60 s later; updated to revision 13 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 13 healthy after 4 s, still healthy 60 s later."
     ]
   },
   "assets": {
