@@ -1,7 +1,7 @@
 # Automatic upstream updates (Harbor decision 175): every day, find newer releases of the apps' images, move
 # each app to its newest one in a copy of the catalog, and prove it on a real Docker host before anything lands.
 #
-# Three jobs:
+# Four jobs:
 #   find   read-only. With the LATEST published Harbor release (like ci.yml), `pnpm catalog:upstream check` lists
 #          the apps whose images have newer tags of the same shape (updates.json holds services back, skips apps,
 #          narrows tags; infrastructure services and databases stay on their major). Updates that already have
@@ -13,7 +13,8 @@
 #          update it to the new one (no rollback, still healthy a minute later), then a fresh install. A pass is
 #          recorded as the package's qualification (--record). The result leaves as an artifact: a patch of
 #          apps/<id>/ and a small JSON summary. Nothing is pushed from here.
-#   land   the only job that may write: no Harbor checkout, no install, no package code; only git, jq and gh.
+#   report keeps one issue with the newer majors the bot left alone, and why (updates.json, or a database's major).
+#   land   the only job that may write to the repository: no Harbor checkout, no install, no package code; only git, jq and gh.
 #          For each result: a patch that touches anything but plain files under apps/<id>/ is refused. A passed
 #          patch or minor update is committed to main (index.json's revision set with jq); a passed major
 #          update (0.x minor counts as major) goes to branch updates/<id> as a pull request for a person to
@@ -125,8 +126,17 @@ jobs:
             [[ "$ONLY" =~ ^[a-z][a-z0-9-]*(,[a-z][a-z0-9-]*)*$ ]] || { echo "::error::only must be app ids separated by commas"; exit 1; }
             only=(--only "$ONLY")
           fi
-          pnpm -s catalog:upstream check --catalog "$GITHUB_WORKSPACE/apps" --policy "$GITHUB_WORKSPACE/updates.json" "${only[@]}" --json "$RUNNER_TEMP/found.json"
+          pnpm -s catalog:upstream check --catalog "$GITHUB_WORKSPACE/apps" --policy "$GITHUB_WORKSPACE/updates.json" "${only[@]}" --json "$RUNNER_TEMP/found.json" --report "$RUNNER_TEMP/skipped.md"
           jq -r '.errors[] | "::warning::\(.id): could not check: \(.message)"' "$RUNNER_TEMP/found.json"
+          # newer majors this run did not take, and why (Harbor 0.58.0 and newer write it)
+          [[ -s "$RUNNER_TEMP/skipped.md" ]] && cat "$RUNNER_TEMP/skipped.md" >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: ${{ !inputs.only }} # a run for a few apps does not know the others
+        with:
+          name: skipped-majors
+          path: ${{ runner.temp }}/skipped.md
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Leave out what is already proposed; pick this run's apps
         id: pick
         env:
@@ -292,6 +302,33 @@ jobs:
           name: update-${{ matrix.id }}
           path: ${{ runner.temp }}/out/
           retention-days: 14
+
+  # One open issue always holds the newest list of majors that nobody took: a person decides about those.
+  report:
+    needs: find
+    if: ${{ !inputs.only && !inputs.dry_run }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: skipped-majors
+          merge-multiple: true
+          path: ${{ runner.temp }}/report
+      - name: Write the list into its issue
+        run: |
+          file="$RUNNER_TEMP/report/skipped.md"
+          if [[ ! -s "$file" ]]; then echo "no list in this run"; exit 0; fi
+          { cat "$file"; echo; echo "<!-- harbor-skipped-majors -->"; } | head -c 60000 > "$RUNNER_TEMP/body.md"
+          gh label create major-waiting --color fbca04 --description "Newer major versions the update bot did not take (updates.yml)" --force > /dev/null || true
+          n=$(gh issue list --state open --label major-waiting --limit 1 --json number --jq '.[0].number // empty')
+          if [[ -n "$n" ]]; then gh issue edit "$n" --body-file "$RUNNER_TEMP/body.md" > /dev/null
+          else gh issue create --title "Newer major versions that wait for a person" --label major-waiting --body-file "$RUNNER_TEMP/body.md" > /dev/null; fi
 
   land:
     needs: [find, try]
