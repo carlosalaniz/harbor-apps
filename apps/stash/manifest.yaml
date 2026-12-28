@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: stash
   name: Stash
-  description: Hoard everything. Find Anything.
+  description: "Save links, pictures and notes in one place and ask questions about them. An AI on this machine sorts everything; no account and no online AI is needed."
 release:
-  revision: "3"
+  revision: "4"
   version: "1.1.0-patch.1"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "Open Stash and paste a link or a note: that works at once. On the first start it downloads about 1.7 GB of AI models; sorting and questions work when the page says Ready."
 storage:
   - id: app
     composeVolume: app
@@ -38,7 +44,11 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Hoard everything, find anything — your private on-device AI inbox
+  tagline: "Save anything, then ask where it was"
+  keywords: ["bookmarks", "read later", "save links", "notes", "ai search", "second brain", "screenshots", "pocket alternative"]
+  sizeHint: "About 1.5 GB to download, plus about 1.7 GB of AI models on the first start"
   category: ai
   developer: Stash
   website: https://github.com/savewithstash/stash
+  source: https://github.com/savewithstash/stash
+  releaseNotes: "Stash 1.1.0. New icon: the old one belonged to another app with the same name."

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "stash",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bfeb33dbd5ba7c51fa476485316acf6e6eb2417482265b46036991dc3fd37a43"
+      "sha256": "4b7e4005f0bbd6fb55360564a9f354f7ef0eb5d23409b9f8e7609ebe07a6c5ab"
     },
     "compose.yaml": {
       "sha256": "7de7ea0a46582677b9d9fa0b32e9c2493309aec44645a4b3032034ee6790a71b"
     },
     "README.md": {
-      "sha256": "7b0bebaa2ec12bc936d1c92883416a20022fdc4156e4af0b83555fea6f15385c"
+      "sha256": "11399670c8b775f903698b5b4faf61b7e7efa856801ef5255d00da4a522aafad"
     }
   },
   "images": {
@@ -44,7 +44,7 @@
   },
   "assets": {
     "icon.png": {
-      "sha256": "6ac4df548a902abe6c8382ae059bc6666a347b4dcb26f3107e73203b3b7e4b14"
+      "sha256": "ed6720ba2418ee580a74d10338951a18f5c3946f5bdd95bf115953424a8bcc95"
     }
   }
 }
