@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "convertx",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "6ea54ef355a916dcbb5b2353eb60625e42d65896f6ca3cb59c387b9bb30a811c"
+      "sha256": "e25ec1c219fb6cdaf43f25e84fcc44a2ef59400b6fbc56ff45ff7be6df17aadb"
     },
     "compose.yaml": {
       "sha256": "3d45273a92f25b4ce1322bc10e9b48a8d3c6645391af60b327434beed78a99ff"
     },
     "README.md": {
-      "sha256": "9c21f66b9c2b8eb0cca247727ce3068ae9ff9dfd63ac8e16ac2079c1225178db"
+      "sha256": "422edb50cc01513f1ddf32a2d551841dcd84fd4e49e675767be8ecda8d80545a"
     }
   },
   "images": {

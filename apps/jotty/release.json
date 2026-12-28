@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "jotty",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "95ac222800433f189ce164126158aa168035c522d52cc11c4f12904e030249f7"
+      "sha256": "85b713b7614d0f40df8029e581119b4b5746d162463eab6e14d8d0f622fa9bfb"
     },
     "compose.yaml": {
       "sha256": "d1d70919384cba7fd31616ba5887508a535811cd935da413331d5505cd96c3da"
     },
     "README.md": {
-      "sha256": "c914ebca662fc3044c34c2d47661ea1ba20c9fcded4591363766ae46c5a9ebdb"
+      "sha256": "8dd12f518ada764da17cec868612863e6bb5b7bbf18bb8856388ce1b04766b89"
     }
   },
   "images": {

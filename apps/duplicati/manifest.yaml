@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: duplicati
   name: Duplicati
-  description: Store securely encrypted backups in the cloud!
+  description: "Makes locked copies of your files and sends them somewhere else: Google Drive, OneDrive, Dropbox, another computer or a rented server."
 release:
-  revision: "5"
+  revision: "6"
   version: "2.4.1.2"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,17 +32,20 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Enter the password Harbor showed after install. Then press Add backup, choose /umbrel as what to save (that is your folder) and choose where the copy goes."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /data (duplicati)
+    purpose: "Your backup jobs, their settings and the record of what was saved"
     retention: retain
   - id: storage
     composeVolume: storage
-    purpose: Data at /umbrel (duplicati)
+    purpose: "The files to back up, or a place for backups. Duplicati calls it /umbrel"
     retention: retain
     external:
-      hint: "Optional: a folder on this machine to use for /umbrel, such as a folder on a large drive"
+      hint: "Optional: the folder with the files you want to back up. Inside Duplicati it is called /umbrel."
       required: false
 secrets:
   - id: app-password
@@ -50,7 +58,10 @@ secrets:
         environment: DUPLICATI__WEBSERVICE_PASSWORD
 presentation:
   icon: icon.png
-  tagline: Store securely encrypted backups in the cloud
+  tagline: "Locked backups of your files, kept somewhere else"
+  sizeHint: "About 200 MB to download"
   category: files
+  keywords: [backup, cloud backup, encrypted, google drive, onedrive, dropbox, restore]
   developer: Duplicati
   website: https://duplicati.com/
+  source: https://github.com/duplicati/duplicati

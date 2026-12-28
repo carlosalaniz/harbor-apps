@@ -67,7 +67,12 @@ package does not take an OpenAI key.
 
 ## Links
 
-- Website: https://karakeep.app
-- Documentation: https://docs.karakeep.app
+- Website: https://karakeep.com
+- Documentation: https://docs.karakeep.com
 - Source code: https://github.com/karakeep-app/karakeep (AGPL-3.0)
 - Help: https://github.com/karakeep-app/karakeep/issues
+
+## Pictures
+
+- The icon is `apps/mobile/assets/icon.png` from [the project's own repository](https://github.com/karakeep-app/karakeep).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

@@ -33,8 +33,8 @@ the templates). The first time you save (File → Save), pick a place under **Wh
 
 - **No login.** Anyone who can open the address can use the editor (they cannot see your browser-saved
   diagrams, which never leave your browser). That is fine on this machine, your home network or your
-  tailnet. On a public domain Harbor asks for a basic-auth password by default (shown once): keep it on,
-  and never publish with `--protect none` or through **Your own proxy**, which adds no password.
+  tailnet. Harbor puts its own password in front of new installs: keep it on if you
+  give the app a public address.
 - **Publish → Link** and **Embed → IFrame** (with or without Lightbox) open the diagram on this machine's
   main address, so they work only where that address can be reached. Changing the main address does not
   update links you already shared.
@@ -46,7 +46,7 @@ the templates). The first time you save (File → Save), pick a place under **Wh
   print dialog.
 - On plain http the editor works, but the system clipboard and saving straight back to a file need a secure
   address (secure LAN, Tailscale or a domain).
-- The image is large for a static editor (Tomcat and Java: a 400 MB download, about 1.3 GB on disk).
+- The image is large for a static editor (Tomcat and Java: a 230 MB download, about 1.3 GB on disk).
 - draw.io's team describes the `jgraph/drawio` image as a test version for trying draw.io out (they sell a
   production version), and rebuilds it every week from their current code, so `32.4.1` can contain changes
   made after that release. Harbor pins the build it tested by digest.
@@ -56,3 +56,8 @@ the templates). The first time you save (File → Save), pick a place under **Wh
 The draw.io code is Apache-2.0. Its icon sets, shape libraries and templates come with extra terms (no use in
 Atlassian products without permission). draw.io is a trademark of draw.io Ltd; this package is not made or
 endorsed by them.
+
+## Pictures
+
+- The icon is the same drawing as `draw-io.svg` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

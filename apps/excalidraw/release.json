@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "excalidraw",
-    "revision": "1"
+    "revision": "2"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f47f0408e1b4cc3f8d0edb4071982ea9b9b68c7d387c301f93041a726ca2a6e1"
+      "sha256": "2c0998dc261d666d8c98a3f62d2f4597a368ad5543861d0d875b810627e01757"
     },
     "compose.yaml": {
       "sha256": "a124871669ae72208b17a2ea1393a2c5e935bc3500e6518c78c2bd6c0a2d2176"
     },
     "README.md": {
-      "sha256": "e6108640cfdf5134ef00cf674cd2b2f287b93d8be6dc3d95dc3f7c9810e0f344"
+      "sha256": "7f605a1e3fd4ce90eb3e6ade181ac0a08394bedd73a0920e108d64fc88af6e5e"
     }
   },
   "images": {

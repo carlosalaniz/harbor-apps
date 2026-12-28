@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: dumbpad
   name: DumbPad
-  description: A Dumb Pad with collaborative editing, fuzzy search, & markdown preview functionality
+  description: "A plain notepad in your browser. Open it, type, and it is saved. Several people can write on the same page at once."
 release:
-  revision: "3"
+  revision: "4"
   version: "1.0.5-patch.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,7 +35,7 @@ ui:
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /app/data (web)
+    purpose: "Your notepads"
     retention: retain
 configuration:
   - service: web
@@ -39,7 +44,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: A notepad with collaborative editing, fuzzy search, & markdown preview
+  tagline: "A notepad that is just a notepad"
+  sizeHint: "About 62 MB to download"
   category: files
+  keywords: [notes, notepad, text, scratchpad, markdown, shared notes]
   developer: DumbWareio
   website: https://github.com/DumbWareio/DumbPad
+  source: https://github.com/DumbWareio/DumbPad

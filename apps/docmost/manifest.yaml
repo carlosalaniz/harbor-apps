@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: docmost
   name: Docmost
-  description: Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.
+  description: "A shared notebook for your family or team: pages inside pages, tables, drawings and comments, and several people can write at the same time."
 release:
-  revision: "4"
+  revision: "5"
   version: 0.96.0-patch.1
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -29,18 +34,21 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Docmost and create your workspace and your account right after the install: whoever does this first owns it."
 storage:
   - id: docmost-data
     composeVolume: docmost-data
-    purpose: Data at /app/data/storage (web)
+    purpose: "Pictures and files on your pages"
     retention: retain
   - id: db-data
     composeVolume: db-data
-    purpose: Data at /var/lib/postgresql/data (db)
+    purpose: "Your pages, comments and users"
     retention: retain
   - id: redis-data
     composeVolume: redis-data
-    purpose: Data at /data (redis)
+    purpose: "Short-lived working data"
     retention: retain
 secrets:
   - id: app-seed
@@ -60,7 +68,10 @@ presentation:
   gallery:
     - shot-1.jpg
     - shot-2.jpg
-  tagline: An collaborative wiki and documentation software
+  tagline: "One place for everything your team writes down"
+  sizeHint: "About 440 MB to download"
   category: files
+  keywords: [wiki, notes, documentation, notion, confluence, team, knowledge base]
   developer: Docmost, Inc.
   website: https://docmost.com/
+  source: https://github.com/docmost/docmost

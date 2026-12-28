@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: ghost
   name: Ghost
-  description: Independent technology for modern publishing, memberships, subscriptions and newsletters.
+  description: "Your own blog or newsletter: write in a clean editor, choose a design, let readers sign up and, if you like, pay."
 release:
-  revision: "20"
+  revision: "21"
   version: "6.85.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,14 +33,17 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Add /ghost to the end of the app's address and create your account right after the install: whoever does this first owns the site."
 storage:
   - id: content
     composeVolume: content
-    purpose: Data at /var/lib/ghost/content (web)
+    purpose: "Pictures, designs and files"
     retention: retain
   - id: db
     composeVolume: db
-    purpose: Data at /var/lib/mysql (db)
+    purpose: "Posts, pages, readers and settings"
     retention: retain
 configuration:
   - service: web
@@ -44,7 +52,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: A platform for creators to publish, grow, and monetize their content
+  tagline: "Your own blog and newsletter"
+  sizeHint: "About 450 MB to download"
   category: files
+  keywords: [blog, newsletter, website, writing, wordpress, substack, membership]
   developer: Ghost Foundation Ltd
   website: https://ghost.org/
+  source: https://github.com/TryGhost/Ghost

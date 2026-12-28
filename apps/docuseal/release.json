@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "docuseal",
-    "revision": "15"
+    "revision": "16"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "4bcbfa7725dcb6a4f6365905bc88b9b3fc888362bf4174d3ca00b4cb07bc5717"
+      "sha256": "cf1015daf2f40278445747cfadce1197f08d80466d8aadde8f05b585f88a9d10"
     },
     "compose.yaml": {
       "sha256": "aab4f1e59a2b804fa35f002789ecd989eeb4eb588055f0009e48a25c403c6b4c"
     },
     "README.md": {
-      "sha256": "76b59fad36b1e941f4ef438f71c1c1f460a4b281af6491185876b0803ded6d7e"
+      "sha256": "d533e096a9c13ae98ee09dfd4505d730077375d5c1186891de4c9ddc89c6bb06"
     }
   },
   "images": {

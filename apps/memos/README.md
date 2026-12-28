@@ -13,10 +13,12 @@ Lightweight, privacy-first note-taking: quick markdown memos with tags, search a
 
 ## First run
 
-1. Open the app and create the first account.
-
-## Notes
-
-- Memos renders a generated monogram in Harbor (no bundled logo).
+1. Open the app and create the first account. It becomes the administrator.
+2. In the settings, turn on **Disallow user registration**. Until then, anyone who can open the page can create an account.
 
 Upstream: https://usememos.com
+
+## Pictures
+
+- The icon was added on 12 October 2026. It came from the project's own repository or website, or from [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0); which one was not written down.
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "etherpad",
-    "revision": "24"
+    "revision": "25"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "6bc04bc3b202c5b077aeb4a2f0fcd0a57817e6deb73a6845eb2f1c730cef1f35"
+      "sha256": "83ec1d3b2e5644fe567a5776b89430bd4ca62ab91b6466260d94ca03c4e9e348"
     },
     "compose.yaml": {
       "sha256": "5894657c0e7dbcc25e204567fec831839f542b28e946d873eebfbc85780022b9"
     },
     "README.md": {
-      "sha256": "28e6189b1d623facf73bc068d7cf23637ca78408d0189a77fd5e91627ef77418"
+      "sha256": "dc0a07adf005286263836bc9b455063464006f5fc507b405eafeeab6bef33662"
     }
   },
   "images": {

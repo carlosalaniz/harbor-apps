@@ -1,22 +1,22 @@
-# Excalidraw (Harbor package)
+# Excalidraw
 
-Browser whiteboard served as a static site by the upstream `excalidraw/excalidraw` image
-(nginx on container port 80).
+A whiteboard for quick sketches and diagrams that look drawn by hand.
 
-## What this package provides
+## Good to know
 
-- One `web` service exposed on a loopback host port allocated by Harbor.
-- No persistent storage claims: drawings live in the browser (localStorage) and in files the
-  user exports. Removing the instance loses nothing server-side because nothing is stored server-side.
+- Nothing to set up: it opens straight on an empty board.
+- **Your drawing stays in this browser**, at the address you opened. Clearing the browser's data deletes it, and Harbor
+  backups do not hold it. Save the ones you want to keep as a file (menu, **Save to...**).
+- Drawing together live does not work here: that needs a second server that this package does not have.
+- There is no login. Harbor puts its own password in front of new installs.
 
-## What it does not provide
+## Links
 
-- No collaboration backend (`excalidraw-room`) and no server-side drawing storage. Live
-  collaboration links will not work. This package qualifies creating and exporting drawings only.
+- Website: https://excalidraw.com
+- Source code: https://github.com/excalidraw/excalidraw (MIT license)
+- Help: https://github.com/excalidraw/excalidraw/issues
 
-## Provenance
+## Pictures
 
-- Image: `excalidraw/excalidraw` Docker Hub tag `latest` at qualification time, pinned by digest in
-  `compose.yaml` and `release.json`. Upstream publishes only `latest` and `sha-<commit>` tags, so the
-  digest is the version identity here.
-- Platform: linux/amd64. License: MIT (upstream).
+- The icon was drawn for this catalog. It is not the logo of the project.
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

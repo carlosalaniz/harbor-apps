@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "dropgate-server",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "178ea8b6429f64c80b27f469089c37a3ab41d721a0203ede5741c5bc373438f4"
+      "sha256": "57aa8166bfc81e1b594379d89daeebd16426ebc51c4808417da687142f76bee6"
     },
     "compose.yaml": {
       "sha256": "5121259f1647e5719b6ea0c0a1c4dd0745d9aaabd1d1585f3b4390a40c3819b6"
     },
     "README.md": {
-      "sha256": "6825a5cf9fd251aeb8a5059a998e323774b00f0a2c15c3ade9eeaac3a1d4ad50"
+      "sha256": "244c10f50f2555330092ed7c13fcdf857538c6678e91e8f3338942a13d28459f"
     }
   },
   "images": {

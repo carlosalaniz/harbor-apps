@@ -3,14 +3,19 @@ kind: Application
 metadata:
   id: leafwiki
   name: LeafWiki
-  description: LeafWiki - Self-hosted wiki. Single Go binary, SQLite, Markdown on disk. No external database required.
+  description: "A small wiki for your own handbook: pages in a tree, written in Markdown and saved as plain files. It needs very little of the machine."
 provisionedCredentials:
   service: web
   passwordEnv: LEAFWIKI_ADMIN_PASSWORD
   username: admin
 release:
-  revision: "3"
+  revision: "4"
   version: "0.14.2"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -31,10 +36,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Sign in as admin with the password Harbor showed after install. Then create your first page."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /app/data (web)
+    purpose: "Your pages, pictures and users"
     retention: retain
 secrets:
   - id: app-seed
@@ -46,7 +54,10 @@ secrets:
         environment: LEAFWIKI_JWT_SECRET
 presentation:
   icon: icon.png
-  tagline: A real wiki app without the heavy stack
+  tagline: "A light wiki for the things you want to remember"
+  sizeHint: "About 23 MB to download"
   category: files
+  keywords: [wiki, notes, documentation, handbook, markdown, knowledge base]
   developer: perber
   website: https://leafwiki.com/
+  source: https://github.com/perber/leafwiki

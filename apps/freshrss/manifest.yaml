@@ -5,7 +5,12 @@ metadata:
   name: "FreshRSS"
   description: "Fast, self-hosted RSS and Atom feed reader with a clean web interface and mobile apps via its API."
 release:
-  revision: "6"
+  revision: "7"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -42,7 +47,9 @@ presentation:
   tagline: "Read the web on your terms"
   sizeHint: "About 150 MB"
   category: productivity
+  keywords: [rss, news, feeds, reader, blogs, feedly, podcasts]
+  recommended: true
   icon: icon.svg
   developer: "FreshRSS contributors"
   website: https://freshrss.org
-  releaseNotes: "FreshRSS 1.30.2; feeds refresh every 20 minutes."
+  releaseNotes: "FreshRSS 1.31.1. Articles are refreshed every 30 minutes by the built-in cron."

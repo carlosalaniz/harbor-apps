@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "drawio",
-    "revision": "11"
+    "revision": "12"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "86b9b19a69254cd4f9ca3085fa97062f241a3d14709bf28f3228b4ac5a58ee90"
+      "sha256": "1ead444815a74e0352f1ba8f4031fcb89b45793af0b8f55c670f73bea6f46431"
     },
     "compose.yaml": {
       "sha256": "20ddef4b36bd8482f236ae47058f7012c4ab52c793d35a7d3bb77e8d15f936a5"
     },
     "README.md": {
-      "sha256": "529034f435d8178afc500bb9eaf2609090f0a38ab312746ed37b047e9e5203cf"
+      "sha256": "68740721b3c22ea1b3a9d85e2b5fd00e9e5ba8dee19c1f7c454c63168b9bc3bd"
     }
   },
   "images": {

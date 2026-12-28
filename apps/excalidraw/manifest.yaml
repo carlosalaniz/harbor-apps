@@ -3,9 +3,14 @@ kind: Application
 metadata:
   id: excalidraw
   name: Excalidraw
-  description: Browser whiteboard
+  description: "A whiteboard for quick sketches that look drawn by hand. It opens on an empty board, and your drawing stays in your browser."
 release:
-  revision: "1"
+  revision: "2"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,6 +35,7 @@ presentation:
   tagline: Whiteboard for quick sketches and diagrams
   sizeHint: "About 50 MB"
   category: productivity
+  keywords: [whiteboard, drawing, sketch, diagram, miro, mindmap]
   icon: icon.svg
   developer: Excalidraw contributors
   website: https://excalidraw.com

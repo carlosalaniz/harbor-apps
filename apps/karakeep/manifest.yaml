@@ -5,8 +5,12 @@ metadata:
   name: "Karakeep"
   description: "Save links, notes, images and PDFs in one place. Karakeep keeps a copy of every page, makes it all searchable and can tag it for you with a local AI model."
 release:
-  revision: "1"
-  minHarbor: "0.30.0"
+  revision: "2"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -78,8 +82,9 @@ presentation:
   tagline: "Save anything, find it again"
   sizeHint: "About 1.1 GB to download and 1 GB of memory, plus everything you save"
   category: productivity
+  keywords: [bookmarks, read later, links, save articles, pocket, notes, ai tags]
   icon: icon.png
   developer: "Karakeep contributors"
-  website: https://karakeep.app
+  website: https://karakeep.com
   source: https://github.com/karakeep-app/karakeep
   releaseNotes: "Karakeep 0.33.2 with its headless Chrome 154.0.8037.57-r1 for page copies and Meilisearch v1.41.0 for search. AI tagging is optional, through the Ollama app."

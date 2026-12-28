@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "idrive",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "5a0f74cfccf4f0b9cb638429425d8d5fb8a38dca5f9891b3307fdbd4642f561f"
+      "sha256": "e6d3691a0f6dab59d69e508e45e2b67566bc65f80ba44235cd508995ff356cac"
     },
     "compose.yaml": {
       "sha256": "cf7a82de6a3f06ad79b9658f0374dd669943c28cab4f43911809092bc7f2dd0f"
     },
     "README.md": {
-      "sha256": "b2eeb90876d5d3960312050750f059d26fa622380a3df6da3da711c8af4f8ff7"
+      "sha256": "52d53a9cda13300e905f06a789008005460703f6e75f61aa900ae14a28e9d2ea"
     }
   },
   "images": {

@@ -5,10 +5,13 @@ metadata:
   name: "IDrive"
   description: "Back up your apps to your IDrive account (the personal backup plan). Harbor encrypts every backup first; this app sends it to IDrive and keeps no second copy on this machine."
 release:
-  revision: "3"
+  revision: "4"
   version: "0.1.2"
-  # provides.backupPlace (decision 227)
-  minHarbor: "0.54.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: false
@@ -68,8 +71,9 @@ presentation:
   tagline: "Your backups on IDrive, no second copy here"
   sizeHint: "About 250 MB with IDrive's client; up to 1 GB more while sending"
   category: files
+  keywords: [backup, cloud backup, idrive, restore, offsite]
   icon: icon.svg
   developer: "Harbor"
   website: https://github.com/carlosalaniz/harbor/tree/main/images/idrive
   source: https://github.com/carlosalaniz/harbor/tree/main/images/idrive
-  releaseNotes: "0.1.2: after an update the app finds its IDrive backup location again; before, the updated container had a new name and Settings → Backups answered 503. Needs Harbor 0.54.0."
+  releaseNotes: "0.1.2: after an update the app finds its IDrive backup location again; before, the updated container had a new name and Settings → Backups answered 503."

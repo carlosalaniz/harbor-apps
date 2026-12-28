@@ -22,3 +22,8 @@ Fast, self-hosted RSS and Atom feed reader with a clean web interface and mobile
 - Mobile apps can use the Google Reader compatible API once you enable it in settings and publish the app.
 
 Upstream: https://freshrss.org
+
+## Pictures
+
+- The shape of the icon is the one in [Simple Icons](https://simpleicons.org) (CC0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: jotty
   name: Jotty
-  description: Lightweight but powerful alternative for managing your personal, file based, notes and checklists.
+  description: "Checklists and notes for you and your family. You can share a list, sort tasks on a board and lock private notes."
 release:
-  revision: "6"
+  revision: "7"
   version: "1.32.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,22 +32,28 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Jotty and create your account right after the install. The first one is the administrator and adds the others."
 storage:
   - id: app
     composeVolume: app
-    purpose: Data at /app/data (web)
+    purpose: "Your lists, notes and users"
     retention: retain
   - id: config
     composeVolume: config
-    purpose: Data at /app/config (web)
+    purpose: "Settings and your own themes"
     retention: retain
   - id: cache
     composeVolume: cache
-    purpose: Data at /app/.next/cache (web)
+    purpose: "Short-lived working data"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A simple app, for your checklists and notes
+  tagline: "Checklists and notes for the whole house"
+  sizeHint: "About 240 MB to download"
   category: files
+  keywords: [todo, checklist, notes, shopping list, tasks, kanban, keep]
   developer: fccview
   website: https://jotty.page
+  source: https://github.com/fccview/jotty

@@ -3,9 +3,14 @@ kind: Application
 metadata:
   id: bentopdf
   name: BentoPDF
-  description: Browser PDF tools
+  description: "Merge, split, sign, shrink and convert PDF files in your browser. Your files never leave your computer."
 release:
-  revision: "4"
+  revision: "5"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,8 +33,9 @@ ui:
   primaryEndpoint: web
 presentation:
   tagline: Merge, split and convert PDFs in your browser
-  sizeHint: "About 100 MB"
+  sizeHint: "About 160 MB to download"
   category: files
+  keywords: [pdf, merge pdf, split pdf, compress pdf, convert, sign, acrobat]
   icon: icon.svg
   developer: alam00000
   website: https://github.com/alam00000/bentopdf

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "docmost",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "4293e5619dac44c0c935d549b18c7de45362d8eefdb0f01eb8c5748b8c56de45"
+      "sha256": "31787709c99a072538e8fa78af66fe99d83566679f6a2af00a9a6932977626c5"
     },
     "compose.yaml": {
       "sha256": "58eb9d48f95ee46b23491b15fb1a2f79e5841733cc35a9e246da2efadd464289"
     },
     "README.md": {
-      "sha256": "835e5588d5159c573eff9e6d1b8b3d43b39aad81fe5ddc90da2d3cc3832b355b"
+      "sha256": "ab48a3178639e46a6cbdb4e3c8d18b5b66b18e59495de2bff8edd27848e40f9d"
     }
   },
   "images": {

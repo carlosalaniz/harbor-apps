@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "freshrss",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "31140189c26120b67d8772af1349c1f5ac74d56e7c5a68e0dcf5bb2560e50684"
+      "sha256": "833eacb0f01c6bb5bc097619d97d287eaaf5005cb3c8ac1243b5b5095731c709"
     },
     "compose.yaml": {
       "sha256": "1fa165de3d1949c65134c7f64d786a8db65cd0fa324aa8903a4565488b3c02c9"
     },
     "README.md": {
-      "sha256": "b4d5c18b83fa4bf28918bdef1dbb07db754ebdea22c925b3aa36196128beb5fb"
+      "sha256": "3d48957832468e5e855d6eacec65d90fadc2f0e85ab0fef03399918abeba4dd9"
     }
   },
   "images": {

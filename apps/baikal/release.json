@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "baikal",
-    "revision": "7"
+    "revision": "8"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1441be03f0d6b6f6c0c4758c6c70a32fda37e4b1e745f520faf1ee4c70a8010a"
+      "sha256": "d55576f6433f0d570904a65c4f906c10151bf09364683ab925ca50e17d46e46c"
     },
     "compose.yaml": {
       "sha256": "af4c827cf1d57eab1a7b1d97c1fa9f648ecd966065128ed99fb9d3c5ba42fd13"
     },
     "README.md": {
-      "sha256": "f0c02a74d89e9bb9ef06d1dc52580e22e7a19846c52bb1446d58b16b37a770f9"
+      "sha256": "a4df17ba506f173c3ea2399fdee4bb0a712ef21419189b62367c2858e0c65a11"
     }
   },
   "images": {

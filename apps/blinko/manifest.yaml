@@ -3,11 +3,15 @@ kind: Application
 metadata:
   id: blinko
   name: Blinko
-  description: An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
+  description: "Catch a thought in seconds and find it again later. Notes are small cards with tags, and an AI model you connect can search them for you."
 release:
-  revision: "5"
+  revision: "6"
   version: "1.8.9-patch.1"
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -29,14 +33,17 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Blinko, press Sign Up and create your account right after the install. The first account is the administrator, and sign-up closes after it."
 storage:
   - id: db
     composeVolume: db
-    purpose: Data at /var/lib/postgresql/data (db)
+    purpose: "Your notes, tags and users"
     retention: retain
   - id: app
     composeVolume: app
-    purpose: Data at /app/.blinko (app)
+    purpose: "Files you attached and settings"
     retention: retain
 secrets:
   - id: app-seed
@@ -57,7 +64,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: An AI-powered hub for your ideas and notes
+  tagline: "Catch a thought now, find it later"
+  sizeHint: "About 600 MB to download"
   category: files
+  keywords: [notes, ideas, journal, memo, ai notes, keep, evernote]
   developer: Blinko
-  website: https://blinko-demo.vercel.app/
+  website: https://blinko.space
+  source: https://github.com/blinkospace/blinko

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "duplicati",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "be12b0100e40b117cd7b13d3b01fed5a797e88b501a188c3127ddbf5e9282d8c"
+      "sha256": "4a34771c4415e876827e2c71ed95c4d5e1c4fd4c9d14faaa115b1e04d7fa11cb"
     },
     "compose.yaml": {
       "sha256": "d3142697227bde9a449a1d939d9d51cf4b5994e5ee1dca292b435f5c69dbe5f8"
     },
     "README.md": {
-      "sha256": "d079551c837f3143e359ef70b67ae0572ff3d5fb13525d81c75f12e99bbc75a3"
+      "sha256": "36ee396de90a39a08ecc437dba82f448fc47ed9b01223a335d01d123835dca52"
     }
   },
   "images": {

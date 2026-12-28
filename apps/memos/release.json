@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "memos",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "69a7910a26b05cb0b8e5a37e18215426c9ca3a8af183b983c086fc893042eec8"
+      "sha256": "5edc75a503bdd0e9d71c8cc8580311ad853e792a2024a859ded5710e380a4100"
     },
     "compose.yaml": {
       "sha256": "e5bcc5492cd02f3866bb218b40cd5d0a47f0338f22f44f6130026992f105dfb4"
     },
     "README.md": {
-      "sha256": "9ea3c5e51d3567b9b2bef71fe72ecf86dfbdb2e6849d31273d2b2cc668632454"
+      "sha256": "4a3ee734f603f74840d4d3d7813d6f6f199fd4327ddeff11a89c9caeea2590c0"
     }
   },
   "images": {
