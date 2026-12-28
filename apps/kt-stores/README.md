@@ -12,8 +12,9 @@ and tags, so an agent picks the right one without searching everything.
   document's sections. Scanned or garbled PDF pages can be read with OCR, which is off until you turn it on in
   Settings (Mistral OCR through OpenRouter, about $2 per 1,000 pages; Settings shows how many pages are waiting).
 - **Images become searchable text.** A model you choose writes what each image shows, such as a table for a price list or
-  a description for a photo. Readings it is unsure of wait for you on the **Reviews** page while indexing continues. Off
-  until you turn it on in Settings, which shows roughly what an image costs.
+  a description for a photo. An image waits for you on the **Reviews** page when a price or another number could not be
+  read, or its text looks wrong, while indexing continues. Off until you turn it on in Settings, which shows roughly
+  what an image costs.
 - **Chats are searchable too.** Apps and agents can add messages from any platform, and you can search them by
   conversation, sender and date.
 - **Follow the progress** across every store in Activity. Indexing continues with the page closed, and after a restart.

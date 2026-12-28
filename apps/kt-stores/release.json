@@ -2,28 +2,28 @@
   "schemaVersion": 1,
   "package": {
     "id": "kt-stores",
-    "revision": "13"
+    "revision": "14"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bf90896e27bd72a88be22b94f1fcfcf0dee9ca10d8b35d3103bd4998da3c781a"
+      "sha256": "3dcc2d7c378d2a0bd663e90777a6406d8379d8c37299314768e45c93567f1958"
     },
     "compose.yaml": {
-      "sha256": "54e4576e9431c569fa152be2393fe18b85aa742e8eb72cf0d634fae0a09f79a9"
+      "sha256": "a7bf13fbc07754587868e2412a93b0feda367f5e02854c2e09fc30238aecfbfa"
     },
     "README.md": {
-      "sha256": "82c748f970f5d21e038d2604ac5c1b85cfdad5ffae4bc141a3ba7c5ff69ce790"
+      "sha256": "48c7e5992ece7e3651a65fca4f9ca96f8a799cb034a7c0874281e80d5b8268ba"
     }
   },
   "images": {
     "kt": {
-      "reference": "ghcr.io/carlosalaniz/kt-stores@sha256:c551b7525d00892b8e74ab8f3ea0662769fca8991a2b23a00bf3298a697c78a3",
+      "reference": "ghcr.io/carlosalaniz/kt-stores@sha256:5c40cff1fe13644301cbe42ff9dc713b5a7ec13f5f0377f7a76d1b43077db53b",
       "repository": "ghcr.io/carlosalaniz/kt-stores",
-      "tag": "0.4.0",
+      "tag": "0.4.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:1b8eae35f9412e56c39253102f96be2bdccf133c2d43eb7c9f6a65d794267d05",
-      "appVersion": "0.4.0",
-      "imageCreated": "2026-12-28T16:22:19Z",
+      "platformDigest": "sha256:3d0939d9e2d74ed50739f6ad419c10a4261eb0afcef18653f1990c2cf9f6e1ce",
+      "appVersion": "0.4.1",
+      "imageCreated": "2026-12-28T19:08:17Z",
       "source": "https://ghcr.io/carlosalaniz/kt-stores"
     },
     "qdrant": {
@@ -45,13 +45,13 @@
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "kt": "0.4.0",
+      "kt": "0.4.1",
       "qdrant": "1.21.0"
     },
     "notes": [
-      "Digest of kt resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/kt-stores:0.4.0); image config: ExposedPorts 8001/tcp,8002/tcp, Volumes none, User node.",
+      "Digest of kt resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/kt-stores:0.4.1); image config: ExposedPorts 8001/tcp,8002/tcp, Volumes none, User node.",
       "Digest of qdrant resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; qdrant/qdrant:v1.21.0); image config: ExposedPorts 6333/tcp,6334/tcp, Volumes none, User 0:0.",
-      "Smoke run 2026-12-28T16:41:08.707Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 12 (0.2.4) healthy after 7 s, still healthy 60 s later; updated to revision 13 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 13 healthy after 4 s, still healthy 60 s later."
+      "Smoke run 2026-12-28T19:17:28.871Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 13 (0.4.0) healthy after 6 s, still healthy 60 s later; updated to revision 14 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 14 healthy after 4 s, still healthy 60 s later."
     ]
   },
   "assets": {
