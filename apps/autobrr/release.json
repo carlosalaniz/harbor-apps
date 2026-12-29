@@ -29,7 +29,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-24",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -39,7 +39,8 @@
     },
     "notes": [
       "Digest of web resolved 2026-12-24 via registry API (scripts/catalog-pin.mjs; ghcr.io/autobrr/autobrr:v1.94.0); image config: ExposedPorts 7474/tcp, Volumes /config, User root.",
-      "Smoke run 2026-12-24T12:43:31.277Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (1.93.0) healthy after 2 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 9 healthy after 1 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T16:09:16.045Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (1.94.0) healthy after 2 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 10 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {
