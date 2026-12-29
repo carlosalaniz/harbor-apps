@@ -1,6 +1,6 @@
 services:
   server:
-    image: linuxserver/wikijs@sha256:c85bd3099014aee55bbffcf02008c11d68b9f503187b34c9eabe584bd4ff6ab0 # tag: 2.5.317
+    image: linuxserver/wikijs@sha256:155f27aa5afba9e902c8dc22646d4add8b3149df67982df0c85248197ef8f776 # tag: 2.5.318
     volumes:
       - {type: volume, source: data, target: "/data"}
       - {type: volume, source: repo, target: "/app/wiki/data/repo"}

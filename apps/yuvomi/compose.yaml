@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/ulsklyc/yuvomi@sha256:08c58894a14e2317e92c479e1d009c30bad5e486f62687716cea1676558c305f # tag: 2.102.0
+    image: ghcr.io/ulsklyc/yuvomi@sha256:d14e0581cddd23bbe3edc93e4a0aa0c89420c319507f4319ce77b47d63aa2672 # tag: 2.103.0
     environment:
       NODE_ENV: production
       PORT: "3000"

@@ -5,8 +5,8 @@ metadata:
   name: WikiJS
   description: "A wiki for your family, club or team: write pages in the browser, link them together and find them with search."
 release:
-  revision: "5"
-  version: "2.5.317"
+  revision: "6"
+  version: "2.5.318"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml

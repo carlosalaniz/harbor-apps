@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "wikijs",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2fdc8f89459648b56609a2400d7427e51f1cc8e8b0d8b5107d270f2e2b444db8"
+      "sha256": "d936d90c018707dc5b3dd88d8afb141c97869b7ef1ba25887086fe9d8c4bef8c"
     },
     "compose.yaml": {
-      "sha256": "c882fe34fa9a0e4ae90a748c383eff82b46bf107feaea483db81ac8c2af99ae0"
+      "sha256": "e886c5d2781fc14fec3ef5ec05dc13a0c378ef0ad2123e9c574e91139c391063"
     },
     "README.md": {
       "sha256": "b29b752cee127a8f07d424d952b78096017720570a8b9984fd302cf4843d1147"
@@ -17,29 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/wikijs@sha256:c85bd3099014aee55bbffcf02008c11d68b9f503187b34c9eabe584bd4ff6ab0",
+      "reference": "linuxserver/wikijs@sha256:155f27aa5afba9e902c8dc22646d4add8b3149df67982df0c85248197ef8f776",
       "repository": "linuxserver/wikijs",
-      "tag": "2.5.317",
+      "tag": "2.5.318",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:104bed3992ee8860142e042f9e7090f48a0a64cc2a6f40f2afa6460175cb1cd4",
-      "appVersion": "2.5.317",
-      "imageCreated": "2026-10-26T13:50:04Z",
+      "platformDigest": "sha256:50a00c7f307094e3f8318b82c284a939b68b2a733fd2b35847cc42757f5be076",
+      "appVersion": "2.5.318",
+      "imageCreated": "2026-12-26T19:40:31Z",
       "source": "https://hub.docker.com/r/linuxserver/wikijs"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-27",
-    "node": "v24.21.0",
+    "date": "2026-12-29",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "2.5.317"
+      "server": "2.5.318"
     },
     "notes": [
-      "Digest of server resolved 2026-10-27 via registry API (scripts/catalog-pin.mjs; linuxserver/wikijs:2.5.317); image config: ExposedPorts 3000/tcp, Volumes /config, User root.",
-      "Smoke run 2026-10-27T05:43:59.782Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2.5.316) healthy after 4 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 4 healthy after 4 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-29 via registry API (scripts/catalog-pin.mjs; linuxserver/wikijs:2.5.318); image config: ExposedPorts 3000/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-29T13:42:39.270Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (2.5.317) healthy after 4 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 5 healthy after 3 s, still healthy 60 s later."
     ]
   },
   "assets": {

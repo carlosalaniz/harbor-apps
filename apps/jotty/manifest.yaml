@@ -5,8 +5,8 @@ metadata:
   name: Jotty
   description: "Checklists and notes for you and your family. You can share a list, sort tasks on a board and lock private notes."
 release:
-  revision: "7"
-  version: "1.32.0"
+  revision: "8"
+  version: "1.33.0"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for

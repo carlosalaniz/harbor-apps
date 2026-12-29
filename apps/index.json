@@ -266,7 +266,7 @@
       "dir": "jellyfin"
     },
     "jotty": {
-      "revision": "7",
+      "revision": "8",
       "dir": "jotty"
     },
     "karakeep": {
@@ -618,7 +618,7 @@
       "dir": "whoogle-search"
     },
     "wikijs": {
-      "revision": "5",
+      "revision": "6",
       "dir": "wikijs"
     },
     "wingfit": {
@@ -642,7 +642,7 @@
       "dir": "yamtrack"
     },
     "yuvomi": {
-      "revision": "17",
+      "revision": "18",
       "dir": "yuvomi"
     },
     "zen": {
