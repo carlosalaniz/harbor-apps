@@ -41,7 +41,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Plan your trips on a map"
-  keywords: ["travel", "holiday", "trip planner", "itinerary", "map", "places", "vacation", "road trip"]
+  keywords: ["type: household", "travel", "holiday", "trip planner", "itinerary", "map", "places", "vacation", "road trip"]
   sizeHint: "About 100 MB to download"
   category: files
   developer: itskovacs

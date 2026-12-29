@@ -40,7 +40,7 @@ presentation:
   tagline: "Private chat and notes, with no account"
   sizeHint: "About 25 MB to download"
   category: other
-  keywords: [chat, encrypted, messenger, notes, passwords, bookmarks, private]
+  keywords: ["type: chat", chat, encrypted, messenger, notes, passwords, bookmarks, private]
   developer: besoeasy
   website: https://gupt.app
   source: https://github.com/besoeasy/gupt

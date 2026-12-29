@@ -42,7 +42,7 @@ presentation:
   tagline: "Know when money moves on your Bitcoin addresses"
   sizeHint: "About 98 MB to download"
   category: finance
-  keywords: [bitcoin, address, watch, alerts, telegram, mempool, crypto]
+  keywords: ["type: bitcoin", bitcoin, address, watch, alerts, telegram, mempool, crypto]
   developer: Zap-O-Matic
   website: https://github.com/zapomatic/bitwatch
   source: https://github.com/zapomatic/bitwatch

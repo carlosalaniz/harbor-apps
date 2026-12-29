@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "Try Cashu digital cash in the browser"
-  keywords: ["cashu", "bitcoin", "ecash", "wallet", "lightning", "sats", "crypto"]
+  keywords: ["type: bitcoin", "cashu", "bitcoin", "ecash", "wallet", "lightning", "sats", "crypto"]
   sizeHint: "About 82 MB to download"
   category: finance
   developer: gandlafbtc

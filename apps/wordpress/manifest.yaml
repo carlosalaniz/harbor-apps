@@ -46,7 +46,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Your own website or blog"
-  keywords: ["website", "blog", "cms", "homepage", "web page", "woocommerce", "site builder", "publish"]
+  keywords: ["type: work", "website", "blog", "cms", "homepage", "web page", "woocommerce", "site builder", "publish"]
   sizeHint: "About 390 MB to download, plus your pictures and plugins"
   category: other
   developer: WordPress

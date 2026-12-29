@@ -54,7 +54,7 @@ configuration:
 presentation:
   icon: icon.png
   tagline: "Keep receipts and contracts, find them later"
-  keywords: ["documents", "receipts", "warranty", "contracts", "archive", "scan", "paperwork", "pdf"]
+  keywords: ["type: documents", "documents", "receipts", "warranty", "contracts", "archive", "scan", "paperwork", "pdf"]
   sizeHint: "About 310 MB to download, plus your documents"
   category: files
   developer: Papra

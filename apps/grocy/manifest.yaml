@@ -49,7 +49,7 @@ presentation:
   tagline: "What is in the kitchen, and what you need to buy"
   sizeHint: "About 88 MB to download"
   category: files
-  keywords: [groceries, shopping list, pantry, recipes, chores, household, expiry date, meal plan]
+  keywords: ["type: household", groceries, shopping list, pantry, recipes, chores, household, expiry date, meal plan]
   developer: Grocy
   website: https://grocy.info/
   source: https://github.com/grocy/grocy

@@ -58,7 +58,7 @@ presentation:
   tagline: "See how your Bitcoin buys are doing"
   sizeHint: "About 190 MB to download"
   category: finance
-  keywords: [bitcoin, portfolio, investment, profit, dca, crypto, tracker]
+  keywords: ["type: bitcoin", bitcoin, portfolio, investment, profit, dca, crypto, tracker]
   developer: wilqq-the
   website: https://github.com/wilqq-the/BTC-Tracker
   source: https://github.com/wilqq-the/BTC-Tracker

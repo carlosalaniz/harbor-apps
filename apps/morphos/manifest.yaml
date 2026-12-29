@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "Convert pictures without an online service"
-  keywords: ["convert image", "png to jpg", "webp", "image converter", "picture format", "photo converter"]
+  keywords: ["type: documents", "convert image", "png to jpg", "webp", "image converter", "picture format", "photo converter"]
   sizeHint: "About 780 MB to download"
   category: files
   developer: Dan Vergara

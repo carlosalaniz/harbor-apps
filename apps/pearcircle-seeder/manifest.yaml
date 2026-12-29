@@ -41,7 +41,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Keeps your PearCircle family map online"
-  keywords: ["location sharing", "family", "find my", "life360 alternative", "gps", "phone tracker", "pearcircle"]
+  keywords: ["type: household", "location sharing", "family", "find my", "life360 alternative", "gps", "phone tracker", "pearcircle"]
   sizeHint: "About 120 MB to download"
   category: network
   developer: PeerLoom

@@ -46,7 +46,7 @@ presentation:
   tagline: "Watch your Bitaxe miners and get told when one needs you"
   sizeHint: "About 130 MB to download"
   category: finance
-  keywords: [bitaxe, miner, bitcoin mining, hashrate, temperature, monitoring, discord alerts]
+  keywords: ["type: bitcoin", bitaxe, miner, bitcoin mining, hashrate, temperature, monitoring, discord alerts]
   developer: Zach Price
   website: https://github.com/zachchan105/bitaxe-sentry
   source: https://github.com/zachchan105/bitaxe-sentry

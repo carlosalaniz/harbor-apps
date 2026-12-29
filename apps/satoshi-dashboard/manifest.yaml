@@ -38,7 +38,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Bitcoin price and network at a glance"
-  keywords: ["bitcoin", "btc price", "crypto", "mempool", "fees", "charts", "lightning"]
+  keywords: ["type: bitcoin", "bitcoin", "btc price", "crypto", "mempool", "fees", "charts", "lightning"]
   sizeHint: "About 100 MB to download"
   category: finance
   developer: Satoshi-Dashboard

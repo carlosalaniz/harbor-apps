@@ -53,7 +53,7 @@ presentation:
   tagline: "Build your own small apps without much code"
   sizeHint: "About 1.2 GB to download"
   category: developer
-  keywords: [no code, low code, forms, database, internal tools, airtable, automation]
+  keywords: ["type: work", no code, low code, forms, database, internal tools, airtable, automation]
   developer: Budibase
   website: https://budibase.com
   source: https://github.com/Budibase/budibase

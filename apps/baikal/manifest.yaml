@@ -49,7 +49,7 @@ presentation:
   tagline: "Your calendar and contacts, without Google or Apple"
   sizeHint: "About 92 MB to download"
   category: network
-  keywords: [calendar, contacts, caldav, carddav, sync, google calendar, icloud, address book]
+  keywords: ["type: household", calendar, contacts, caldav, carddav, sync, google calendar, icloud, address book]
   developer: fruux GmbH
   website: https://sabre.io/baikal/
   source: https://github.com/sabre-io/Baikal

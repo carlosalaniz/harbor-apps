@@ -82,7 +82,7 @@ presentation:
   tagline: "Save anything, find it again"
   sizeHint: "About 1.1 GB to download and 1 GB of memory, plus everything you save"
   category: productivity
-  keywords: [bookmarks, read later, links, save articles, pocket, notes, ai tags]
+  keywords: ["type: start-pages", bookmarks, read later, links, save articles, pocket, notes, ai tags]
   icon: icon.png
   developer: "Karakeep contributors"
   website: https://karakeep.com

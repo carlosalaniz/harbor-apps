@@ -54,7 +54,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "The logbook for your ham radio contacts"
-  keywords: ["ham radio", "amateur radio", "qso", "logbook", "call sign", "cloudlog", "adif"]
+  keywords: ["type: work", "ham radio", "amateur radio", "qso", "logbook", "call sign", "cloudlog", "adif"]
   sizeHint: "About 380 MB to download"
   category: other
   developer: DF2ET, DJ7NT, HB9HIL, LA8AJA

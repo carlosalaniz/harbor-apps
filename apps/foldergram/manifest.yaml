@@ -57,7 +57,7 @@ presentation:
   tagline: "Your photos as a private feed"
   sizeHint: "About 350 MB to download, plus your photos"
   category: files
-  keywords: [photos, gallery, instagram, videos, pictures, album, immich]
+  keywords: ["type: photos", photos, gallery, instagram, videos, pictures, album, immich]
   developer: Sajjad Ali
   website: https://foldergram.app
   source: https://github.com/foldergram/foldergram

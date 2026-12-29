@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "Everyday tools for pictures, PDFs and text"
-  keywords: ["pdf", "merge pdf", "split pdf", "resize image", "video trimmer", "text tools", "converter", "calculator"]
+  keywords: ["type: documents", "pdf", "merge pdf", "split pdf", "resize image", "video trimmer", "text tools", "converter", "calculator"]
   sizeHint: "About 31 MB to download"
   category: files
   developer: Ibrahima Gaye Coulibaly

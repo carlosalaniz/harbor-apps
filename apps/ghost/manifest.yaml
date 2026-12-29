@@ -55,7 +55,7 @@ presentation:
   tagline: "Your own blog and newsletter"
   sizeHint: "About 450 MB to download"
   category: files
-  keywords: [blog, newsletter, website, writing, wordpress, substack, membership]
+  keywords: ["type: work", blog, newsletter, website, writing, wordpress, substack, membership]
   developer: Ghost Foundation Ltd
   website: https://ghost.org/
   source: https://github.com/TryGhost/Ghost

@@ -47,7 +47,7 @@ presentation:
   tagline: "Read the web on your terms"
   sizeHint: "About 150 MB"
   category: productivity
-  keywords: [rss, news, feeds, reader, blogs, feedly, podcasts]
+  keywords: ["type: start-pages", rss, news, feeds, reader, blogs, feedly, podcasts]
   recommended: true
   icon: icon.svg
   developer: "FreshRSS contributors"

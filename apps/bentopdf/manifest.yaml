@@ -35,7 +35,7 @@ presentation:
   tagline: Merge, split and convert PDFs in your browser
   sizeHint: "About 160 MB to download"
   category: files
-  keywords: [pdf, merge pdf, split pdf, compress pdf, convert, sign, acrobat]
+  keywords: ["type: documents", pdf, merge pdf, split pdf, compress pdf, convert, sign, acrobat]
   icon: icon.svg
   developer: alam00000
   website: https://github.com/alam00000/bentopdf

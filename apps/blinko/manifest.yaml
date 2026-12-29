@@ -67,7 +67,7 @@ presentation:
   tagline: "Catch a thought now, find it later"
   sizeHint: "About 600 MB to download"
   category: files
-  keywords: [notes, ideas, journal, memo, ai notes, keep, evernote]
+  keywords: ["type: notes", notes, ideas, journal, memo, ai notes, keep, evernote]
   developer: Blinko
   website: https://blinko.space
   source: https://github.com/blinkospace/blinko

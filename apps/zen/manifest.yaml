@@ -45,7 +45,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "A calm place for your notes"
-  keywords: ["notes", "note taking", "markdown", "journal", "tags", "simple notes", "writing"]
+  keywords: ["type: notes", "notes", "note taking", "markdown", "journal", "tags", "simple notes", "writing"]
   sizeHint: "About 38 MB to download, plus your notes"
   category: files
   developer: Sheshbabu

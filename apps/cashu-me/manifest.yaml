@@ -40,7 +40,7 @@ presentation:
   tagline: "Send and receive Bitcoin as digital cash"
   sizeHint: "About 68 MB to download"
   category: finance
-  keywords: [bitcoin, ecash, cashu, wallet, lightning, payments]
+  keywords: ["type: bitcoin", bitcoin, ecash, cashu, wallet, lightning, payments]
   developer: cashubtc
   website: https://cashu.me
   source: https://github.com/cashubtc/cashu.me

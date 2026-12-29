@@ -57,7 +57,7 @@ presentation:
   tagline: "Know what you own and where it is"
   sizeHint: "About 51 MB to download"
   category: files
-  keywords: [inventory, household, warranty, receipts, insurance, storage, labels, belongings]
+  keywords: ["type: household", inventory, household, warranty, receipts, insurance, storage, labels, belongings]
   developer: SysAdmins Media
   website: https://homebox.software
   source: https://github.com/sysadminsmedia/homebox

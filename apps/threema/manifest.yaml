@@ -36,7 +36,7 @@ setup:
 presentation:
   icon: icon.png
   tagline: "Threema chats on your computer"
-  keywords: ["threema", "messenger", "chat", "web client", "qr code", "whatsapp alternative"]
+  keywords: ["type: chat", "threema", "messenger", "chat", "web client", "qr code", "whatsapp alternative"]
   sizeHint: "About 48 MB to download"
   category: files
   developer: Threema GmbH

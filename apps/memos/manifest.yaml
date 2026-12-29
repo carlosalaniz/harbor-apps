@@ -44,7 +44,7 @@ presentation:
   tagline: "Quick notes that stay yours"
   sizeHint: "About 100 MB, plus your attachments"
   category: productivity
-  keywords: [notes, journal, diary, memo, quick notes, twitter]
+  keywords: ["type: notes", notes, journal, diary, memo, quick notes, twitter]
   developer: "usememos"
   website: https://usememos.com
   releaseNotes: "Memos 0.30.0 with SQLite."

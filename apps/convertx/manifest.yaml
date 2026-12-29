@@ -45,7 +45,7 @@ presentation:
   tagline: "Turn almost any file into another format"
   sizeHint: "About 1.5 GB to download"
   category: files
-  keywords: [convert, file converter, heic to jpg, video converter, pdf, docx, mp4, images]
+  keywords: ["type: documents", convert, file converter, heic to jpg, video converter, pdf, docx, mp4, images]
   developer: Emrik Östling
   website: https://github.com/C4illin/ConvertX
   source: https://github.com/C4illin/ConvertX

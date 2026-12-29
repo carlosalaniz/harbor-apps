@@ -39,7 +39,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Read X (Twitter) without ads or scripts"
-  keywords: ["twitter", "x", "tweets", "twitter without account", "privacy", "twitter reader"]
+  keywords: ["type: chat", "twitter", "x", "tweets", "twitter without account", "privacy", "twitter reader"]
   sizeHint: "About 44 MB to download"
   category: other
   developer: Zedeus

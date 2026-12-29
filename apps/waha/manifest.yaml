@@ -72,7 +72,7 @@ configuration:
   - {service: api, environment: WAHA_BASE_URL, endpoint: web, format: origin}
 presentation:
   tagline: "WhatsApp for your automations, from your own machine"
-  keywords: ["whatsapp", "whatsapp api", "messages", "bot", "webhook", "n8n", "send whatsapp"]
+  keywords: ["type: chat", "whatsapp", "whatsapp api", "messages", "bot", "webhook", "n8n", "send whatsapp"]
   sizeHint: "About 800 MB, plus received files"
   category: automation
   icon: icon.png

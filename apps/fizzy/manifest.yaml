@@ -53,7 +53,7 @@ presentation:
   tagline: "Plans and tasks on a simple board"
   sizeHint: "About 210 MB to download"
   category: other
-  keywords: [kanban, tasks, todo, trello, project, board, planning]
+  keywords: ["type: work", kanban, tasks, todo, trello, project, board, planning]
   developer: 37signals
   website: https://www.fizzy.do
   source: https://github.com/basecamp/fizzy

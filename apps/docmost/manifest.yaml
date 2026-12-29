@@ -71,7 +71,7 @@ presentation:
   tagline: "One place for everything your team writes down"
   sizeHint: "About 440 MB to download"
   category: files
-  keywords: [wiki, notes, documentation, notion, confluence, team, knowledge base]
+  keywords: ["type: notes", wiki, notes, documentation, notion, confluence, team, knowledge base]
   developer: Docmost, Inc.
   website: https://docmost.com/
   source: https://github.com/docmost/docmost

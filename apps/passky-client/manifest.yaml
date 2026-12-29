@@ -36,7 +36,7 @@ setup:
 presentation:
   icon: icon.png
   tagline: "The web page for a Passky password server"
-  keywords: ["passky"]
+  keywords: ["type: security", "passky"]
   sizeHint: "About 20 MB to download"
   category: files
   developer: Rabbit Company LLC

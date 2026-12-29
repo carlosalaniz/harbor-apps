@@ -42,7 +42,7 @@ presentation:
   tagline: "Big buttons for the sites you use most"
   sizeHint: "About 53 MB to download"
   category: files
-  keywords: [dashboard, start page, bookmarks, links, launcher, home page]
+  keywords: ["type: start-pages", dashboard, start page, bookmarks, links, launcher, home page]
   developer: LinuxServer.io
   website: https://heimdall.site
   source: https://github.com/linuxserver/Heimdall

@@ -58,7 +58,7 @@ presentation:
   tagline: "Your e-books and comics in one library"
   sizeHint: "About 280 MB to download, plus your books"
   category: files
-  keywords: [ebooks, books, comics, epub, pdf, kobo, reader, library, calibre]
+  keywords: ["type: media", ebooks, books, comics, epub, pdf, kobo, reader, library, calibre]
   developer: BookLore
   website: https://github.com/booklore-app/booklore
   source: https://github.com/booklore-app/booklore

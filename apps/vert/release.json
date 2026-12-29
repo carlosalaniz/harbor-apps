@@ -6,7 +6,7 @@
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8d05ede3249578daac99b58555623b03a33b8346248550dba44e2883b6f73762"
+      "sha256": "2ca470c047d72c2127ca6d03f2bf379833bc5f45718ccedac0c141258b81c4b1"
     },
     "compose.yaml": {
       "sha256": "b689181fc7b606be7a3ab4584b132902f768671fd87e7f0f9bd4e369ef235072"

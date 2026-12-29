@@ -46,7 +46,7 @@ presentation:
   tagline: "A logbook for your car, from fuel to repairs"
   sizeHint: "About 120 MB to download"
   category: files
-  keywords: [car, vehicle, maintenance, fuel, mileage, service, repairs, motorcycle]
+  keywords: ["type: household", car, vehicle, maintenance, fuel, mileage, service, repairs, motorcycle]
   developer: Hargata Softworks
   website: https://lubelogger.com/
   source: https://github.com/hargata/lubelog

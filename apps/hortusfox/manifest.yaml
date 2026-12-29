@@ -74,7 +74,7 @@ presentation:
   tagline: "Look after your plants together"
   sizeHint: "About 430 MB to download"
   category: files
-  keywords: [plants, garden, watering, houseplants, reminder, flowers]
+  keywords: ["type: household", plants, garden, watering, houseplants, reminder, flowers]
   developer: Daniel Brendel
   website: https://www.hortusfox.com/
   source: https://github.com/danielbrendel/hortusfox-web

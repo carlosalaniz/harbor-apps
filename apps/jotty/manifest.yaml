@@ -53,7 +53,7 @@ presentation:
   tagline: "Checklists and notes for the whole house"
   sizeHint: "About 240 MB to download"
   category: files
-  keywords: [todo, checklist, notes, shopping list, tasks, kanban, keep]
+  keywords: ["type: notes", todo, checklist, notes, shopping list, tasks, kanban, keep]
   developer: fccview
   website: https://jotty.page
   source: https://github.com/fccview/jotty

@@ -48,7 +48,7 @@ presentation:
   tagline: "Wikipedia at home, even without internet"
   sizeHint: "About 26 MB to download, plus the libraries you add (Wikipedia can be over 100 GB)"
   category: files
-  keywords: [wikipedia, offline, encyclopedia, learning, school, books, zim]
+  keywords: ["type: start-pages", wikipedia, offline, encyclopedia, learning, school, books, zim]
   developer: Kiwix
   website: https://kiwix.org
   source: https://github.com/kiwix/kiwix-tools

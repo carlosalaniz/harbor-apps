@@ -50,7 +50,7 @@ presentation:
   tagline: "Get documents signed without paper"
   sizeHint: "About 420 MB to download"
   category: files
-  keywords: [signature, sign pdf, docusign, contract, forms, e-signature, documents]
+  keywords: ["type: documents", signature, sign pdf, docusign, contract, forms, e-signature, documents]
   developer: docusealco
   website: https://www.docuseal.com/
   source: https://github.com/docusealco/docuseal

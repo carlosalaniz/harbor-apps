@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "Move text from phone to computer"
-  keywords: ["clipboard", "copy paste", "send text", "phone to computer", "share link", "shared clipboard"]
+  keywords: ["type: sharing", "clipboard", "copy paste", "send text", "phone to computer", "share link", "shared clipboard"]
   sizeHint: "About 53 MB to download"
   category: network
   developer: egzola

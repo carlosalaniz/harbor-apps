@@ -41,7 +41,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Your workouts and personal records"
-  keywords: ["fitness", "workout", "gym", "training plan", "strength", "crossfit", "personal record", "smartwatch"]
+  keywords: ["type: household", "fitness", "workout", "gym", "training plan", "strength", "crossfit", "personal record", "smartwatch"]
   sizeHint: "About 91 MB to download"
   category: files
   developer: Kovacs

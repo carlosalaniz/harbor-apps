@@ -42,6 +42,6 @@ presentation:
   tagline: "Draw your network as a 3D-looking plan"
   sizeHint: "About 61 MB to download"
   category: network
-  keywords: [diagram, network map, drawing, isometric, plan, servers]
+  keywords: ["type: documents", diagram, network map, drawing, isometric, plan, servers]
   developer: stan-smith
   website: https://hub.docker.com/r/stnsmith/fossflow

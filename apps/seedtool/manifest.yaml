@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "Learn how Bitcoin wallet words work"
-  keywords: ["bitcoin", "seed", "recovery phrase", "wallet words", "bip39", "crypto", "mnemonic"]
+  keywords: ["type: bitcoin", "bitcoin", "seed", "recovery phrase", "wallet words", "bip39", "crypto", "mnemonic"]
   sizeHint: "About 29 MB to download"
   category: finance
   developer: BitcoinQnA

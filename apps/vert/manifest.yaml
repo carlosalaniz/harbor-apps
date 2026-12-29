@@ -42,7 +42,7 @@ configuration:
 presentation:
   icon: icon.png
   tagline: "Convert files inside your own browser"
-  keywords: ["convert", "file converter", "image converter", "audio converter", "heic", "mp3", "webp", "docx"]
+  keywords: ["type: documents", "convert", "file converter", "image converter", "audio converter", "heic", "mp3", "webp", "docx"]
   sizeHint: "About 49 MB to download"
   category: files
   developer: VERT

@@ -35,7 +35,7 @@ presentation:
   tagline: Whiteboard for quick sketches and diagrams
   sizeHint: "About 50 MB"
   category: productivity
-  keywords: [whiteboard, drawing, sketch, diagram, miro, mindmap]
+  keywords: ["type: documents", whiteboard, drawing, sketch, diagram, miro, mindmap]
   icon: icon.svg
   developer: Excalidraw contributors
   website: https://excalidraw.com

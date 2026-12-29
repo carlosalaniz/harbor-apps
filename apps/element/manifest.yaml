@@ -40,7 +40,7 @@ presentation:
   tagline: "Chat on the Matrix network from your browser"
   sizeHint: "About 71 MB to download"
   category: other
-  keywords: [chat, matrix, messenger, slack, whatsapp, group chat, discord]
+  keywords: ["type: chat", chat, matrix, messenger, slack, whatsapp, group chat, discord]
   developer: New Vector Ltd
   website: https://element.io
   source: https://github.com/element-hq/element-web

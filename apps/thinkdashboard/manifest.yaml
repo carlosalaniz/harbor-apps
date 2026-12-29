@@ -38,7 +38,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "A fast start page for your links"
-  keywords: ["bookmarks", "start page", "homepage", "dashboard", "links", "favourites", "shortcuts"]
+  keywords: ["type: start-pages", "bookmarks", "start page", "homepage", "dashboard", "links", "favourites", "shortcuts"]
   sizeHint: "About 13 MB to download"
   category: files
   developer: MatiasDesuu

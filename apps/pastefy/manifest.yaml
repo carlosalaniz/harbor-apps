@@ -44,7 +44,7 @@ configuration:
 presentation:
   icon: icon.png
   tagline: "Share text and code with a link"
-  keywords: ["pastebin", "paste", "share text", "code snippets", "gist", "snippet"]
+  keywords: ["type: sharing", "pastebin", "paste", "share text", "code snippets", "gist", "snippet"]
   sizeHint: "About 390 MB to download"
   category: developer
   developer: InteraApps

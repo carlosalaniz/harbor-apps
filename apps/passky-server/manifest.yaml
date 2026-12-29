@@ -45,7 +45,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Stores passwords for the Passky apps"
-  keywords: ["passky"]
+  keywords: ["type: security", "passky"]
   sizeHint: "About 130 MB to download"
   category: files
   developer: Rabbit Company LLC

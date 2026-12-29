@@ -48,7 +48,7 @@ configuration:
 presentation:
   icon: icon.png
   tagline: "Share pictures from your own machine"
-  keywords: ["image hosting", "imgur alternative", "share photos", "screenshots", "picture link", "sharex"]
+  keywords: ["type: photos", "image hosting", "imgur alternative", "share photos", "screenshots", "picture link", "sharex"]
   sizeHint: "About 170 MB to download, plus your pictures"
   category: files
   developer: Andrii Kryvoviaz

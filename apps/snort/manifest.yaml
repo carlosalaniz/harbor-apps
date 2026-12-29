@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "A quick app for the Nostr network"
-  keywords: ["nostr", "social network", "twitter alternative", "decentralized", "nostr client"]
+  keywords: ["type: chat", "nostr", "social network", "twitter alternative", "decentralized", "nostr client"]
   sizeHint: "About 36 MB to download"
   category: other
   developer: Snort

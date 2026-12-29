@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "A Bitcoin marketplace without a middleman"
-  keywords: ["marketplace", "bitcoin", "nostr", "shop", "sell", "buy", "lightning", "cashu"]
+  keywords: ["type: bitcoin", "marketplace", "bitcoin", "nostr", "shop", "sell", "buy", "lightning", "cashu"]
   sizeHint: "About 500 MB to download"
   category: finance
   developer: calvadev

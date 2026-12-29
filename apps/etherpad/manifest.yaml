@@ -58,7 +58,7 @@ presentation:
   tagline: "Write one text together, live"
   sizeHint: "About 370 MB to download"
   category: files
-  keywords: [shared document, google docs, collaboration, notes, writing, meeting notes]
+  keywords: ["type: notes", shared document, google docs, collaboration, notes, writing, meeting notes]
   developer: The Etherpad Foundation
   website: https://etherpad.org/
   source: https://github.com/ether/etherpad

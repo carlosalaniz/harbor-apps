@@ -54,7 +54,7 @@ presentation:
   tagline: "Your own messenger for family and friends"
   sizeHint: "About 250 MB to download"
   category: other
-  keywords: [chat, messenger, whatsapp, signal, family, group chat, calls]
+  keywords: ["type: chat", chat, messenger, whatsapp, signal, family, group chat, calls]
   developer: Pierre Balzack
   website: https://github.com/balzack/databag
   source: https://github.com/balzack/databag

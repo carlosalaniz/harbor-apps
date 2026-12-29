@@ -57,7 +57,7 @@ presentation:
   tagline: "Simple notes, saved as plain files"
   sizeHint: "About 95 MB to download"
   category: files
-  keywords: [notes, markdown, text, search, notepad, obsidian]
+  keywords: ["type: notes", notes, markdown, text, search, notepad, obsidian]
   developer: Adam Dullage
   website: https://github.com/dullage/flatnotes
   source: https://github.com/dullage/flatnotes

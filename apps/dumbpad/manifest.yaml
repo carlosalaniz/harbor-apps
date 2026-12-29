@@ -47,7 +47,7 @@ presentation:
   tagline: "A notepad that is just a notepad"
   sizeHint: "About 62 MB to download"
   category: files
-  keywords: [notes, notepad, text, scratchpad, markdown, shared notes]
+  keywords: ["type: notes", notes, notepad, text, scratchpad, markdown, shared notes]
   developer: DumbWareio
   website: https://github.com/DumbWareio/DumbPad
   source: https://github.com/DumbWareio/DumbPad

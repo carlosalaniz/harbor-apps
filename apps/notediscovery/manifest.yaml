@@ -38,7 +38,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Notes you can always find again"
-  keywords: ["notes", "note taking", "markdown", "obsidian alternative", "evernote alternative", "knowledge base", "second brain", "wiki"]
+  keywords: ["type: notes", "notes", "note taking", "markdown", "obsidian alternative", "evernote alternative", "knowledge base", "second brain", "wiki"]
   sizeHint: "About 64 MB to download, plus your notes"
   category: files
   developer: Guillermo Villar

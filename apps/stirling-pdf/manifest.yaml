@@ -53,7 +53,7 @@ presentation:
     - shot-1.jpg
     - shot-2.jpg
   tagline: "All your PDF jobs in one place"
-  keywords: ["pdf", "merge pdf", "split pdf", "compress pdf", "sign pdf", "ocr", "pdf to word", "edit pdf", "convert"]
+  keywords: ["type: documents", "pdf", "merge pdf", "split pdf", "compress pdf", "sign pdf", "ocr", "pdf to word", "edit pdf", "convert"]
   sizeHint: "About 690 MB to download"
   category: files
   developer: Stirling Tools

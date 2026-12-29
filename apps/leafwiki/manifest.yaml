@@ -57,7 +57,7 @@ presentation:
   tagline: "A light wiki for the things you want to remember"
   sizeHint: "About 23 MB to download"
   category: files
-  keywords: [wiki, notes, documentation, handbook, markdown, knowledge base]
+  keywords: ["type: notes", wiki, notes, documentation, handbook, markdown, knowledge base]
   developer: perber
   website: https://leafwiki.com/
   source: https://github.com/perber/leafwiki

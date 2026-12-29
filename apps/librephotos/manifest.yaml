@@ -76,7 +76,7 @@ presentation:
   tagline: "Your photos, sorted by people and places"
   sizeHint: "About 1.5 GB to download, plus your photos"
   category: files
-  keywords: [photos, google photos, faces, gallery, pictures, album, backup]
+  keywords: ["type: photos", photos, google photos, faces, gallery, pictures, album, backup]
   developer: LibrePhotos
   website: https://docs.librephotos.com/
   source: https://github.com/LibrePhotos/librephotos

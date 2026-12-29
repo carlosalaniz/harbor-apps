@@ -34,7 +34,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "Explore Nostr, the network nobody owns"
-  keywords: ["nostr", "social network", "twitter alternative", "decentralized", "nostr client", "relay"]
+  keywords: ["type: chat", "nostr", "social network", "twitter alternative", "decentralized", "nostr client", "relay"]
   sizeHint: "About 60 MB to download"
   category: other
   developer: hzrd149

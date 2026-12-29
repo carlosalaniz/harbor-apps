@@ -63,7 +63,7 @@ presentation:
   tagline: "Back up every photo from your phone, privately"
   sizeHint: "About 4 GB, plus your photos and videos"
   category: media
-  keywords: [photos, google photos, backup, phone, videos, icloud, gallery, faces]
+  keywords: ["type: photos", photos, google photos, backup, phone, videos, icloud, gallery, faces]
   recommended: true
   icon: icon.svg
   gallery:

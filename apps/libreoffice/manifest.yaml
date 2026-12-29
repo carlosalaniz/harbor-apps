@@ -42,7 +42,7 @@ presentation:
   tagline: "Write, calculate and present, from any browser"
   sizeHint: "About 930 MB to download"
   category: files
-  keywords: [office, word, excel, powerpoint, documents, spreadsheet, writer]
+  keywords: ["type: documents", office, word, excel, powerpoint, documents, spreadsheet, writer]
   developer: The Document Foundation
   website: https://www.libreoffice.org/
   source: https://github.com/linuxserver/docker-libreoffice

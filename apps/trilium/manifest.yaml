@@ -42,7 +42,7 @@ storage:
     retention: retain
 presentation:
   tagline: "Your personal knowledge base, as a tree of notes"
-  keywords: ["notes", "note taking", "wiki", "evernote alternative", "onenote alternative", "obsidian alternative", "journal", "second brain"]
+  keywords: ["type: notes", "notes", "note taking", "wiki", "evernote alternative", "onenote alternative", "obsidian alternative", "journal", "second brain"]
   sizeHint: "About 500 MB, plus your notes and attachments"
   category: productivity
   icon: icon.svg

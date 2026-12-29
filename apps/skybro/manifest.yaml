@@ -42,7 +42,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "See what is flying over your home"
-  keywords: ["planes", "flight tracker", "flightradar", "satellite", "iss", "starlink", "astronomy", "weather", "night sky", "stars"]
+  keywords: ["type: household", "planes", "flight tracker", "flightradar", "satellite", "iss", "starlink", "astronomy", "weather", "night sky", "stars"]
   sizeHint: "About 110 MB to download"
   category: network
   developer: xDeeKay

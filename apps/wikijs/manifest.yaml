@@ -47,7 +47,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "A wiki for your family or team"
-  keywords: ["wiki", "knowledge base", "documentation", "manual", "confluence alternative", "notes", "pages"]
+  keywords: ["type: notes", "wiki", "knowledge base", "documentation", "manual", "confluence alternative", "notes", "pages"]
   sizeHint: "About 140 MB to download, plus your pages"
   category: developer
   developer: Requarks

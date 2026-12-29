@@ -33,7 +33,7 @@ access:
 presentation:
   icon: icon.png
   tagline: "Plan your day and track your time"
-  keywords: ["todo", "to-do list", "tasks", "time tracking", "pomodoro", "planner", "jira", "focus"]
+  keywords: ["type: work", "todo", "to-do list", "tasks", "time tracking", "pomodoro", "planner", "jira", "focus"]
   sizeHint: "About 80 MB to download"
   category: files
   developer: Johannes Schickling

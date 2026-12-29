@@ -88,7 +88,7 @@ presentation:
     - shot-3.jpg
     - shot-4.jpg
   tagline: "Find any letter, invoice or receipt in seconds"
-  keywords: ["documents", "scan", "scanner", "invoice", "receipts", "ocr", "paperwork", "archive", "pdf", "letters", "tax"]
+  keywords: ["type: documents", "documents", "scan", "scanner", "invoice", "receipts", "ocr", "paperwork", "archive", "pdf", "letters", "tax"]
   recommended: true
   sizeHint: "About 1.9 GB to download, plus your documents"
   category: files

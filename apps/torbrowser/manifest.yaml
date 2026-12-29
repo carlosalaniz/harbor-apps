@@ -41,7 +41,7 @@ storage:
 presentation:
   icon: icon.png
   tagline: "Browse through Tor from any device"
-  keywords: ["tor", "privacy", "anonymous", "onion", "browser", "dark web", "private browsing"]
+  keywords: ["type: security", "tor", "privacy", "anonymous", "onion", "browser", "dark web", "private browsing"]
   sizeHint: "About 320 MB to download"
   category: network
   developer: The Tor Project

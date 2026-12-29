@@ -55,7 +55,7 @@ secrets:
 presentation:
   icon: icon.png
   tagline: "One planner for the whole family"
-  keywords: ["family calendar", "shopping list", "chores", "meal planner", "budget", "tasks", "recipes", "household"]
+  keywords: ["type: household", "family calendar", "shopping list", "chores", "meal planner", "budget", "tasks", "recipes", "household"]
   sizeHint: "About 150 MB to download"
   category: files
   developer: Ulas Kalayci

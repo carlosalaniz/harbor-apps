@@ -44,7 +44,7 @@ presentation:
   tagline: "A Bitcoin wallet in your browser, with Lightning and Ark"
   sizeHint: "About 160 MB to download"
   category: finance
-  keywords: [bitcoin, wallet, lightning, ark, payments, crypto]
+  keywords: ["type: bitcoin", bitcoin, wallet, lightning, ark, payments, crypto]
   developer: Second
   website: https://second.tech
   source: https://gitlab.com/ark-bitcoin/bark-web

@@ -126,7 +126,7 @@ settings:
       - {service: app, environment: HISTORY_DEPTH}
 presentation:
   tagline: "One WhatsApp number, your whole team"
-  keywords: ["whatsapp", "shared inbox", "customer service", "team chat", "signal", "support", "whatsapp business"]
+  keywords: ["type: chat", "whatsapp", "shared inbox", "customer service", "team chat", "signal", "support", "whatsapp business"]
   sizeHint: "About 900 MB with the bundled Signal bridge, plus copies of media files"
   category: productivity
   icon: icon.png

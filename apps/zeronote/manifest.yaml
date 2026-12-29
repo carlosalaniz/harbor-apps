@@ -31,6 +31,6 @@ ui:
 presentation:
   icon: icon.png
   tagline: "Notes and passwords in one app"
-  keywords: ["bookmarks", "2fa", "authenticator"]
+  keywords: ["type: security", "bookmarks", "2fa", "authenticator"]
   category: files
   developer: besoeasy
