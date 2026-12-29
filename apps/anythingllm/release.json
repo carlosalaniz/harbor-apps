@@ -29,7 +29,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-13",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -39,7 +39,8 @@
     },
     "notes": [
       "Digest of web resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; mintplexlabs/anythingllm:1.21.0); image config: ExposedPorts none, Volumes none, User anythingllm.",
-      "Smoke run 2026-12-13T20:07:02.469Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (1.20.0) healthy after 7 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 22 s, still healthy 60 s later; fresh install of revision 6 healthy after 6 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T16:05:20.556Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (1.21.0) healthy after 11 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 21 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 7 healthy after 6 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {
