@@ -18,6 +18,7 @@ and tags, so an agent picks the right one without searching everything.
 - **Chats are searchable too.** Apps and agents can add messages from any platform, and you can search them by
   conversation, sender and date.
 - **Follow the progress** across every store in Activity. Indexing continues with the page closed, and after a restart.
+  **Clear queue** stops indexing the files one store has waiting; they stay in the store and can be indexed later.
 - **Descriptions and tags are written for you.** A store that already has them gets a suggestion to review, and never
   an automatic change.
 - **View your files in the browser:** PDFs, Markdown, Word previews, and the exact text agents read.
