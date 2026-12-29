@@ -5,8 +5,8 @@ metadata:
   name: KT Stores
   description: "Separate knowledge stores any AI agent can discover and search through MCP. Drop in your documents, and KT Stores indexes them in the background, describes each store, and lets agents pick the right one."
 release:
-  revision: "16"
-  version: 0.4.3
+  revision: "17"
+  version: 0.4.4
   # 0.47.0 is the first Harbor that accepts `cpus` in compose (decision 205); it already serves an app whose health
   # path answers before any account (0.41.1, decision 194)
   minHarbor: "0.47.0"
@@ -87,4 +87,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/kt-stores
   source: https://github.com/carlosalaniz/kt-stores
-  releaseNotes: "0.4.3: Clear queue, on Activity and on a store's page, stops indexing the files a store has waiting, without pausing your other stores. The files stay in the store, marked Not indexed, and Index them on the store's page puts them back. Files that are added or changed later are queued as usual. 0.4.2 fixed chats and documents with emoji that failed to index: press Retry next to a file that failed."
+  releaseNotes: "0.4.4: A store can let its images pass without review. On Reviews, Let all images of a store pass takes its images off the list, and later ones are not added. Search still finds them and says that nobody has checked them. To be asked again, tick Ask me to check unsure images on the store's page. 0.4.3 added Clear queue, which stops indexing the files a store has waiting."
