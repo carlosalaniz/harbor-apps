@@ -45,14 +45,14 @@
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "kt": "0.4.3",
+      "kt": "0.4.4",
       "qdrant": "1.21.0"
     },
     "notes": [
-      "Smoke run 2026-12-29T18:17:43.957Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 15 (0.4.2) healthy after 7 s, still healthy 60 s later; updated to revision 16 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 16 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.58.0",
       "Digest of kt resolved 2026-12-29 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/kt-stores:0.4.4); image config: ExposedPorts 8001/tcp,8002/tcp, Volumes none, User node.",
-      "Digest of qdrant resolved 2026-12-29 via registry API (scripts/catalog-pin.mjs; qdrant/qdrant:v1.21.0); image config: ExposedPorts 6333/tcp,6334/tcp, Volumes none, User 0:0."
+      "Digest of qdrant resolved 2026-12-29 via registry API (scripts/catalog-pin.mjs; qdrant/qdrant:v1.21.0); image config: ExposedPorts 6333/tcp,6334/tcp, Volumes none, User 0:0.",
+      "Smoke run 2026-12-29T21:06:55.595Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 16 (0.4.3) healthy after 6 s, still healthy 60 s later; updated to revision 17 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 17 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {
