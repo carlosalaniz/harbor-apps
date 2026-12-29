@@ -39,7 +39,7 @@
     },
     "notes": [
       "Digest of link resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/android-link:0.3.0); image config: ExposedPorts 8000/tcp,8001/tcp, Volumes none, User node.",
-      "Smoke run 2026-12-29T16:03:54.337Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.3.0) healthy after 7 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Smoke run 2026-12-29T17:37:47.255Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.3.0) healthy after 7 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
       "Install tested with Harbor 0.58.0"
     ]
   },
