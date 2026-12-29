@@ -5,8 +5,8 @@ metadata:
   name: KT Stores
   description: "Separate knowledge stores any AI agent can discover and search through MCP. Drop in your documents, and KT Stores indexes them in the background, describes each store, and lets agents pick the right one."
 release:
-  revision: "15"
-  version: 0.4.2
+  revision: "16"
+  version: 0.4.3
   # 0.47.0 is the first Harbor that accepts `cpus` in compose (decision 205); it already serves an app whose health
   # path answers before any account (0.41.1, decision 194)
   minHarbor: "0.47.0"
@@ -87,4 +87,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/kt-stores
   source: https://github.com/carlosalaniz/kt-stores
-  releaseNotes: "0.4.2: Chats and documents with emoji no longer fail to index. A file that failed with \"unexpected end of hex escape\" is indexed when you press Retry next to it in its store. Files that are already indexed are not read again. 0.4.1 sends fewer images to the Reviews page: only those with a number that could not be read, or with text that looks wrong or incomplete."
+  releaseNotes: "0.4.3: Clear queue, on Activity and on a store's page, stops indexing the files a store has waiting, without pausing your other stores. The files stay in the store, marked Not indexed, and Index them on the store's page puts them back. Files that are added or changed later are queued as usual. 0.4.2 fixed chats and documents with emoji that failed to index: press Retry next to a file that failed."
