@@ -29,7 +29,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-22",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -39,7 +39,8 @@
     },
     "notes": [
       "Digest of link resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/android-link:0.3.0); image config: ExposedPorts 8000/tcp,8001/tcp, Volumes none, User node.",
-      "Smoke run 2026-12-22T07:49:59.216Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.2.1) healthy after 7 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 4 healthy after 4 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T16:03:54.337Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.3.0) healthy after 7 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {
