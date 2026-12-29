@@ -29,7 +29,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-16",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -39,7 +39,8 @@
     },
     "notes": [
       "Digest of server resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; linuxserver/bazarr:1.6.3); image config: ExposedPorts 6767/tcp, Volumes /config, User root.",
-      "Smoke run 2026-12-16T01:23:00.446Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (1.6.2) healthy after 15 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 3 healthy after 13 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T16:11:09.058Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (1.6.3) healthy after 16 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 19 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 4 healthy after 15 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {
