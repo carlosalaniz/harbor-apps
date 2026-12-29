@@ -1,6 +1,6 @@
 services:
   web:
-    image: codeberg.org/forgejo/forgejo@sha256:e2c34a699543ca8a00217ee9ab2bea5feedc98bd6d0ea95ec287d3b7ae1355c6 # tag: 16.0.6
+    image: codeberg.org/forgejo/forgejo@sha256:cc87192575a363d76959d00d45a59d6412e965b48f06d43dca326fbbfaa0a8c5 # tag: 17.0.5
     environment:
       FORGEJO__database__DB_TYPE: "sqlite3"
       FORGEJO__server__HTTP_PORT: "3000"
