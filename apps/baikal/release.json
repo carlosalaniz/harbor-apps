@@ -39,7 +39,7 @@
     },
     "notes": [
       "Digest of web resolved 2026-12-20 via registry API (scripts/catalog-pin.mjs; ghcr.io/aalmenar/baikal:0.13.1-r2-nginx); image config: ExposedPorts 80/tcp, Volumes /var/www/baikal/Specific,/var/www/baikal/config, User root.",
-      "Smoke run 2026-12-29T16:10:26.695Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (0.13.1-r2-nginx) healthy after 4 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 8 healthy after 3 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Smoke run 2026-12-29T17:44:59.826Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (0.13.1-r2-nginx) healthy after 4 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 8 healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors.",
       "Install tested with Harbor 0.58.0"
     ]
   },
