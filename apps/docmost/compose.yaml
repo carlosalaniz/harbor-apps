@@ -13,7 +13,7 @@ services:
       redis:
         condition: service_started
   db:
-    image: postgres@sha256:2d2b8998d31037bf721cfdf764d76ba74171b4fab3431b7f72c27c56ddbdf9e3 # tag: 17.11
+    image: postgres@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57 # tag: 17.12
     environment:
       POSTGRES_DB: docmost
       POSTGRES_USER: docmostuser
@@ -21,7 +21,7 @@ services:
     volumes:
       - {type: volume, source: db-data, target: "/var/lib/postgresql/data"}
   redis:
-    image: redis@sha256:2c2dff791878316e3b083188be0d578423b24813cdda5de0e80ea4f7b3e6bfd6 # tag: 8.10.2
+    image: redis@sha256:1a83f8503a70bf0197c8a1dbf96a12ade5954714e9170955cc6e9159431b7a71 # tag: 8.12.2
     volumes:
       - {type: volume, source: redis-data, target: "/data"}
 volumes:
