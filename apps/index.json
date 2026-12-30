@@ -402,7 +402,7 @@
       "dir": "open-webui-shared"
     },
     "opencode": {
-      "revision": "2",
+      "revision": "3",
       "dir": "opencode"
     },
     "overseerr": {
