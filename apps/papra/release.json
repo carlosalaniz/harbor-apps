@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "papra",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "52a96f1f5a7687bcea1d12efd431302ad80e8dfc5bdf6d8e3d0afb8e6beaa352"
+      "sha256": "9939cda8f4fb5b8a03c9a425b23b05de7b1274d2b542eaa60c31f2a53c7a3400"
     },
     "compose.yaml": {
-      "sha256": "636013a5e57664d0d026d05e67c6989aea59cbaa81a55b7f18ec2ed59105e568"
+      "sha256": "849e10830b0363eca42a74100fc3657c3092554ac9de256fd0e8d68f01c9a058"
     },
     "README.md": {
       "sha256": "daf36bfac915a80f77632ad849f7b7151dcffd645b987507648a014ffa93d4de"
@@ -17,29 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "ghcr.io/papra-hq/papra@sha256:d1f596a35332ad04d8a69d88a5e19bc82acd47f2bc2fe687dd2145b1ef5a8b19",
+      "reference": "ghcr.io/papra-hq/papra@sha256:05f71d94948fb63b3db76154e292cf5a81521ee15f9f0289a39633b6f2f5e678",
       "repository": "ghcr.io/papra-hq/papra",
-      "tag": "26.7.1-rootless",
+      "tag": "26.8.0-rootless",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:eba88ca674fa7a02581cf246d74d0122d92d3f19276f76dcfdfde06bca88dd29",
-      "appVersion": "26.7.1-rootless",
-      "imageCreated": "2026-10-22T19:48:36Z",
+      "platformDigest": "sha256:c71c04ba7fdf5f073b0853625aeb1ac6976b70cd5ff89206ea22272f44b24218",
+      "appVersion": "26.8.0-rootless",
+      "imageCreated": "2026-12-18T14:35:07Z",
       "source": "https://ghcr.io/papra-hq/papra"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-25",
-    "node": "v24.21.0",
+    "date": "2026-12-22",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "26.7.1-rootless"
+      "server": "26.8.0-rootless"
     },
     "notes": [
-      "Digest of server resolved 2026-10-25 via registry API (scripts/catalog-pin.mjs; ghcr.io/papra-hq/papra:26.7.1-rootless); image config: ExposedPorts 1221/tcp, Volumes none, User nonroot.",
-      "Smoke run 2026-10-25T05:35:33.241Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (26.7.0-patch.1) healthy after 5 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 6 s, still healthy 60 s later; fresh install of revision 4 healthy after 5 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/papra-hq/papra:26.8.0-rootless); image config: ExposedPorts 1221/tcp, Volumes none, User nonroot.",
+      "Smoke run 2026-12-22T12:57:40.896Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (26.7.1-patch.1) healthy after 6 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 5 healthy after 5 s, still healthy 60 s later."
     ]
   },
   "assets": {

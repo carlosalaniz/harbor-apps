@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "kavita",
-    "revision": "1"
+    "revision": "2"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "231bfd5252ab6a9f257760b8148f9e092333797505c6eb2ba28dc24b717a7ba1"
+      "sha256": "1dc9e8c7b2b1944d89f54b048206ad2717733ea5799c9ec20a593d0bc4e7dea3"
     },
     "compose.yaml": {
-      "sha256": "0815cb2f32de6abbff32dbfe95b20ba2360e1bd391f3cc547b4618c948b4850f"
+      "sha256": "bb2ceac01e9f7abed073d7987fb3fcf0a3a7f2f9114ef5c16d633c68959f3c91"
     },
     "README.md": {
       "sha256": "b018afdba9e7bc736f774f80ef9d44bff13537f0608d7754f214aae0c1571ac9"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/kareadita/kavita@sha256:31181a32f0dda73cae68721867028a7253d57881b58bea5754cd9e578e75421a",
+      "reference": "ghcr.io/kareadita/kavita@sha256:699638256eaf484bb634deb9a68dbf93b9aeb77562bfe2f90c9b57dbdfff2571",
       "repository": "ghcr.io/kareadita/kavita",
-      "tag": "0.9.1",
+      "tag": "0.9.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c3ccdc5b4d935cd3a50cfc3776a0cfa3d55e04abbf77015e0c31156f72347123",
-      "appVersion": "0.9.1",
-      "imageCreated": "2026-09-02T21:21:23Z",
+      "platformDigest": "sha256:ad47966ea8e07c8df295d3541f19531753531bc5ee647318b0561f6c0472d787",
+      "appVersion": "0.9.2",
+      "imageCreated": "2026-12-17T16:55:21Z",
       "source": "https://ghcr.io/kareadita/kavita"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-23",
-    "node": "v24.21.0",
+    "date": "2026-12-21",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.9.1"
+      "web": "0.9.2"
     },
     "notes": [
-      "Digest of web resolved 2026-10-13 via registry API (scripts/catalog-pin.mjs; ghcr.io/kareadita/kavita:0.9.1); image config: ExposedPorts 5000/tcp, Volumes none, User root.",
-      "Smoke run 2026-10-23T19:26:43.219Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 1 healthy after 16 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-21 via registry API (scripts/catalog-pin.mjs; ghcr.io/kareadita/kavita:0.9.2); image config: ExposedPorts 5000/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-21T13:17:35.386Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 1 (0.9.1) healthy after 13 s, still healthy 60 s later; updated to revision 2 without a rollback, healthy after 20 s, still healthy 60 s later; fresh install of revision 2 healthy after 13 s, still healthy 60 s later."
     ]
   },
   "assets": {

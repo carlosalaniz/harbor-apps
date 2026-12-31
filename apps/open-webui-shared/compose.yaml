@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/open-webui/open-webui@sha256:a5b9e403d19154796850679c8c5d1295301cee954be8b84ddd62af92426558f7 # tag: v0.12.4
+    image: ghcr.io/open-webui/open-webui@sha256:a26ae0907221c1ad18662a25c4430116c65d53063d43586f9bffbb3e8e528523 # tag: v0.14.1
     # OLLAMA_BASE_URL comes from the ollama link (manifest). ENABLE_OLLAMA_API stays at Open WebUI's default (on):
     # with the link that is right, and without it Open WebUI only reports Ollama as unreachable.
     environment:

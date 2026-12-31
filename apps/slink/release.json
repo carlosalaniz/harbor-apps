@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "slink",
-    "revision": "8"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "4cd42d507ccace95afe286489f19357a2fcc47216b349f8978b50b13d08e73f3"
+      "sha256": "ee9bda282a9b82da97621797976fba94eaa7a77266d7014d4065d718f8b73bef"
     },
     "compose.yaml": {
-      "sha256": "a0009f1058fa91fa195d53d9c6fb57a3d343cfdcab0642898f7567871a48c6b3"
+      "sha256": "019bd94b9c600b682ba7805edfd25e962bbe6df07d4e409b3d55f4065b909666"
     },
     "README.md": {
       "sha256": "808e73f8d6f426cd4fc5a6885ebd72e6f1c2e08514cf482560ce617fe77436f1"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "anirdev/slink@sha256:b76220fd4ec8b9cd8d739c3271fb29da0d7c8d51b171f22bfa9394ac843b9144",
+      "reference": "anirdev/slink@sha256:76a397814d61d5d313bd99150eda01b28654c5605a6116d05f51c7131a227456",
       "repository": "anirdev/slink",
-      "tag": "v1.14.7",
+      "tag": "v1.14.9",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:a858ef14b943331bf04cb7a191258932dfa44d45da8dd436998dc190765955fc",
-      "appVersion": "1.14.7",
-      "imageCreated": "2026-12-07T19:52:48Z",
+      "platformDigest": "sha256:7a08797f5980e05cec434095e0a05987a647ae743381316d7e83a970aa7b3ff6",
+      "appVersion": "1.14.9",
+      "imageCreated": "2026-12-25T20:14:09Z",
       "source": "https://hub.docker.com/r/anirdev/slink"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-10",
+    "date": "2026-12-28",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "1.14.7"
+      "web": "1.14.9"
     },
     "notes": [
-      "Digest of web resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; anirdev/slink:v1.14.7); image config: ExposedPorts 3000/tcp, Volumes /data, User root.",
-      "Smoke run 2026-12-10T21:12:06.524Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (1.14.6) healthy after 8 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 9 s, still healthy 60 s later; fresh install of revision 8 healthy after 7 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; anirdev/slink:v1.14.9); image config: ExposedPorts 3000/tcp, Volumes /data, User root.",
+      "Smoke run 2026-12-28T14:31:18.322Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (1.14.8) healthy after 6 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 9 s, still healthy 60 s later; fresh install of revision 10 healthy after 6 s, still healthy 60 s later."
     ]
   },
   "assets": {

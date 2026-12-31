@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "mealie",
-    "revision": "7"
+    "revision": "8"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0a84209a810851e2d1e7805ce3cf8a157e06d0882b5772593dadd2cf6886c988"
+      "sha256": "ee87dbe7defdf7c0e49b2d9c77a23f1fb4b08dc838da30149e447136cab46ac7"
     },
     "compose.yaml": {
-      "sha256": "6c2f38eb3ae44cabdfacca6de45321f836954fb458256fb44d32ef339de8e424"
+      "sha256": "e6a4b712aa412d2ce98592062e8d3996d4361b84b062a5092152de9341426c39"
     },
     "README.md": {
       "sha256": "d73b238d03d869e94ee08676db5d10e5a31dd02a85d537aaca07454caa1223d0"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/mealie-recipes/mealie@sha256:fcf6e2da559d9cc5f8409218c735a5d95d41ba3dfb1796013807acea8258a112",
+      "reference": "ghcr.io/mealie-recipes/mealie@sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392",
       "repository": "ghcr.io/mealie-recipes/mealie",
-      "tag": "v3.32.0",
+      "tag": "v3.33.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:6f4667d566bc75bc42104789bec345ec6eb0e1998af1685176be33c65b06d009",
-      "appVersion": "3.32.0",
-      "imageCreated": "2026-12-02T20:03:18Z",
+      "platformDigest": "sha256:4cf388684f3741bfc16ee1d9fb960ae67cf38d26c8eb9aa0d39c0a050ad7166c",
+      "appVersion": "3.33.0",
+      "imageCreated": "2026-12-12T16:55:22Z",
       "source": "https://ghcr.io/mealie-recipes/mealie"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-05",
+    "date": "2026-12-14",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "3.32.0"
+      "web": "3.33.0"
     },
     "notes": [
-      "Digest of web resolved 2026-12-05 via registry API (scripts/catalog-pin.mjs; ghcr.io/mealie-recipes/mealie:v3.32.0); image config: ExposedPorts 9000/tcp, Volumes /app/data/, User root.",
-      "Smoke run 2026-12-05T14:41:40.284Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (3.31.0) healthy after 35 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 32 s, still healthy 60 s later; fresh install of revision 7 healthy after 31 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-14 via registry API (scripts/catalog-pin.mjs; ghcr.io/mealie-recipes/mealie:v3.33.0); image config: ExposedPorts 9000/tcp, Volumes /app/data/, User root.",
+      "Smoke run 2026-12-14T22:55:22.623Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (3.32.0) healthy after 31 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 33 s, still healthy 60 s later; fresh install of revision 8 healthy after 31 s, still healthy 60 s later."
     ]
   },
   "assets": {

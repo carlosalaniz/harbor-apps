@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "anythingllm",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "b8c029ed657b4328cd53096e74f9f416580823b0f0bd0c593056f31c3a3f96c8"
+      "sha256": "060c8f63c9695cdbeecb0a6b897413775ff124847913594a4dfa31ff94c63e41"
     },
     "compose.yaml": {
-      "sha256": "15fa65fc912764d85d4543b6e7ac4f05dc94f2b85ca701b30bc3f32d15080a4f"
+      "sha256": "5d34da16da77abaf9b7fb3e570d1e346f6d59603a93615e0c841b3d57b816da3"
     },
     "README.md": {
       "sha256": "1a6176eadd737902332c8a47de445f0dfd2f19dabca13eb31e8c0c6ee4dad89d"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "mintplexlabs/anythingllm@sha256:3e2b7bc8eb0f73a130fc575f1372bd4e7189e399a63c037497fc183c141fc0ae",
+      "reference": "mintplexlabs/anythingllm@sha256:7e2815041a52827b60144367091d8d1277548e8ecfb5accd88b1b81f70f26f86",
       "repository": "mintplexlabs/anythingllm",
-      "tag": "1.20.0",
+      "tag": "1.21.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:0647b4ff4d7909f3fd2be167731fe201c9554c2d072162677a5670a818ca0fab",
-      "appVersion": "1.20.0",
-      "imageCreated": "2026-11-17T17:40:22Z",
+      "platformDigest": "sha256:40916a3ef8db13a10294a38f855198d7c471f5eb56d27c6a3ef63d290c9fe889",
+      "appVersion": "1.21.0",
+      "imageCreated": "2026-12-11T01:30:21Z",
       "source": "https://hub.docker.com/r/mintplexlabs/anythingllm"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-20",
+    "date": "2026-12-13",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "1.20.0"
+      "web": "1.21.0"
     },
     "notes": [
-      "Digest of web resolved 2026-11-20 via registry API (scripts/catalog-pin.mjs; mintplexlabs/anythingllm:1.20.0); image config: ExposedPorts none, Volumes none, User anythingllm.",
-      "Smoke run 2026-11-20T14:13:40.076Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (1.19.0) healthy after 6 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 21 s, still healthy 60 s later; fresh install of revision 5 healthy after 6 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; mintplexlabs/anythingllm:1.21.0); image config: ExposedPorts none, Volumes none, User anythingllm.",
+      "Smoke run 2026-12-13T20:07:02.469Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (1.20.0) healthy after 7 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 22 s, still healthy 60 s later; fresh install of revision 6 healthy after 6 s, still healthy 60 s later."
     ]
   },
   "assets": {

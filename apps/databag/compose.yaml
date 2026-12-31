@@ -1,6 +1,6 @@
 services:
   web:
-    image: balzack/databag@sha256:37c4ab38f64842afa44ed8aea0e47271112795180708f0cb7be8ee7c7defebac # tag: 0.1.18
+    image: balzack/databag@sha256:9fd14c493277a29ed751d6ad0c83a4adffc9d84b4d49ea528426ba05fb6bef98 # tag: 0.1.19
     volumes:
       - {type: volume, source: databag, target: "/var/lib/databag"}
 volumes:

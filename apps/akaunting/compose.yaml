@@ -1,6 +1,6 @@
 services:
   app:
-    image: akaunting/akaunting@sha256:c31902a19b5b135d654f751111157b94642bf97aab26fbe1381625646d89e355 # tag: 3.3.2
+    image: akaunting/akaunting@sha256:826ef31758250e962cac7e2cfb7b0d54b44ba66e859858fc98512efc57266f3e # tag: 3.3.3
     environment:
       AKAUNTING_SETUP: "true"
       LOCALE: en-US
@@ -17,7 +17,7 @@ services:
       db:
         condition: service_started
   db:
-    image: mariadb@sha256:73c35e8483b56390cc98f8d6d9840244bd03c929aea7109490641b9389a18088 # tag: 11.8.10
+    image: mariadb@sha256:f9c8e1499321d4fef75cd16828bfa6e64a108710ab50c27a27e27812f22afc24 # tag: 11.8.10
     environment:
       MYSQL_DATABASE: akaunting
       MYSQL_USER: admin

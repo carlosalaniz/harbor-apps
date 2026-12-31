@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "ghostfolio",
-    "revision": "14"
+    "revision": "22"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bea0150c1a1241f6921355d1a9f0114599f00545f2fc3faaf436e4ec84e9dd53"
+      "sha256": "10070fb0877536d5ec8d05211507a5f3b707d2c1bf0b0917e5d7d0536d9cf748"
     },
     "compose.yaml": {
-      "sha256": "fa9d408161f68b5aa6d970f7d70a265b689e4263924b1505324f627dbb8d22dd"
+      "sha256": "7b24745ff1c4b6f2515c2365199eb834f77a2b5760f08e3fbb7bbb5ded64c398"
     },
     "README.md": {
       "sha256": "a05027ee4e6d6e419e88a4520106ff3ab792251f1081626a9956489147449d85"
@@ -17,17 +17,17 @@
   },
   "images": {
     "db": {
-      "reference": "postgres@sha256:4d19eae3dfa404d597863062ea78fcf2874839e43ea13b5e04716d57aa081c2c",
+      "reference": "postgres@sha256:9b8a3e9df409af98166c2faa940273f65a7a09fe4d5639c12027106aaaf3f8c1",
       "repository": "postgres",
       "tag": "15.20-alpine",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:53c9f090e67ff0cc15d36b251e5f5c902a45cde964d03a2117134f056eee60f2",
+      "platformDigest": "sha256:5431b29c59f807043386076eca4cada025b77cf0a4210578a98ec39f833ad9d9",
       "appVersion": "15.20-alpine",
-      "imageCreated": "2026-12-08T01:22:07Z",
+      "imageCreated": "2026-12-16T02:25:20Z",
       "source": "https://hub.docker.com/_/postgres"
     },
     "redis": {
-      "reference": "redis@sha256:1393c3a0ca1888254b6129002eec13320610ba7ca96932c8681d2ecf0cfd4740",
+      "reference": "redis@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2",
       "repository": "redis",
       "tag": "8.12.2-alpine",
       "platform": "linux/amd64",
@@ -37,19 +37,19 @@
       "source": "https://hub.docker.com/_/redis"
     },
     "web": {
-      "reference": "ghostfolio/ghostfolio@sha256:1c4609aa9f44d8fc7f0b41d5a7ecc462c257edc96c711e39060c60dc9ff16d89",
+      "reference": "ghostfolio/ghostfolio@sha256:c7de73f0d13b32be57021406cb8f4dec1fef661dd7878ec3da14ec16f1bd3209",
       "repository": "ghostfolio/ghostfolio",
-      "tag": "3.103.0",
+      "tag": "3.111.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:e2dedff8f78d2565007fc35c534ccab67d217fc4da44b66116d1b39b75ab0fa0",
-      "appVersion": "3.103.0",
-      "imageCreated": "2026-12-05T13:42:06Z",
+      "platformDigest": "sha256:7e177eb06288d4453612a375c609ff1f31d588bc61584f1edb6de304e4ed70ee",
+      "appVersion": "3.111.0",
+      "imageCreated": "2026-12-29T10:25:38Z",
       "source": "https://hub.docker.com/r/ghostfolio/ghostfolio"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-10",
+    "date": "2026-12-31",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -57,13 +57,14 @@
     "appVersions": {
       "db": "15.20-alpine",
       "redis": "8.12.2-alpine",
-      "web": "3.103.0"
+      "web": "3.111.0"
     },
     "notes": [
-      "Digest of db resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; postgres:15.20-alpine); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; redis:8.12.2-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Digest of web resolved 2026-12-10 via registry API (scripts/catalog-pin.mjs; ghostfolio/ghostfolio:3.103.0); image config: ExposedPorts 3333/tcp, Volumes none, User node.",
-      "Smoke run 2026-12-10T21:05:02.542Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 13 (3.103.0) healthy after 15 s, still healthy 60 s later; updated to revision 14 without a rollback, healthy after 11 s, still healthy 60 s later; fresh install of revision 14 healthy after 13 s, still healthy 60 s later."
+      "Digest of db resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; postgres:15.20-alpine); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; redis:8.12.2-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Digest of web resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghostfolio/ghostfolio:3.111.0); image config: ExposedPorts 3333/tcp, Volumes none, User node.",
+      "Smoke run 2026-12-31T13:17:42.032Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 21 (3.110.1) healthy after 15 s, still healthy 60 s later; updated to revision 22 without a rollback, healthy after 16 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 22 healthy after 15 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.3"
     ]
   },
   "assets": {

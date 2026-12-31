@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "docuseal",
-    "revision": "13"
+    "revision": "16"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "94442891a2ec14e0055d5386cc0e88b6523682fd835b9ae101746425f1f26d83"
+      "sha256": "82e241dd6b14dc149d6c5983525a67ba55f44eb50da0978f5886ea6cdbcb00f0"
     },
     "compose.yaml": {
-      "sha256": "6c08806c3c12b8350624a0a72a90a28c34f54f434d107faff09e6c7527d01553"
+      "sha256": "78a0b1e0deb579078d6ddaca35dbc9f469f2a6fb45e9ab332c1dc8d9ae34371e"
     },
     "README.md": {
       "sha256": "76b59fad36b1e941f4ef438f71c1c1f460a4b281af6491185876b0803ded6d7e"
@@ -17,41 +17,42 @@
   },
   "images": {
     "server": {
-      "reference": "docuseal/docuseal@sha256:584721be5dc8ca58cbb91213d0e1f8e80ac661593fc3f33f0796d9f00f6425bd",
+      "reference": "docuseal/docuseal@sha256:6656895f8a5cb2c260844a823b7ed6159fc8e641eaf72f81a518d89f8d636de2",
       "repository": "docuseal/docuseal",
-      "tag": "3.4.2",
+      "tag": "3.4.5",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f09669df0d4adbb0d4a85fea66515c09ebea55d16287138402d96debf368d77c",
-      "appVersion": "3.4.2",
-      "imageCreated": "2026-12-07T11:10:49Z",
+      "platformDigest": "sha256:de9434981d1dcb217ff16f30b882e3b90b0b061f33dfdf2d6b9a885178111355",
+      "appVersion": "3.4.5",
+      "imageCreated": "2026-12-28T17:06:46Z",
       "source": "https://hub.docker.com/r/docuseal/docuseal"
     },
     "db": {
-      "reference": "postgres@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9",
+      "reference": "postgres@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57",
       "repository": "postgres",
       "tag": "17.12",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:e711be2c7ff64c9eb8883fc87571621be6caa2f943d825a49e5d20ac5b0221d7",
+      "platformDigest": "sha256:6114b760ee2297b648beb51c25a7beb32c5096e4a7c20d9f74191a58f6206934",
       "appVersion": "17.12",
-      "imageCreated": "2026-11-24T04:30:34Z",
+      "imageCreated": "2026-12-19T02:31:45Z",
       "source": "https://hub.docker.com/_/postgres"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-09",
+    "date": "2026-12-31",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "3.4.2",
+      "server": "3.4.5",
       "db": "17.12"
     },
     "notes": [
-      "Digest of server resolved 2026-12-09 via registry API (scripts/catalog-pin.mjs; docuseal/docuseal:3.4.2); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Digest of db resolved 2026-12-09 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Smoke run 2026-12-09T19:08:04.951Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 12 (3.4.1) healthy after 4 s, still healthy 60 s later; updated to revision 13 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 13 healthy after 4 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; docuseal/docuseal:3.4.5); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Digest of db resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Smoke run 2026-12-31T13:17:36.585Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 15 (3.4.4) healthy after 4 s, still healthy 60 s later; updated to revision 16 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 16 healthy after 3 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.3"
     ]
   },
   "assets": {

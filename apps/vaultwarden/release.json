@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "vaultwarden",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "6c9a0a9965ca782998700635aaee42998d34686407950e6828b1bea31b999c6d"
+      "sha256": "cfd0c18c6098b91e6d52b6318776c06801a2aaf794921005b99f4c18e1a8b7b9"
     },
     "compose.yaml": {
-      "sha256": "a38b62f54592241054b03564a57ec389628a4e95e74c34b627c54ee3ecc3b991"
+      "sha256": "2649a7f468ffb990aa87bdd42ac243a7e31bba1004e3fb2b62e21e44120591f8"
     },
     "README.md": {
       "sha256": "fb0854b9e13d98919f2af8ab60c78a6f2767c23378d15f099939bbdef2475662"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "vaultwarden/server@sha256:bbe684a02d6b0db54256ff88eac9754f4519284a7b26314afc241fd7d0918191",
+      "reference": "vaultwarden/server@sha256:2a74f1a9c84a5c51a516e506628b0ceadc4b86d59612857a724f4a0f91aa9707",
       "repository": "vaultwarden/server",
-      "tag": "1.37.5-alpine",
+      "tag": "1.38.0-alpine",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:bda2ee084beddcb179ca433a2c24a548205fef9d3807319e3d27aed02eeed3ce",
-      "appVersion": "1.37.5-alpine",
-      "imageCreated": "2026-11-01T22:12:40Z",
+      "platformDigest": "sha256:86fecf56c126d9e34c452d6a6728f2ae554fe79bf8cf4833903b372c8953aa1f",
+      "appVersion": "1.38.0-alpine",
+      "imageCreated": "2026-12-20T21:07:56Z",
       "source": "https://hub.docker.com/r/vaultwarden/server"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-04",
-    "node": "v24.22.1",
+    "date": "2026-12-23",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.7.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "1.37.5-alpine"
+      "web": "1.38.0-alpine"
     },
     "notes": [
-      "Digest of web resolved 2026-11-04 via registry API (scripts/catalog-pin.mjs; vaultwarden/server:1.37.5-alpine); image config: ExposedPorts 80/tcp, Volumes /data, User root.",
-      "Smoke run 2026-11-04T13:07:46.138Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (1.37.4) healthy after 61 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 61 s, still healthy 60 s later; fresh install of revision 3 healthy after 61 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; vaultwarden/server:1.38.0-alpine); image config: ExposedPorts 80/tcp, Volumes /data, User root.",
+      "Smoke run 2026-12-23T12:34:20.835Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (1.37.5) healthy after 61 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 61 s, still healthy 60 s later; fresh install of revision 4 healthy after 61 s, still healthy 60 s later."
     ]
   },
   "assets": {

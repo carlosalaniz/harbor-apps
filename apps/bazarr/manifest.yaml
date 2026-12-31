@@ -5,8 +5,8 @@ metadata:
   name: Bazarr
   description: Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.
 release:
-  revision: "2"
-  version: 1.6.2
+  revision: "3"
+  version: "1.6.3"
 deployment:
   compose: compose.yaml
   multiInstance: true

@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "autobrr",
-    "revision": "7"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2faa815454b0767a35d68f7170d2203e570186c8e7ae5a40db6b796203596796"
+      "sha256": "c592efc38fd908e1b1828e505eb36e8b221bcb240fd4a2518d849059d0023f8e"
     },
     "compose.yaml": {
-      "sha256": "a357788c48dc8a9bbe8db842b9a915651393c0c660ac0f8311bc8e0e81612c5d"
+      "sha256": "4c4b3247ed39d789363dd956657ba213df78125fb93efa8ebc97a74b41a670cd"
     },
     "README.md": {
       "sha256": "13befe0837d06a486b0523e5dbd17128b1464620c4c591a8a6b2b43d2f0b920f"
@@ -17,29 +17,29 @@
   },
   "images": {
     "web": {
-      "reference": "ghcr.io/autobrr/autobrr@sha256:31e3bddf14c9e9ade98610b3f105626dbc67e99b9574e03f3c3866dac01f5fb4",
+      "reference": "ghcr.io/autobrr/autobrr@sha256:f2349a4f6065a77123495195e1b6f4055817488f846b0515a749c5d2d5ead0a4",
       "repository": "ghcr.io/autobrr/autobrr",
-      "tag": "v1.92.0",
+      "tag": "v1.94.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:62c990cdeacc53cf09f3f36e0170714372f588a95f5a43622eb47a6babb58df7",
-      "appVersion": "1.92.0",
-      "imageCreated": "2026-12-03T21:18:14Z",
+      "platformDigest": "sha256:1920367fb6a02667647e5009422f7ba5c6eadd02707c0d2e79976120e542a1fb",
+      "appVersion": "1.94.0",
+      "imageCreated": "2026-12-22T00:04:06Z",
       "source": "https://ghcr.io/autobrr/autobrr"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-06",
+    "date": "2026-12-24",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "1.92.0"
+      "web": "1.94.0"
     },
     "notes": [
-      "Digest of web resolved 2026-12-06 via registry API (scripts/catalog-pin.mjs; ghcr.io/autobrr/autobrr:v1.92.0); image config: ExposedPorts 7474/tcp, Volumes /config, User root.",
-      "Smoke run 2026-12-06T14:34:15.936Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (1.91.1) healthy after 2 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 7 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-24 via registry API (scripts/catalog-pin.mjs; ghcr.io/autobrr/autobrr:v1.94.0); image config: ExposedPorts 7474/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-24T12:43:31.277Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (1.93.0) healthy after 2 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 9 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {

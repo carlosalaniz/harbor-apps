@@ -3,10 +3,10 @@ kind: Application
 metadata:
   id: waha-team
   name: "WAHA Team"
-  description: "WhatsApp numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
+  description: "WhatsApp and Signal numbers for the whole team: everyone signs in with their own account, claims chats, and every message they send ends with their name. Uses the WAHA app (or any WAHA) and keeps WhatsApp linked with Android Link."
 release:
-  revision: "41"
-  version: 0.13.0
+  revision: "50"
+  version: 0.19.4
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
   minHarbor: "0.43.0"
 deployment:
@@ -14,6 +14,7 @@ deployment:
   multiInstance: true
   services:
     app: application
+    signal: infrastructure
 endpoints:
   web:
     service: app
@@ -40,6 +41,10 @@ storage:
   - id: data
     composeVolume: data
     purpose: "Accounts, chats and messages, claims, copies of media files, notification subscriptions"
+    retention: retain
+  - id: signal
+    composeVolume: signal
+    purpose: "The Signal bridge's linked accounts and their keys"
     retention: retain
 secrets:
   - id: admin-password
@@ -119,10 +124,10 @@ settings:
       - {service: app, environment: HISTORY_DEPTH}
 presentation:
   tagline: "One WhatsApp number, your whole team"
-  sizeHint: "About 250 MB, plus copies of media files"
+  sizeHint: "About 900 MB with the bundled Signal bridge, plus copies of media files"
   category: productivity
   icon: icon.png
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/waha-team
   source: https://github.com/carlosalaniz/waha-team
-  releaseNotes: "0.13.0: set up the Qualifier by chat: it reads your chats, searches the web (add a Tavily or Brave key under Plugins) or KT Stores, and proposes its settings. 0.12.2: pick the language the Qualifier writes in and tell it how to write. 0.12.1: add leads by hand, edit and delete them. 0.12.0: pick leads and click Classify: they become the Qualifier's, WAHA Team writes to them one at a time within the number's limits and business hours, and the page shows who is next and where each lead stands. Lists you can type into everywhere. 0.11.0: the Qualifier plugin asks leads your own questions over several messages and tells the team who passed. 0.10.0: a message that may have gone out is never sent twice; security fixes. 0.9.1: the Sales Agent sets itself up from your chats. 0.8.0: plugins run their own code in a sandbox. 0.1.0: a shared WhatsApp inbox on WAHA with accounts, claims and signed messages. Tested with WAHA 2026.10.1 (GOWS) and Android Link 0.2.1."
+  releaseNotes: "0.19.4: the number switcher shows each number's unread chats beside it, not a total that looked like this number's. 0.19.3: the AI summary moves to the AI menu by the message box; the number switcher fits a narrow menu. 0.19.2: an edited message keeps its original text (click \"edited\"); relinking a number never removes messages. 0.19.1: Signal numbers: add a number on Signal, link it by QR, and the team answers it like a WhatsApp one (texts, files, voice notes, groups, reactions, edits); replying accepts a message request; the Signal bridge comes bundled. 0.18.0: Sales Agent v3 has a Routing tab: pick the playbook for new chats by business hours, and for leads by the Leads list they came from. 0.17.0: Sales Agent v3, a new plugin that sells on its own: playbooks, a catalog sheet, handoff rules, Autopilot within an admin's standing order; anyone on the number stops it in one click. Tested with WAHA 2026.11.1 (GOWS) and Android Link 0.2.1."

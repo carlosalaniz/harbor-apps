@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/wizarrrr/wizarr@sha256:cb78c7c581229792c3534bd1a720b586aeb14347532a08d27888fe11610c623f # tag: v2026.12.0
+    image: ghcr.io/wizarrrr/wizarr@sha256:078d754c15b2f0ea64c0930884e7c183da81df7a104d84e2d9029902805dacef # tag: v2026.12.2
     environment:
       PUID: "1000"
       PGID: "1000"

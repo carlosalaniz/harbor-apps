@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "n8n",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "010209b4042011f76788e9c6a2edacb820863d58fdacafe98dcf3540e19783d9"
+      "sha256": "be8204eae7866365684b9ad62253bcc01420ea175fb363eecd610469b239a7d5"
     },
     "compose.yaml": {
-      "sha256": "9a437c1cb94ea8a86c50983de80afbebe40c681fa826e0cf2269b9cd6464cd48"
+      "sha256": "f9970f586ed9608bb60ec3b68a9b80ec94813ce7b94e727ff821ae6e40ae191b"
     },
     "README.md": {
       "sha256": "1f7c11c451cf693b0daa8128e8ca116794b2b5a356bd4d47becb9d2aa4528022"
@@ -17,41 +17,42 @@
   },
   "images": {
     "web": {
-      "reference": "n8nio/n8n@sha256:bf88c3783fc4b2a90a007bb99b04ad2f6a9627f41499baf72ca67559c51c7f4c",
+      "reference": "n8nio/n8n@sha256:6883eff5bdbad2c821ee7be3bde9098a5f54e9b37cfd75548e4391a5d0d428dc",
       "repository": "n8nio/n8n",
-      "tag": "2.45.3",
+      "tag": "2.50.21",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c2daf54ae1c879b752c37a39f3c59290d6ad19ff170162af0142b207b2cf3138",
-      "appVersion": "2.45.3",
-      "imageCreated": "2026-10-23T07:15:54Z",
+      "platformDigest": "sha256:4f503cbcebf85faeffdd7172f4ba6d1eef6a64aa08eb5524bcfd4f16c1b9dc67",
+      "appVersion": "2.50.21",
+      "imageCreated": "2026-12-29T08:10:30Z",
       "source": "https://hub.docker.com/r/n8nio/n8n"
     },
     "postgres": {
-      "reference": "postgres@sha256:9e2cf6287f25c3151f4c9421ccce2b17f3e60061c111a29165e0d2cdd9ff0a97",
+      "reference": "postgres@sha256:8c56a5f8982cf54400049fdfa1887ac6c3894f9a3c2e1c96646a69a7b9751084",
       "repository": "postgres",
-      "tag": "16.15",
+      "tag": "16.16",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:f9d1e581cde3e4c8bc696b07e6f7b7aea1d41014b33a52b27990762daae61beb",
-      "appVersion": "16.15",
-      "imageCreated": "2026-10-21T00:38:09Z",
+      "platformDigest": "sha256:73e58c1416f6a41db12def341b6ae0b2da6f279e7a8474c866ea7f81c5634986",
+      "appVersion": "16.16",
+      "imageCreated": "2026-12-19T02:31:45Z",
       "source": "https://hub.docker.com/_/postgres"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-26",
-    "node": "v24.21.0",
+    "date": "2026-12-31",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.45.3",
-      "postgres": "16.15"
+      "web": "2.50.21",
+      "postgres": "16.16"
     },
     "notes": [
-      "Digest of postgres resolved 2026-10-26 via registry API (scripts/catalog-pin.mjs; postgres:16.15); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of web resolved 2026-10-26 via registry API (scripts/catalog-pin.mjs; n8nio/n8n:2.45.3); image config: ExposedPorts 5678/tcp, Volumes none, User node.",
-      "Smoke run 2026-10-26T05:48:34.590Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (2.45.2) healthy after 17 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 19 s, still healthy 60 s later; fresh install of revision 8 healthy after 17 s, still healthy 60 s later."
+      "Digest of postgres resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of web resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; n8nio/n8n:2.50.21); image config: ExposedPorts 5678/tcp, Volumes none, User node.",
+      "Smoke run 2026-12-31T13:27:36.147Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (2.45.3) healthy after 20 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 23 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 9 healthy after 22 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.3"
     ]
   },
   "assets": {

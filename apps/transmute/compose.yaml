@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/transmute-app/transmute@sha256:c1d6be40c46de126c61092b30f632d049565e0cd418cbe9ade39895d7120eab8 # tag: 2.2.1
+    image: ghcr.io/transmute-app/transmute@sha256:aa28bf8ec758768fb233b3aa23f46feb9517b58240052111c2652f4879fcb6f6 # tag: 2.5.0
     volumes:
       - {type: volume, source: data, target: "/app/data"}
 volumes:

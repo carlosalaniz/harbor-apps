@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "ollama",
-    "revision": "12"
+    "revision": "16"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "dd257b744cfb103d82dfd784508d3568768a789e7b8ed0d466ed3233805bbacf"
+      "sha256": "a05835b1d92626888aeb564f595631358b9b1479d190e37a57e544d87126a2c7"
     },
     "compose.yaml": {
-      "sha256": "e75c996703e2cb938825639aab636e9b7ba7c89abdfa80e11593c80594e8f5f0"
+      "sha256": "3519ab209a2781f19b3cb14cb290c47eb49c9bc9f965c54980dac04830ff6129"
     },
     "README.md": {
       "sha256": "b63c27547ec63e7b809eb1694f46868d87738c61040d407f2316f3d792caddac"
@@ -17,29 +17,29 @@
   },
   "images": {
     "ollama": {
-      "reference": "ollama/ollama@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd",
+      "reference": "ollama/ollama@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5",
       "repository": "ollama/ollama",
-      "tag": "0.40.21",
+      "tag": "0.40.26",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:0d86bde2e2f8bb0fd4798d233811601dead1f662d72164283f77e73ba1530fae",
-      "appVersion": "0.40.21",
-      "imageCreated": "2026-12-04T04:31:38Z",
+      "platformDigest": "sha256:e9bc8a42cd42adeb2b53c7d8d0da89044b8f70e4a77980a6cf8093d0f61a96d0",
+      "appVersion": "0.40.26",
+      "imageCreated": "2026-12-24T21:39:04Z",
       "source": "https://hub.docker.com/r/ollama/ollama"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-06",
+    "date": "2026-12-28",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "ollama": "0.40.21"
+      "ollama": "0.40.26"
     },
     "notes": [
-      "Digest of ollama resolved 2026-12-06 via registry API (scripts/catalog-pin.mjs; ollama/ollama:0.40.21); image config: ExposedPorts 11434/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-06T14:40:53.829Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 11 (0.40.19) healthy after 2 s, still healthy 60 s later; updated to revision 12 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 12 healthy after 1 s, still healthy 60 s later."
+      "Digest of ollama resolved 2026-12-28 via registry API (scripts/catalog-pin.mjs; ollama/ollama:0.40.26); image config: ExposedPorts 11434/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-28T14:36:56.400Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 15 (0.40.25) healthy after 1 s, still healthy 60 s later; updated to revision 16 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 16 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {

@@ -5,8 +5,8 @@ metadata:
   name: Homarr
   description: A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration.
 release:
-  revision: "14"
-  version: "2.16.0"
+  revision: "15"
+  version: "2.17.1"
 deployment:
   compose: compose.yaml
   multiInstance: true

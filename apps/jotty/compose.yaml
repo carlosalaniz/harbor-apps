@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/fccview/jotty@sha256:4face8fd1049d1ec3813f3da949d69fb68703f0f8421902a7a2de8ba3f1d61a6 # tag: 1.30.0
+    image: ghcr.io/fccview/jotty@sha256:69eb3713eca81a855453c41718bea2e7c192e71886d23dbb0b71acf2c8c73b91 # tag: 1.33.0
     environment:
       NODE_ENV: production
     volumes:

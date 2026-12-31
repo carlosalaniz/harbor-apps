@@ -9,8 +9,8 @@ provisionedCredentials:
   passwordEnv: ADMIN_PASS
   username: admin
 release:
-  revision: "8"
-  version: "2.6.0-patch.1"
+  revision: "9"
+  version: "2.7.2-patch.1"
 deployment:
   compose: compose.yaml
   multiInstance: true

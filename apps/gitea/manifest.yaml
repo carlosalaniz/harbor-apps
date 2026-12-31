@@ -5,7 +5,7 @@ metadata:
   name: "Gitea"
   description: "Painless self-hosted Git service with issues, pull requests, wikis, packages and CI."
 release:
-  revision: "1"
+  revision: "2"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -44,4 +44,4 @@ presentation:
   icon: icon.svg
   developer: "The Gitea Authors"
   website: https://about.gitea.com
-  releaseNotes: "Gitea 28.4.0 with SQLite; HTTPS clone only (SSH disabled in this profile)."
+  releaseNotes: "Gitea 28.5.0 with SQLite; HTTPS clone only (SSH disabled in this profile)."

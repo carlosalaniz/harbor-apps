@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "opencode",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "fd35f060a977c4fac7c8d4c8ff1e10089b73c3e993ba0123eaea10aa5f33be67"
+      "sha256": "088a806fe17084096bf3b274fdfe6f578784dcac45f84233685124934bc7c549"
     },
     "compose.yaml": {
-      "sha256": "52fe0554f393736cbc59b590a5f635bdd20fac79c8910adf75ae0eb1a18170f6"
+      "sha256": "043470396a311357e923c0dcc62f7d8c51b02fa8801c30913ed07bbb90c45f2e"
     },
     "README.md": {
       "sha256": "f928439c876dbfe733790c603bc47021b8c0d054d273a7e538e50a71875f7bfb"
@@ -17,32 +17,30 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/anomalyco/opencode@sha256:543fe6b18470c9e4787e9be9813c4d340fba5738085b833ea76fb330ddff514a",
+      "reference": "ghcr.io/anomalyco/opencode@sha256:de0dcdfb45b47080f9c01770cdd1c7af514cc2fb3dcd6cc3253b792fadb92dfa",
       "repository": "ghcr.io/anomalyco/opencode",
-      "tag": "1.19.0",
+      "tag": "1.19.6",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:60dc29bd3d2473aa6a3fddbff92fce4d9ebc01f1ff5bae6967d86adc3a502c2f",
-      "appVersion": "1.19.0",
-      "imageCreated": "2026-10-11T01:37:59Z",
+      "platformDigest": "sha256:84ecafcb75f72c1a388ce7756a1a9d49ae8459c0b76f570c6850d897e37364b3",
+      "appVersion": "1.19.6",
+      "imageCreated": "2026-11-17T07:20:15Z",
       "source": "https://ghcr.io/anomalyco/opencode"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-12",
-    "node": "v24.12.0",
-    "dockerEngine": "29.9.0",
-    "dockerCompose": "5.6.0",
+    "date": "2026-12-30",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "1.19.0"
+      "app": "1.19.6"
     },
     "notes": [
-      "Drafted by scripts/umbrel-import.mjs from the Umbrel package opencode (umbrel-apps 8c0026e); not yet run on a real Harbor host.",
-      "service app: user 1000:1000 dropped (named volumes keep the image's ownership)",
-      "Digest of app resolved 2026-10-12 via registry API (scripts/catalog-pin.mjs; ghcr.io/anomalyco/opencode@sha256:543fe6b18470c9e4787e9be9813c4d340fba5738085b833ea76fb330ddff514a); image config: ExposedPorts none, Volumes none, User root.",
-      "Live catalog run catalog-2026-10-12T18-21-32-harbor-q06: passed (healthy after 50s; page title \"OpenCode\"; health 200)",
-      "Revision 2 adds the app icon only (icon.png, presentation.icon); compose.yaml is byte-identical to the qualified revision 1."
+      "Digest of app resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; ghcr.io/anomalyco/opencode:1.19.6); image config: ExposedPorts none, Volumes none, User root.",
+      "Smoke run 2026-12-30T12:58:43.700Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (1.19.0) healthy after 6 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 18 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 3 healthy after 3 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.1"
     ]
   },
   "assets": {

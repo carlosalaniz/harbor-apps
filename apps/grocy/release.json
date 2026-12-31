@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "grocy",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "126f8d8eb1934400f2395610873d48c65d957a2a61e4caa58e25f5097f682f9b"
+      "sha256": "dbe257bfa98dd3436c1af7a40f9723b79b773f7ac1853d44ec038ad8d1c211fa"
     },
     "compose.yaml": {
-      "sha256": "be07a32e6dc6473cb5bb0f12bb3411b2ec8d8c28ba8b5f417b70d6141b0461ca"
+      "sha256": "871a5722f0e88c09dd8b74bd54e814e31823c159114c537809b1c4162b0cb1a9"
     },
     "README.md": {
       "sha256": "44411a14452517cdf3964bed2e835f9e001cdd964a815f4829a9153b2d4e5d66"
@@ -17,28 +17,29 @@
   },
   "images": {
     "server": {
-      "reference": "linuxserver/grocy@sha256:d63bffe9afb2ef1a23fa7ce0749cdaeba9c169fb644b16eed270884a1b2f4ac9",
+      "reference": "linuxserver/grocy@sha256:59ccbca5983fa1dd2d1a2c4cd5fdd9c9bebbbd0fd4a6caa06aa1588547fb7bc4",
       "repository": "linuxserver/grocy",
-      "tag": "4.7.1",
+      "tag": "4.8.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:04b76def84197b214369d3c373df25b012477e25ac656a1b94d5d254d3597b6c",
-      "appVersion": "4.7.1",
-      "imageCreated": "2026-10-21T20:44:51Z",
+      "platformDigest": "sha256:075fc872f845b7353034f0f3780b8bbfc7f29ed996b48522178728f39b298764",
+      "appVersion": "4.8.0",
+      "imageCreated": "2026-12-19T21:36:33Z",
       "source": "https://hub.docker.com/r/linuxserver/grocy"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-23",
-    "node": "v24.21.0",
+    "date": "2026-12-22",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "4.7.1"
+      "server": "4.8.0"
     },
     "notes": [
-      "Smoke run 2026-10-23T19:12:42.221Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (4.7.1) healthy after 1 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 3 healthy after 1 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-22 via registry API (scripts/catalog-pin.mjs; linuxserver/grocy:4.8.0); image config: ExposedPorts 443/tcp,80/tcp, Volumes /config, User root.",
+      "Smoke run 2026-12-22T12:55:05.949Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (4.7.1) healthy after 2 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 5 s, still healthy 60 s later; fresh install of revision 4 healthy after 1 s, still healthy 60 s later."
     ]
   },
   "assets": {

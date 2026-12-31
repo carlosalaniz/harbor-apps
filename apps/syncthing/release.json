@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "syncthing",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "32084814cc5ef08e50185d4d287f00856121cc90b88b85b05a444ba759f9819f"
+      "sha256": "ca2930a1e5e31adffbc22171eb98955f41807eea431386e7c33ae8b5142c26e4"
     },
     "compose.yaml": {
-      "sha256": "d7a9c6e5c539036fb5519a753cc24846041e128734e07083ada14a92b2d7ca9b"
+      "sha256": "eddc6ce341090b72497f305a51d16662ec30fbeabcd905907c672da12ba27378"
     },
     "README.md": {
       "sha256": "c27d50e9299a620661426f14ffbfc76b11ec472cbb1c62e7079dca99be27b7af"
@@ -17,29 +17,29 @@
   },
   "images": {
     "app": {
-      "reference": "syncthing/syncthing@sha256:2b71da7c0d0a91a6ae5285ad079226fecc0a365d08b27720e1f7037b018f7546",
+      "reference": "syncthing/syncthing@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078",
       "repository": "syncthing/syncthing",
-      "tag": "2.1.7",
+      "tag": "2.2.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:c28e86f5173bacc429aef92af915b5c4fac56e1a9dcd3875855fd51f664d0414",
-      "appVersion": "2.1.7",
-      "imageCreated": "2026-10-21T05:58:35Z",
+      "platformDigest": "sha256:a250857548bf876094264846dc34fb3edfdb41421d84325596d16a138a21e4f5",
+      "appVersion": "2.2.0",
+      "imageCreated": "2026-12-08T10:09:16Z",
       "source": "https://hub.docker.com/r/syncthing/syncthing"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-01",
-    "node": "v24.22.1",
+    "date": "2026-12-13",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "2.1.7"
+      "app": "2.2.0"
     },
     "notes": [
-      "Digest of app resolved 2026-11-01 via registry API (scripts/catalog-pin.mjs; syncthing/syncthing:2.1.7); image config: ExposedPorts 21027/udp,22000/tcp,22000/udp,8384/tcp, Volumes /var/syncthing, User root.",
-      "Smoke run 2026-11-01T05:33:18.646Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 1 (2.1.6) healthy after 7 s, still healthy 60 s later; updated to revision 2 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 2 healthy after 7 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-13 via registry API (scripts/catalog-pin.mjs; syncthing/syncthing:2.2.0); image config: ExposedPorts 21027/udp,22000/tcp,22000/udp,8384/tcp, Volumes /var/syncthing, User root.",
+      "Smoke run 2026-12-13T20:13:48.094Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (2.1.7) healthy after 7 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 7 s, still healthy 60 s later; fresh install of revision 3 healthy after 7 s, still healthy 60 s later."
     ]
   },
   "assets": {
