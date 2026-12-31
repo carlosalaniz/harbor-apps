@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "docuseal",
-    "revision": "15"
+    "revision": "16"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "4bcbfa7725dcb6a4f6365905bc88b9b3fc888362bf4174d3ca00b4cb07bc5717"
+      "sha256": "82e241dd6b14dc149d6c5983525a67ba55f44eb50da0978f5886ea6cdbcb00f0"
     },
     "compose.yaml": {
-      "sha256": "aab4f1e59a2b804fa35f002789ecd989eeb4eb588055f0009e48a25c403c6b4c"
+      "sha256": "78a0b1e0deb579078d6ddaca35dbc9f469f2a6fb45e9ab332c1dc8d9ae34371e"
     },
     "README.md": {
       "sha256": "76b59fad36b1e941f4ef438f71c1c1f460a4b281af6491185876b0803ded6d7e"
@@ -17,13 +17,13 @@
   },
   "images": {
     "server": {
-      "reference": "docuseal/docuseal@sha256:50775ac082f1abcea36460c52a88a7bf7fab3624c47cf74acb9754699f65c0dd",
+      "reference": "docuseal/docuseal@sha256:6656895f8a5cb2c260844a823b7ed6159fc8e641eaf72f81a518d89f8d636de2",
       "repository": "docuseal/docuseal",
-      "tag": "3.4.4",
+      "tag": "3.4.5",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:7463f60a1861faf6e999e4468f3060dd8189495068fb3b1719f6ecb1f1333229",
-      "appVersion": "3.4.4",
-      "imageCreated": "2026-12-21T11:33:12Z",
+      "platformDigest": "sha256:de9434981d1dcb217ff16f30b882e3b90b0b061f33dfdf2d6b9a885178111355",
+      "appVersion": "3.4.5",
+      "imageCreated": "2026-12-28T17:06:46Z",
       "source": "https://hub.docker.com/r/docuseal/docuseal"
     },
     "db": {
@@ -39,19 +39,20 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-23",
+    "date": "2026-12-31",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "3.4.4",
+      "server": "3.4.5",
       "db": "17.12"
     },
     "notes": [
-      "Digest of server resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; docuseal/docuseal:3.4.4); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Digest of db resolved 2026-12-23 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Smoke run 2026-12-23T12:28:22.705Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 14 (3.4.3) healthy after 4 s, still healthy 60 s later; updated to revision 15 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 15 healthy after 4 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; docuseal/docuseal:3.4.5); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Digest of db resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Smoke run 2026-12-31T13:17:36.585Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 15 (3.4.4) healthy after 4 s, still healthy 60 s later; updated to revision 16 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 16 healthy after 3 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.3"
     ]
   },
   "assets": {
