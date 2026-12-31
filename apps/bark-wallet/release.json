@@ -49,7 +49,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -63,8 +63,8 @@
       "Digest of web resolved 2026-11-16 via registry API (scripts/catalog-pin.mjs; secondark/bark-web:0.11.0); image config: ExposedPorts 8080/tcp, Volumes none, User 101.",
       "Digest of api resolved 2026-11-16 via registry API (scripts/catalog-pin.mjs; secondark/bark-web-api:0.11.0); image config: ExposedPorts 4001/tcp, Volumes none, User node.",
       "Digest of barkd resolved 2026-11-16 via registry API (scripts/catalog-pin.mjs; secondark/bark:0.8.1); image config: ExposedPorts none, Volumes none, User root.",
-      "Smoke run 2026-12-29T17:45:06.773Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.11.0-patch.1) healthy after 2 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 17 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 4 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.58.0"
+      "Smoke run 2026-12-31T17:35:55.656Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.11.0-patch.1) healthy after 2 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 17 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 4 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.4"
     ]
   },
   "assets": {
