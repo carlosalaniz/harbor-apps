@@ -5,8 +5,8 @@ metadata:
   name: Jackett
   description: "Lets programs such as Sonarr and Radarr search many torrent sites through one place. On its own it is only a search page."
 release:
-  revision: "26"
-  version: "0.24.3078"
+  revision: "27"
+  version: "0.24.3082"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for

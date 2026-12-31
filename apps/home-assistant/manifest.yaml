@@ -5,8 +5,8 @@ metadata:
   name: "Home Assistant"
   description: "Open-source home automation: control lights, sensors, heating and thousands of devices from one dashboard, with automations that run locally."
 release:
-  revision: "9"
-  version: "2026.12.3"
+  revision: "10"
+  version: "2026.12.4"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for
@@ -167,4 +167,4 @@ presentation:
   icon: icon.svg
   developer: "Open Home Foundation"
   website: https://www.home-assistant.io
-  releaseNotes: "Home Assistant 2026.12.3, the Container installation (no add-ons). Devices are added by address: no automatic discovery, USB sticks or Bluetooth adapters on Harbor."
+  releaseNotes: "Home Assistant 2026.12.4, the Container installation (no add-ons). Devices are added by address: no automatic discovery, USB sticks or Bluetooth adapters on Harbor."

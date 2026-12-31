@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "webcheck",
-    "revision": "19"
+    "revision": "20"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cd6b668d24fedf6129d216a76e972708f0ba973939104084dd7507c4de2a6b4a"
+      "sha256": "c45a174a6009ffea153b90c8ce039db88e38dc0fa2209d03a75547bfc1a3d14a"
     },
     "compose.yaml": {
-      "sha256": "12b5dca98b86e203475428ec4bfd98d81292a9468ebc622d7fe90eef4572b0ad"
+      "sha256": "a8e20f1875c2c255675fd821744ba0f6b4ed4713035b51e0b7f627763a6e48a9"
     },
     "README.md": {
       "sha256": "cc56bf1d4f54339d75492c8d1bcf6c8c0fec9a075fb10e7cd7a1646e292d1b79"
@@ -17,29 +17,30 @@
   },
   "images": {
     "server": {
-      "reference": "ghcr.io/lissy93/web-check@sha256:1eeee5ba663af9b6b39ecd4eade19779c440996ac159bbb1a741a278965f3add",
+      "reference": "ghcr.io/lissy93/web-check@sha256:6e1c2cdb5314677bab5b456bddbdc67b06dcc2afd085978b3c13380034b67a8a",
       "repository": "ghcr.io/lissy93/web-check",
-      "tag": "2.4.10",
+      "tag": "2.4.11",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:e43012d7ceb0665e8c9463e0f14174676a6e62bbe76c0fd6e74d15518e77bebe",
-      "appVersion": "2.4.10",
-      "imageCreated": "2026-12-23T11:26:02Z",
+      "platformDigest": "sha256:0eeb65ef689edf7477eb0f0b757e1431993053108a9136573e7a024ec0cd3b1e",
+      "appVersion": "2.4.11",
+      "imageCreated": "2026-12-28T00:08:50Z",
       "source": "https://ghcr.io/lissy93/web-check"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-25",
+    "date": "2026-12-30",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "server": "2.4.10"
+      "server": "2.4.11"
     },
     "notes": [
-      "Digest of server resolved 2026-12-25 via registry API (scripts/catalog-pin.mjs; ghcr.io/lissy93/web-check:2.4.10); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-25T12:23:44.406Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 17 (2.4.9) healthy after 2 s, still healthy 60 s later; updated to revision 18 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 18 healthy after 1 s, still healthy 60 s later."
+      "Digest of server resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; ghcr.io/lissy93/web-check:2.4.11); image config: ExposedPorts 3000/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-30T12:58:59.195Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 18 (2.4.10) healthy after 6 s, still healthy 60 s later; updated to revision 19 without a rollback, healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 19 healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.1"
     ]
   },
   "assets": {

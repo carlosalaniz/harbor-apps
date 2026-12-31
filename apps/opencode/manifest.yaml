@@ -5,8 +5,8 @@ metadata:
   name: OpenCode
   description: "An AI helper that writes and changes code for you, in the browser. It needs an account or key from an AI provider. It can also run commands inside its own container."
 release:
-  revision: "3"
-  version: 1.19.0
+  revision: "4"
+  version: "1.19.6"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml

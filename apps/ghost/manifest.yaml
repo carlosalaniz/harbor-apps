@@ -5,8 +5,8 @@ metadata:
   name: Ghost
   description: "Your own blog or newsletter: write in a clean editor, choose a design, let readers sign up and, if you like, pay."
 release:
-  revision: "21"
-  version: "6.85.1"
+  revision: "22"
+  version: "6.85.2"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for

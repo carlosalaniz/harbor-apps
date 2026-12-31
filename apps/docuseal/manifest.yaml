@@ -5,8 +5,8 @@ metadata:
   name: DocuSeal
   description: "Send a document and get it back signed. You place the fields on a PDF, people sign in their browser, and you keep the signed copy."
 release:
-  revision: "16"
-  version: "3.4.4"
+  revision: "17"
+  version: "3.4.5"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for

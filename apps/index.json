@@ -102,11 +102,11 @@
       "dir": "databag"
     },
     "docmost": {
-      "revision": "5",
+      "revision": "6",
       "dir": "docmost"
     },
     "docuseal": {
-      "revision": "16",
+      "revision": "17",
       "dir": "docuseal"
     },
     "downtify": {
@@ -146,7 +146,7 @@
       "dir": "ersatztv-legacy"
     },
     "etherpad": {
-      "revision": "25",
+      "revision": "26",
       "dir": "etherpad"
     },
     "excalidraw": {
@@ -170,7 +170,7 @@
       "dir": "foldergram"
     },
     "forgejo": {
-      "revision": "4",
+      "revision": "5",
       "dir": "forgejo"
     },
     "fossflow": {
@@ -182,11 +182,11 @@
       "dir": "freshrss"
     },
     "ghost": {
-      "revision": "21",
+      "revision": "22",
       "dir": "ghost"
     },
     "ghostfolio": {
-      "revision": "21",
+      "revision": "23",
       "dir": "ghostfolio"
     },
     "gitea": {
@@ -194,7 +194,7 @@
       "dir": "gitea"
     },
     "gitea-mirror": {
-      "revision": "33",
+      "revision": "35",
       "dir": "gitea-mirror"
     },
     "grafana": {
@@ -210,7 +210,7 @@
       "dir": "gupt"
     },
     "heimdall": {
-      "revision": "9",
+      "revision": "10",
       "dir": "heimdall"
     },
     "hermes-agent": {
@@ -222,7 +222,7 @@
       "dir": "homarr"
     },
     "home-assistant": {
-      "revision": "9",
+      "revision": "10",
       "dir": "home-assistant"
     },
     "homebox": {
@@ -230,7 +230,7 @@
       "dir": "homebox"
     },
     "hortusfox": {
-      "revision": "7",
+      "revision": "8",
       "dir": "hortusfox"
     },
     "idrive": {
@@ -258,7 +258,7 @@
       "dir": "ip-lookup"
     },
     "jackett": {
-      "revision": "26",
+      "revision": "27",
       "dir": "jackett"
     },
     "jellyfin": {
@@ -286,7 +286,7 @@
       "dir": "kiwix"
     },
     "kt-stores": {
-      "revision": "16",
+      "revision": "18",
       "dir": "kt-stores"
     },
     "langflow": {
@@ -350,7 +350,7 @@
       "dir": "myspeed"
     },
     "n8n": {
-      "revision": "9",
+      "revision": "10",
       "dir": "n8n"
     },
     "navidrome": {
@@ -402,7 +402,7 @@
       "dir": "open-webui-shared"
     },
     "opencode": {
-      "revision": "3",
+      "revision": "4",
       "dir": "opencode"
     },
     "overseerr": {
@@ -593,6 +593,10 @@
       "revision": "3",
       "dir": "vert"
     },
+    "virtual-machine": {
+      "revision": "4",
+      "dir": "virtual-machine"
+    },
     "waha": {
       "revision": "5",
       "dir": "waha"
@@ -610,7 +614,7 @@
       "dir": "wavelog"
     },
     "webcheck": {
-      "revision": "19",
+      "revision": "20",
       "dir": "webcheck"
     },
     "whoogle-search": {

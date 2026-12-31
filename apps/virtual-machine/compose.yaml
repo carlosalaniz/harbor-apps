@@ -1,0 +1,20 @@
+services:
+  vm:
+    # qemus/qemu 7.50 with Harbor's viewer: shared clipboard, screen the size of the browser window
+    # (https://github.com/carlosalaniz/harbor-vm-image)
+    image: ghcr.io/carlosalaniz/harbor-vm-image@sha256:946863464c3b4bfb5b34dd325ca84752f0a53cbe859c6a78b67d231a95d8d742 # tag: 7.50.1
+    environment:
+      # Only the browser viewer on 8006; no raw VNC port (Harbor publishes endpoints itself).
+      DISPLAY: web
+      # user-mode networking (passt): the guest reaches the internet without NET_ADMIN or /dev/net/tun
+      NETWORK: user
+      # start from the downloaded system disk, not the empty extra disk (the image's default puts it last)
+      BOOT_INDEX: "1"
+      # shared clipboard: QEMU's own clipboard agent on a virtio port the guest's spice-vdagent talks to; QEMU bridges
+      # it to the VNC clipboard, which the viewer keeps equal to the browser's. mouse=off: the channel carries the mouse
+      # too by default and keeps the old screen size, so the pointer is off after a resize; the USB tablet is right
+      ARGUMENTS: "-chardev qemu-vdagent,id=vdagent0,name=vdagent,mouse=off,clipboard=on -device virtio-serial-pci,id=vdserial0 -device virtserialport,bus=vdserial0.0,chardev=vdagent0,name=com.redhat.spice.0"
+    volumes:
+      - {type: volume, source: storage, target: /storage}
+volumes:
+  storage: {}

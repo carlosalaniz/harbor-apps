@@ -9,8 +9,8 @@ provisionedCredentials:
   passwordEnv: APP_ADMIN_PASSWORD
   username: admin@hortusfox.local
 release:
-  revision: "7"
-  version: "6.5"
+  revision: "8"
+  version: "6.6"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for

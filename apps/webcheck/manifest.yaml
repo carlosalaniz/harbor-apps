@@ -5,8 +5,8 @@ metadata:
   name: WebCheck
   description: "Type the address of a website and see what can be found out about it: where it runs, its security settings, its certificates and the trackers it uses."
 release:
-  revision: "19"
-  version: "2.4.10"
+  revision: "20"
+  version: "2.4.11"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml

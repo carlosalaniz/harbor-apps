@@ -5,8 +5,8 @@ metadata:
   name: KT Stores
   description: "Separate knowledge stores any AI agent can discover and search through MCP. Drop in your documents, and KT Stores indexes them in the background, describes each store, and lets agents pick the right one."
 release:
-  revision: "16"
-  version: 0.4.2
+  revision: "18"
+  version: 0.4.4
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for
@@ -90,4 +90,4 @@ presentation:
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/kt-stores
   source: https://github.com/carlosalaniz/kt-stores
-  releaseNotes: "0.4.2: Chats and documents with emoji no longer fail to index. A file that failed with \"unexpected end of hex escape\" is indexed when you press Retry next to it in its store. Files that are already indexed are not read again. 0.4.1 sends fewer images to the Reviews page: only those with a number that could not be read, or with text that looks wrong or incomplete."
+  releaseNotes: "0.4.4: A store can let its images pass without review. On Reviews, Let all images of a store pass takes its images off the list, and later ones are not added. Search still finds them and says that nobody has checked them. To be asked again, tick Ask me to check unsure images on the store's page. 0.4.3 added Clear queue, which stops indexing the files a store has waiting."

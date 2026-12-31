@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "docmost",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8fdf1d00fbacc0de4ab7f4841265e9e908bc72ef0975ebf8345bb0af100cd8c2"
+      "sha256": "53c986c4b3ec2065f4f2251ad93e4ca57b5772a4feccee70bdbb3433ba02e543"
     },
     "compose.yaml": {
-      "sha256": "58eb9d48f95ee46b23491b15fb1a2f79e5841733cc35a9e246da2efadd464289"
+      "sha256": "bb79e66150bfe6b9d082340727c75042e947eef01224e3914196f8986ae75a5b"
     },
     "README.md": {
       "sha256": "ab48a3178639e46a6cbdb4e3c8d18b5b66b18e59495de2bff8edd27848e40f9d"
@@ -27,43 +27,44 @@
       "source": "https://hub.docker.com/r/docmost/docmost"
     },
     "db": {
-      "reference": "postgres@sha256:2d2b8998d31037bf721cfdf764d76ba74171b4fab3431b7f72c27c56ddbdf9e3",
+      "reference": "postgres@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57",
       "repository": "postgres",
-      "tag": "17.11",
+      "tag": "17.12",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:3cec7eb015ba8adb28139fa5c83b8489cdf0e666e53dfdf20f598ae0cc8739e3",
-      "appVersion": "17.11",
-      "imageCreated": "2026-10-06T01:33:02Z",
+      "platformDigest": "sha256:6114b760ee2297b648beb51c25a7beb32c5096e4a7c20d9f74191a58f6206934",
+      "appVersion": "17.12",
+      "imageCreated": "2026-12-19T02:31:45Z",
       "source": "https://hub.docker.com/_/postgres"
     },
     "redis": {
-      "reference": "redis@sha256:2c2dff791878316e3b083188be0d578423b24813cdda5de0e80ea4f7b3e6bfd6",
+      "reference": "redis@sha256:1a83f8503a70bf0197c8a1dbf96a12ade5954714e9170955cc6e9159431b7a71",
       "repository": "redis",
-      "tag": "8.10.2",
+      "tag": "8.12.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:6e9101032a2126aeeb4b1e862ac77d2fcf26b831ae37e5ff2e69169f82ddd411",
-      "appVersion": "8.10.2",
-      "imageCreated": "2026-10-06T01:39:38Z",
+      "platformDigest": "sha256:2b35f3c18edf60c6c7ba74d3f1515c2bd975b1b7b67222d6f248f63bb123da7a",
+      "appVersion": "8.12.2",
+      "imageCreated": "2026-12-19T02:39:42Z",
       "source": "https://hub.docker.com/_/redis"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-16",
-    "node": "v24.21.0",
+    "date": "2026-12-30",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "web": "0.96.0",
-      "db": "17.11",
-      "redis": "8.10.2"
+      "db": "17.12",
+      "redis": "8.12.2"
     },
     "notes": [
-      "Digest of web resolved 2026-10-16 via registry API (scripts/catalog-pin.mjs; docmost/docmost:0.96.0); image config: ExposedPorts 3000/tcp, Volumes /app/data/storage, User node.",
-      "Digest of db resolved 2026-10-16 via registry API (scripts/catalog-pin.mjs; postgres:17.11); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-10-16 via registry API (scripts/catalog-pin.mjs; redis:8.10.2); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Smoke run 2026-10-16T05:42:57.898Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (0.96.0-patch.1) healthy after 8 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 8 s, still healthy 60 s later; fresh install of revision 4 healthy after 8 s, still healthy 60 s later."
+      "Digest of web resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; docmost/docmost:0.96.0); image config: ExposedPorts 3000/tcp, Volumes /app/data/storage, User node.",
+      "Digest of db resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; redis:8.12.2); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Smoke run 2026-12-30T13:05:18.515Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.96.0-patch.1) healthy after 11 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 6 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 5 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.1"
     ]
   },
   "assets": {
