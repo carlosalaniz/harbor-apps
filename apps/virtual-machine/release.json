@@ -28,10 +28,19 @@
     }
   },
   "qualification": {
-    "status": "pending",
-    "date": "2026-12-12",
+    "status": "passed",
+    "date": "2026-12-31",
+    "node": "v24.22.3",
+    "dockerEngine": "28.0.4",
+    "dockerCompose": "5.8.1",
+    "hostOs": "Ubuntu 24.04.5 LTS x86_64",
+    "appVersions": {
+      "vm": "7.50.1"
+    },
     "notes": [
-      "Digest of vm resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-vm-image:7.50.1); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root."
+      "Digest of vm resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-vm-image:7.50.1); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root.",
+      "Smoke run 2026-12-31T17:03:45.251Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 3 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.3"
     ]
   },
   "assets": {
