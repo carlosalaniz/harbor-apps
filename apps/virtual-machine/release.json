@@ -2,36 +2,36 @@
   "schemaVersion": 1,
   "package": {
     "id": "virtual-machine",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ec1d842710a9964a2f528bde18690ce886595a33b4079e033d55907daacd6191"
+      "sha256": "dfe23b18e1680745baf09bec713904278e61d0f06fa102a3c00777ca01158698"
     },
     "compose.yaml": {
-      "sha256": "cccdcfb7c24e93ab5d0fbf3b897b5d129a5a1483f7252498bdbfa2cf5cc27777"
+      "sha256": "8a6bfc838d50e98e6e3cb2c41f9e2b0eb506b68d700b8d5b452f5ee910174b24"
     },
     "README.md": {
-      "sha256": "75bb5bdc2c24a7eab308e1ebacd1bdb09ce0765cc01ec16a0084400cb01702d7"
+      "sha256": "05b13fc97403d1adc75052027691b990c2284739e1082e5dae061810c39864af"
     }
   },
   "images": {
     "vm": {
-      "reference": "qemux/qemu@sha256:e7f6fda52503a546fd649670ba46e4bc23dc6dcef275bc3fac48877fbbc430df",
-      "repository": "qemux/qemu",
-      "tag": "7.50",
+      "reference": "ghcr.io/carlosalaniz/harbor-vm-image@sha256:946863464c3b4bfb5b34dd325ca84752f0a53cbe859c6a78b67d231a95d8d742",
+      "repository": "ghcr.io/carlosalaniz/harbor-vm-image",
+      "tag": "7.50.1",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:1a2442ff34d4676e921597d4905c6e72924e19d90f16980725f8a344998f0358",
-      "appVersion": "7.50",
-      "imageCreated": "2026-09-08T04:34:48Z",
-      "source": "https://hub.docker.com/r/qemux/qemu"
+      "platformDigest": "sha256:7db8c43101dc77cc9a0e6e1e8d847de8a0106a1c4ddb3503d5c40a6db1ea65f0",
+      "appVersion": "7.50.1",
+      "imageCreated": "2026-12-31T16:57:40Z",
+      "source": "https://ghcr.io/carlosalaniz/harbor-vm-image"
     }
   },
   "qualification": {
     "status": "pending",
     "date": "2026-12-12",
     "notes": [
-      "Digest of vm resolved 2026-12-12 via registry API (scripts/catalog-pin.mjs; qemux/qemu@sha256:e7f6fda52503a546fd649670ba46e4bc23dc6dcef275bc3fac48877fbbc430df); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root."
+      "Digest of vm resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-vm-image:7.50.1); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root."
     ]
   },
   "assets": {

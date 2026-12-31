@@ -2,9 +2,9 @@
 
 A full computer inside Harbor. Pick an operating system when you install it, then use its desktop in your browser.
 It runs on [QEMU](https://www.qemu.org/) with hardware acceleration, packaged by
-[qemus/qemu](https://github.com/qemus/qemu).
+[qemus/qemu](https://github.com/qemus/qemu), with a [viewer made for Harbor](https://github.com/carlosalaniz/harbor-vm-image).
 
-- Source code: https://github.com/qemus/qemu
+- Source code: https://github.com/qemus/qemu and https://github.com/carlosalaniz/harbor-vm-image
 
 **Operating systems.** Kali Linux for now. More will come as choices in the same app.
 
@@ -27,8 +27,19 @@ services inside the machine.
 **Access.** The page is the machine's screen and keyboard, so Harbor's app login is always on. The password is shown
 once at install; the app page shows it again.
 
-**Clipboard.** Open the viewer's side menu → **Clipboard**. Text you copy in the machine shows up there; text you put
-there can be pasted in the machine. The machine needs `spice-vdagent` running (Kali: `sudo apt install spice-vdagent`
-if it is missing, then sign out and in).
+**Clipboard.** Copy and paste between your computer and the machine with the usual shortcuts. On a Mac use Cmd+C and
+Cmd+V; in a terminal add Shift. It shares text, up to 1 MB. At an https address Chrome asks once to read the clipboard;
+allow it and the paste entries in the machine's own menus work too. The machine needs `spice-vdagent`, which Kali has.
+
+**Screen size.** The machine's screen can take the size of the browser window. Kali needs this once: open a terminal on
+its desktop and run
+
+```
+curl -fsSL https://raw.githubusercontent.com/carlosalaniz/harbor-vm-image/main/guest/kali-fit-screen.sh | sh
+```
+
+It works for new and existing machines, and stays on after a restart. Until then the picture is scaled to fit.
+
+**Updating from release 2.** The machine keeps its disk and restarts once.
 
 **Several machines.** Install the app again for a second machine; each copy has its own disk and settings.
