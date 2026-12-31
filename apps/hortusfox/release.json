@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "hortusfox",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "33697b3802807f1ec2621da0709ccd66595113502fc0695d1ff2e6ca17479ef1"
+      "sha256": "2a39b8bc0b056f31139eca14c6029b9402f6736672280a24d76995f6a8e7ace6"
     },
     "compose.yaml": {
-      "sha256": "eeed11167be2610f305813981a66c06f4c994b0a6a51816b54eac0b68e622f55"
+      "sha256": "8ab2ff3267db3affb9e3af87fb4979db17d898f14bd06d7599bed03e5b61dfec"
     },
     "README.md": {
       "sha256": "0c4802ce51ccc2ee305653c11d821d4b84a7d9126d712c010d44034735e09eda"
@@ -17,13 +17,13 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/danielbrendel/hortusfox-web@sha256:796588177b3a2e1df500362aeb2618e2447e98ed2926e3dc0415177fd4de0a6b",
+      "reference": "ghcr.io/danielbrendel/hortusfox-web@sha256:4dfdf520be39231a186be5eb0a5027f183dc7e26b2634d0d7d646136226904c6",
       "repository": "ghcr.io/danielbrendel/hortusfox-web",
-      "tag": "v6.5",
+      "tag": "v6.6",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:9f611ee35b62e5902c1c653bca3cbb03793d984897ce3a6810da3efd878b3320",
-      "appVersion": "6.5",
-      "imageCreated": "2026-12-24T10:30:24Z",
+      "platformDigest": "sha256:7559bdd6692756606911074f821d687ccca20cf560e3db59a4baf03d93fe41e2",
+      "appVersion": "6.6",
+      "imageCreated": "2026-12-27T21:55:22Z",
       "source": "https://ghcr.io/danielbrendel/hortusfox-web"
     },
     "db": {
@@ -39,19 +39,20 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-26",
+    "date": "2026-12-31",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "6.5",
+      "app": "6.6",
       "db": "11.8.10"
     },
     "notes": [
-      "Digest of app resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; ghcr.io/danielbrendel/hortusfox-web:v6.5); image config: ExposedPorts 80/tcp, Volumes /var/www/html/app/logs,/var/www/html/app/migrations,/var/www/html/public/attachments,/var/www/html/public/backup,/var/www/html/public/img,/var/www/html/public/themes, User root.",
-      "Digest of db resolved 2026-12-26 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.10); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
-      "Smoke run 2026-12-26T11:56:47.701Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (6.4) healthy after 9 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 9 s, still healthy 60 s later; fresh install of revision 6 healthy after 14 s, still healthy 60 s later."
+      "Digest of app resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/danielbrendel/hortusfox-web:v6.6); image config: ExposedPorts 80/tcp, Volumes /var/www/html/app/logs,/var/www/html/app/migrations,/var/www/html/public/attachments,/var/www/html/public/backup,/var/www/html/public/img,/var/www/html/public/themes, User root.",
+      "Digest of db resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.10); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
+      "Smoke run 2026-12-31T13:25:17.762Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (6.5) healthy after 9 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 9 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 7 healthy after 14 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.3"
     ]
   },
   "assets": {
