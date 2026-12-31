@@ -39,7 +39,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -51,8 +51,8 @@
     "notes": [
       "Digest of app resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; akaunting/akaunting:3.3.3); image config: ExposedPorts 80/tcp, Volumes none, User root.",
       "Digest of db resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; mariadb:11.8.10); image config: ExposedPorts 3306/tcp, Volumes /var/lib/mysql, User root.",
-      "Smoke run 2026-12-29T17:38:28.659Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (3.3.3) healthy after 18 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 13 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 10 healthy after 20 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.58.0"
+      "Smoke run 2026-12-31T17:29:31.769Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (3.3.3) healthy after 34 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 26 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 10 healthy after 32 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.4"
     ]
   },
   "assets": {
