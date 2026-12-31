@@ -31,15 +31,32 @@ once at install; the app page shows it again.
 Cmd+V; in a terminal add Shift. It shares text, up to 1 MB. At an https address Chrome asks once to read the clipboard;
 allow it and the paste entries in the machine's own menus work too. The machine needs `spice-vdagent`, which Kali has.
 
-**Screen size.** The machine's screen can take the size of the browser window. Kali needs this once: open a terminal on
-its desktop and run
+**Screen size.** The machine's screen can follow the size of the browser window. Kali needs this once: open a terminal on
+its desktop and paste this (no `sudo`; it downloads nothing)
 
 ```
-curl -fsSL https://raw.githubusercontent.com/carlosalaniz/harbor-vm-image/main/guest/kali-fit-screen.sh | sh
+mkdir -p ~/.config/autostart
+cat > ~/.config/autostart/xautoresize.desktop <<'END'
+[Desktop Entry]
+Type=Application
+Name=Xautoresize
+Comment=Fit the screen to the browser window
+Exec=sh -c "xrandr -s 0; exec xautoresize"
+END
+pkill -x xautoresize
+xrandr -s 0
+setsid xautoresize >/dev/null 2>&1 </dev/null &
 ```
 
 It works for new and existing machines, and stays on after a restart. Until then the picture is scaled to fit.
 
-**Updating from release 2.** The machine keeps its disk and restarts once.
+**The screen does not follow the window?** Your browser may have an older choice saved. Open the small tab on the left
+edge of the viewer, click the gear and set *Scaling mode* to *Remote resizing*.
+
+**Speed.** In a big window the machine draws fewer pixels and the picture is stretched to fit. Choose how many with the
+gear, *Screen detail*: *Automatic* is a good start, *Sharpest* draws every pixel. *Quality* under *Advanced* is the
+picture's quality: lower is faster, and text gets hard to read near the bottom; 6 is the normal value.
+
+**Updating.** The machine keeps its disk and restarts once. Save your work in it first.
 
 **Several machines.** Install the app again for a second machine; each copy has its own disk and settings.

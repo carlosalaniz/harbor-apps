@@ -1,11 +1,13 @@
 services:
   vm:
-    # qemus/qemu 7.50 with Harbor's viewer: shared clipboard, screen the size of the browser window
+    # qemus/qemu 7.50 with Harbor's viewer: shared clipboard, screen that follows the browser window
     # (https://github.com/carlosalaniz/harbor-vm-image)
-    image: ghcr.io/carlosalaniz/harbor-vm-image@sha256:946863464c3b4bfb5b34dd325ca84752f0a53cbe859c6a78b67d231a95d8d742 # tag: 7.50.1
+    image: ghcr.io/carlosalaniz/harbor-vm-image@sha256:b7050153fe858bb3d1c233e7cca7198f1f304e057bb8660ff5d2fc22dcdb25fb # tag: 7.50.2
     environment:
       # Only the browser viewer on 8006; no raw VNC port (Harbor publishes endpoints itself).
       DISPLAY: web
+      # lets QEMU send JPEG: faster in a big window. Without it the viewer's Quality setting does nothing
+      LOSSY: "Y"
       # user-mode networking (passt): the guest reaches the internet without NET_ADMIN or /dev/net/tun
       NETWORK: user
       # start from the downloaded system disk, not the empty extra disk (the image's default puts it last)

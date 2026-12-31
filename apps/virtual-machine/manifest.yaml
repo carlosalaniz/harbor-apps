@@ -5,8 +5,8 @@ metadata:
   name: Virtual Machine
   description: "A second computer that runs inside this one. Pick a system, for now Kali Linux, and use its desktop in your browser. What you do in it stays apart from your other apps."
 release:
-  revision: "4"
-  version: "7.50.1"
+  revision: "5"
+  version: "7.50.2"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for
@@ -95,3 +95,4 @@ presentation:
   developer: QEMU in Docker (qemus)
   website: https://github.com/qemus/qemu
   source: https://github.com/qemus/qemu
+  releaseNotes: "Faster in big browser windows: the machine draws fewer pixels and the picture is stretched to fit. Choose how many in the viewer: gear, Screen detail. The Quality setting works now; if text looks blurry, raise it to 6. The machine keeps its disk and restarts once: save your work in it first."

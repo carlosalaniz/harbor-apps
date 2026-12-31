@@ -2,28 +2,28 @@
   "schemaVersion": 1,
   "package": {
     "id": "virtual-machine",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "b015fa5111cc31ea60a38f475fff1218c66ea1959bf06474ab178622a6d7a7ae"
+      "sha256": "8a6cc6481e784b83ac0093da61f7691025cc743ca5086deed00d65caab10c42b"
     },
     "compose.yaml": {
-      "sha256": "8a6bfc838d50e98e6e3cb2c41f9e2b0eb506b68d700b8d5b452f5ee910174b24"
+      "sha256": "4165eb3877cfbb0ec9c72ec9474a5958c81a5fe0bce462ffcb0c6b4f8d519a20"
     },
     "README.md": {
-      "sha256": "05b13fc97403d1adc75052027691b990c2284739e1082e5dae061810c39864af"
+      "sha256": "f996f913aa6336d61f7d51ae9a3c3ade3ac2d289ad39de3b6dc3174f8c28e646"
     }
   },
   "images": {
     "vm": {
-      "reference": "ghcr.io/carlosalaniz/harbor-vm-image@sha256:946863464c3b4bfb5b34dd325ca84752f0a53cbe859c6a78b67d231a95d8d742",
+      "reference": "ghcr.io/carlosalaniz/harbor-vm-image@sha256:b7050153fe858bb3d1c233e7cca7198f1f304e057bb8660ff5d2fc22dcdb25fb",
       "repository": "ghcr.io/carlosalaniz/harbor-vm-image",
-      "tag": "7.50.1",
+      "tag": "7.50.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:7db8c43101dc77cc9a0e6e1e8d847de8a0106a1c4ddb3503d5c40a6db1ea65f0",
-      "appVersion": "7.50.1",
-      "imageCreated": "2026-12-31T16:57:40Z",
+      "platformDigest": "sha256:dd436ebcf806fc663cd77f2e121aa4c445cfb7ce756bb74cc7e3ea35a813fce3",
+      "appVersion": "7.50.2",
+      "imageCreated": "2026-12-31T19:56:54Z",
       "source": "https://ghcr.io/carlosalaniz/harbor-vm-image"
     }
   },
@@ -35,12 +35,12 @@
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "vm": "7.50.1"
+      "vm": "7.50.2"
     },
     "notes": [
-      "Digest of vm resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-vm-image:7.50.1); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root.",
-      "Smoke run 2026-12-31T17:03:45.251Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 3 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.59.3"
+      "Digest of vm resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-vm-image:7.50.2); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root.",
+      "Smoke run 2026-12-31T19:59:26.235Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (7.50.1) healthy after 6 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 34 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.5"
     ]
   },
   "assets": {
