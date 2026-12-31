@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "lubelogger",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "22c0702cb6911c68186c488709f0916cc3353e44bcf539895ea45a18e678f1d1"
+      "sha256": "49cfc416cccf91bdbccbb8b4af6bf35e1aae02b46081216452dfe9990ee53dc9"
     },
     "compose.yaml": {
       "sha256": "0ebf419dba0c5be108bb18ed084dfdb4866c487889fd460e618113cc42024e00"
     },
     "README.md": {
-      "sha256": "38b9f1fd34a5b620c5017d44f5cc871990e63c03f9ffb6e1c4a332b1eb022a4e"
+      "sha256": "8badd6d050926a317368409e5e8129a441d99f27c74ff2ce6ef5fcc41fe9b071"
     }
   },
   "images": {

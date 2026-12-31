@@ -61,3 +61,8 @@ and age limits.
   LAN address, Tailscale or a domain if you copy text from books.
 
 Upstream: https://www.kavitareader.com
+
+## Pictures
+
+- The icon is the same drawing as `kavita.svg` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

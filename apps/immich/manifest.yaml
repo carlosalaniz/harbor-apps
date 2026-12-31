@@ -5,7 +5,12 @@ metadata:
   name: "Immich"
   description: "High-performance photo and video backup for your phone, with search, faces, maps and sharing. Your own Google Photos."
 release:
-  revision: "11"
+  revision: "12"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -58,6 +63,8 @@ presentation:
   tagline: "Back up every photo from your phone, privately"
   sizeHint: "About 4 GB, plus your photos and videos"
   category: media
+  keywords: ["type: photos", photos, google photos, backup, phone, videos, icloud, gallery, faces]
+  recommended: true
   icon: icon.svg
   gallery:
     - shot-1.jpg

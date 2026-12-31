@@ -4,8 +4,17 @@ metadata:
   id: mealie
   name: "Mealie"
   description: "Recipe manager and meal planner: import recipes from any URL, plan the week, build shopping lists."
+defaultCredentials:
+  username: changeme@example.com
+  password: MyPassword
+  note: "Change both the email and the password in your profile right after the first sign-in."
 release:
-  revision: "8"
+  revision: "9"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,7 +37,7 @@ ui:
   primaryEndpoint: web
 setup:
   endpoint: web
-  instructions: "Log in with the default account changeme@example.com and password MyPassword, then change both immediately under your profile."
+  instructions: "Sign in with the email changeme@example.com and the password MyPassword, then change both in your profile. After that, paste the web address of a recipe to import it."
 storage:
   - id: data
     composeVolume: data
@@ -40,6 +49,8 @@ presentation:
   tagline: "Recipes, meal plans and shopping lists"
   sizeHint: "About 600 MB, plus recipe photos"
   category: home
+  keywords: [recipes, cooking, meal plan, shopping list, food, kitchen, cookbook]
+  recommended: true
   icon: icon.svg
   gallery:
     - shot-1.jpg

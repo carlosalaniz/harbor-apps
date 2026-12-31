@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "home-assistant",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "d83f07910e8632908268faebaa9bd3d5265dceb9ed51204fb241c106ba8fa277"
+      "sha256": "06431ebe0055dbfa3d22db6f9bdab903167f8b62f7bc46fa0b78b320eef4e967"
     },
     "compose.yaml": {
       "sha256": "71012a118f70362e6b4b212d740e7fef7bb54c20cd77daa2f138e0e20ae55549"
     },
     "README.md": {
-      "sha256": "17c23204bd58d2528229a46c4cba3d0bd70a8a77e75919608538369a7a6e4f99"
+      "sha256": "27e604bf42b2514d0cd4bb74e7bf0178aa1aa2998e1331ba9f8fef77c3280c8a"
     }
   },
   "images": {

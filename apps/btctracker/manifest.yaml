@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: btctracker
   name: BTC Tracker
-  description: Self-hosted tracker of your BTC investments!
+  description: "Shows what your Bitcoin is worth and how your buys did. Add buys and sells by hand or import them from an exchange."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.7.0-patch.1
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,10 +32,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open BTC Tracker and create your account. The first account is the administrator, so do it right after the install."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /app/data (web)
+    purpose: "Accounts, transactions, goals and settings"
     retention: retain
 secrets:
   - id: app-seed
@@ -47,7 +55,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: A simple, privacy-focused Bitcoin investment tracker
+  tagline: "See how your Bitcoin buys are doing"
+  sizeHint: "About 190 MB to download"
   category: finance
+  keywords: ["type: bitcoin", bitcoin, portfolio, investment, profit, dca, crypto, tracker]
   developer: wilqq-the
-  website: https://github.com/wilqq-the
+  website: https://github.com/wilqq-the/BTC-Tracker
+  source: https://github.com/wilqq-the/BTC-Tracker

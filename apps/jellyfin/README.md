@@ -27,3 +27,9 @@ Free media system: stream your movies, shows, music and photos to any device, no
 - DLNA discovery is not available (the app runs on a private bridge network).
 
 Upstream: https://jellyfin.org
+
+## Pictures
+
+- The shape of the icon is the one in [Simple Icons](https://simpleicons.org) (CC0).
+- The screenshots were added on 12 October 2026. They came from the project's own repository, documentation or website and were turned into JPEG files.
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

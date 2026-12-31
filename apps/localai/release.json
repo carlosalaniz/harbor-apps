@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "localai",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "76cc155c9bb3f0c79df89fc1c864ab1949bf7cbe809a5e94ae326520460b3370"
+      "sha256": "cffabc5b32ed8e28ff4771fa92cebaf7624da3165f29d9c90baaddde61a7d5a8"
     },
     "compose.yaml": {
       "sha256": "dc6daff5cd7dca4e9acecd8613b194f40d7d520974f96fe0eca32afe89cc4a10"
     },
     "README.md": {
-      "sha256": "f7a1a11eefab07ba8f1a2a80ab1fae7baae30a29736c9a94d56383401aee7569"
+      "sha256": "7322f932f152a2155f80d1245e9bfb03a08edfe4454163c33da4187bdd75a8d2"
     }
   },
   "images": {

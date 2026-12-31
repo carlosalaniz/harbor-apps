@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: trip
   name: Trip
-  description: 🗺️ Minimalist POI Map Tracker and Trip Planner. Self-hosted.
+  description: "Save places you want to visit on a map and plan trips day by day. You can plan together with others."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.50.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Trip and create your account: the first one is the administrator. Then turn off sign-up in the admin settings if nobody else should make an account."
 storage:
   - id: app
     composeVolume: app
@@ -34,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Minimalist Map Tracker and Trip Planner
+  tagline: "Plan your trips on a map"
+  keywords: ["type: household", "travel", "holiday", "trip planner", "itinerary", "map", "places", "vacation", "road trip"]
+  sizeHint: "About 100 MB to download"
   category: files
   developer: itskovacs
-  website: https://itskovacs-trip.netlify.app/
+  website: https://github.com/itskovacs/trip
+  source: https://github.com/itskovacs/trip

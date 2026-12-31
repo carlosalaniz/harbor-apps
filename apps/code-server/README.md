@@ -46,3 +46,8 @@ updates.
   apps' data. It does have the internet, your network and everything in this home folder, including saved sign-ins. Install
   a second copy of the app to keep projects apart.
 - There is no Docker inside the app.
+
+## Pictures
+
+- The icon is the same picture as `code-server.png` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

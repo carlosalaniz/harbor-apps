@@ -3,11 +3,15 @@ kind: Application
 metadata:
   id: dropgate-server
   name: Dropgate Server
-  description: A self-hosted, privacy-first file sharing system with both hosted upload and direct P2P transfer capabilities.
+  description: "Send someone a file by link. The file is locked in your browser before it is uploaded, and it disappears after one download or one day."
 release:
-  revision: "2"
+  revision: "3"
   version: 3.0.13-patch.1
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -31,11 +35,14 @@ ui:
 storage:
   - id: uploads
     composeVolume: uploads
-    purpose: Data at /usr/src/app/uploads (web)
+    purpose: "Uploaded files until they expire"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Self-hosted, privacy-first file sharing with hosted upload and P2P transfer
+  tagline: "Send a file by link, and it deletes itself"
+  sizeHint: "About 100 MB to download"
   category: files
+  keywords: [file sharing, send files, transfer, wetransfer, encrypted, link]
   developer: Diamond Digital Development
   website: https://diamonddigital.dev/projects/dropgate
+  source: https://github.com/diamonddigitaldev/Dropgate

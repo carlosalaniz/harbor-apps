@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "yuvomi",
-    "revision": "17"
+    "revision": "18"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "8533dfadb0bc619cff55391f19a4482be6a6af5bb5cad4b095831c81e1d7bcb4"
+      "sha256": "3e8fc8c58a8353359e1219acfc761a91c20a953e80d4f41db574218427f7ec2a"
     },
     "compose.yaml": {
       "sha256": "d97a8a4b91a6d1108ccb7397bbfc14568948ca4c91277f9f2f2109a0a87951f3"
     },
     "README.md": {
-      "sha256": "dfa5ea9c6c5f2d41643f04d1c259c16bb4df5d7b77a8654f8837fef0cb2dcb2b"
+      "sha256": "bb85c863370a5d36868b636431bbf0a7218a04e5489aa2842173c590d07b1e12"
     }
   },
   "images": {

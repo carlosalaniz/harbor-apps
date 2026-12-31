@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: stirling-pdf
   name: Stirling PDF
-  description: "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere"
+  description: "Everything for PDF files in one page: merge, split, turn, sign, compress, convert and read scanned text. The files stay on this machine."
 release:
-  revision: "12"
+  revision: "13"
   version: "3.6.3"
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 storage:
   - id: tessdata
     composeVolume: tessdata
@@ -50,7 +52,10 @@ presentation:
   gallery:
     - shot-1.jpg
     - shot-2.jpg
-  tagline: Merge, split, rotate, and convert PDFs with ease
+  tagline: "All your PDF jobs in one place"
+  keywords: ["type: documents", "pdf", "merge pdf", "split pdf", "compress pdf", "sign pdf", "ocr", "pdf to word", "edit pdf", "convert"]
+  sizeHint: "About 690 MB to download"
   category: files
   developer: Stirling Tools
-  website: https://stirlingtools.com/
+  website: https://www.stirling.com/
+  source: https://github.com/Stirling-Tools/Stirling-PDF

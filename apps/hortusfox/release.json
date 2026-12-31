@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "hortusfox",
-    "revision": "7"
+    "revision": "8"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2a39b8bc0b056f31139eca14c6029b9402f6736672280a24d76995f6a8e7ace6"
+      "sha256": "aaf38acee1c5c9cd6e95de88cea18f3b404c4da58ede8fcb1f68a3347fbf0158"
     },
     "compose.yaml": {
-      "sha256": "8ab2ff3267db3affb9e3af87fb4979db17d898f14bd06d7599bed03e5b61dfec"
+      "sha256": "a796957daaeb9812c6bb32fe21b54330e3b843d6df28730b10afb9443adfa34d"
     },
     "README.md": {
-      "sha256": "0c4802ce51ccc2ee305653c11d821d4b84a7d9126d712c010d44034735e09eda"
+      "sha256": "94212339dd3bdb36871df360d78b6fe7020da14f6d46ef45d908794a0a94186d"
     }
   },
   "images": {

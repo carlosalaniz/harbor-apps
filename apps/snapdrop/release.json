@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "snapdrop",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "74ac7596f5f9f18d3691ca371d4c7225dfa1754506e8d496f7c573fb572fea68"
+      "sha256": "c704562a337874984a4fce53a05bf04c5ed20ac9d7b10efeff5e810c38a8fed4"
     },
     "compose.yaml": {
       "sha256": "643458cc93bece0ad38400b5192008fcdd1cb829e0057dab79fd32fb35ee343e"
     },
     "README.md": {
-      "sha256": "a18b73da0ff35d7bf982d2a7e606064a4f4ea58ac2c4f2437f56c9265e4f1ff1"
+      "sha256": "5510365042f1cb7dc9eaed92d62ed26a8558f475811ef6ce91f18a8c321b502d"
     }
   },
   "images": {

@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: strix
   name: Strix
-  description: Smart IP camera stream finder. Tests 102K+ URL patterns in 30 seconds. Supports 67K camera models. Generates ready Frigate/go2rtc configs.
+  description: "Finds the video address of your security camera, tests it and writes the settings for the Frigate camera recorder. For cameras on your own network."
 release:
-  revision: "2"
+  revision: "3"
   version: 2.2.0
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,9 +28,17 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "Type the network address of your camera (your router lists it), then pick its brand and enter its login."
 presentation:
   icon: icon.png
-  tagline: IP camera stream discovery tool for Frigate
+  tagline: "Find your camera's hidden video address"
+  keywords: ["ip camera", "security camera", "rtsp", "frigate", "cctv", "onvif", "go2rtc", "surveillance"]
+  sizeHint: "About 64 MB to download"
   category: automation
   developer: eduard256
   website: https://github.com/eduard256/Strix
+  source: https://github.com/eduard256/Strix

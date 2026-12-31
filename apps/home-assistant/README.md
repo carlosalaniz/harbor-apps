@@ -63,3 +63,8 @@ Harbor runs the Container installation, on its own network, without host network
 - Home Assistant Cloud (Nabu Casa, paid) works as an alternative remote access; it is optional.
 
 Upstream: https://www.home-assistant.io
+
+## Pictures
+
+- Where the icon came from was not written down. It is the Home Assistant logo.
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

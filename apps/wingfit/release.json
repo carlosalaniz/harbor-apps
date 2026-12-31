@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "wingfit",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "703eb9b0c1679fce29762caed0509bba9d59eda286e78624c4d88c0b66ce8128"
+      "sha256": "d065da6ccc2e4e99429f662b41f6045df2db563939fc3fa7b3abb7ece167328a"
     },
     "compose.yaml": {
       "sha256": "1a4581b81205fe10747b9228585b4e31c1be6d0f7580547b9fa8e9db06723572"
     },
     "README.md": {
-      "sha256": "c17e628ef70ce24a51fd8a944301f123fe982db5a38db91f6a859f69d1ba6db4"
+      "sha256": "9cd4c60522fcdbd6114cf57a7313a91c5bf3faa8b719e77b135b025ff7126c69"
     }
   },
   "images": {

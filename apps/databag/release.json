@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "databag",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "61a81945f12721765ab736c967b480cb62f67ce0ae7875838708dc727e9e64c4"
+      "sha256": "fa3d145547b93001a8552bf0666666e6f40a19e2e2121124f770c48b54871f18"
     },
     "compose.yaml": {
       "sha256": "ffcd29b2c73cb64f937cd96e9c4792ef2a4cae24415947af8926461f89e1d906"
     },
     "README.md": {
-      "sha256": "541c1ad6a482535faee663b8d9ee9fd47b2564b918682cc0c24e50570f1a587a"
+      "sha256": "cfd862ed87757ed14e3307c33dc97a9aef280f4a8feaf0cce84f2ebbf7082dec"
     }
   },
   "images": {

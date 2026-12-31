@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "ghost",
-    "revision": "21"
+    "revision": "22"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1f67770fe70b6ddb103f3adde41ffd91ab0359548c1c42e74e1c09f82f927281"
+      "sha256": "83ce628c1409d3598814944dac65d77fb84bafee9c22eee753d54f013e228207"
     },
     "compose.yaml": {
       "sha256": "9e9f686b478ba5ec61e0a045fa1cdec39b39793a98dd700954dbec7337ed292d"
     },
     "README.md": {
-      "sha256": "d23ede1554017f92cea18cc3dd83fb00f3a356d84bbfb20d52c7c408a3ac7e6a"
+      "sha256": "0f62bbfb69df2ed5bcbfb531804ae64c15a46ed4e39fcfc7bb09496d1f1b7d04"
     }
   },
   "images": {

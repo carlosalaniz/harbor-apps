@@ -19,3 +19,7 @@ Modern music server and streamer compatible with Subsonic and Airsonic apps. Poi
 2. Use the web player or any Subsonic-compatible app with the published address.
 
 Upstream: https://www.navidrome.org
+
+## Pictures
+
+The icon is the same file as `resources/logo-192x192.png` in [the project's repository](https://github.com/navidrome/navidrome). The screenshots come from the project's own repository, documentation or website, saved as JPEG. Names and logos belong to their owners.

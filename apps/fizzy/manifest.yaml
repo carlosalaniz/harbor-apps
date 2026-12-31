@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: fizzy
   name: Fizzy
-  description: Kanban as it should be. Not as it has been.
+  description: "A board with cards for your plans and tasks. Move a card from column to column until it is done."
 release:
-  revision: "2"
+  revision: "3"
   version: 5f45e54-patch.1
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,10 +32,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Enter your email address. Fizzy sends a code, but this package has no mail server: open Logs on the app's page in Harbor and read the 6-character code there. The first person to sign up owns it."
 storage:
   - id: app
     composeVolume: app
-    purpose: Data at /rails/storage (server)
+    purpose: "Your boards, cards, files and users"
     retention: retain
 secrets:
   - id: app-seed
@@ -42,7 +50,10 @@ secrets:
         environment: SECRET_KEY_BASE
 presentation:
   icon: icon.png
-  tagline: Kanban as it should be. Not as it has been.
+  tagline: "Plans and tasks on a simple board"
+  sizeHint: "About 210 MB to download"
   category: other
+  keywords: ["type: work", kanban, tasks, todo, trello, project, board, planning]
   developer: 37signals
   website: https://www.fizzy.do
+  source: https://github.com/basecamp/fizzy

@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: wingfit
   name: Wingfit
-  description: Minimalist fitness app to plan your workouts, track your personal records and leverage smartwatch data
+  description: "Plan your workouts and keep your personal records. It can also show the data of a smartwatch."
 release:
-  revision: "2"
+  revision: "3"
   version: 5.3.1-patch.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Wingfit and create your account: the first one is the administrator."
 storage:
   - id: data
     composeVolume: data
@@ -34,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: An open-source minimalist fitness app
+  tagline: "Your workouts and personal records"
+  keywords: ["type: household", "fitness", "workout", "gym", "training plan", "strength", "crossfit", "personal record", "smartwatch"]
+  sizeHint: "About 91 MB to download"
   category: files
   developer: Kovacs
   website: https://wingfit.fr/
+  source: https://github.com/itskovacs/wingfit

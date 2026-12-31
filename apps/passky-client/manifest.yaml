@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: passky-client
   name: Passky Client
-  description: Website for Passky (password manager)
+  description: "The web page of the Passky password manager. It stores nothing itself: it needs a Passky server. The project is archived; Vaultwarden is the better choice for a new start."
 release:
-  revision: "2"
+  revision: "3"
   version: 8.1.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,17 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "Install Passky Server first. Then pick your server here and sign up."
 presentation:
   icon: icon.png
-  tagline: Simple, modern, lightweight, open source and secure password manager
+  tagline: "The web page for a Passky password server"
+  keywords: ["type: security", "passky"]
+  sizeHint: "About 20 MB to download"
   category: files
   developer: Rabbit Company LLC
   website: https://passky.org
+  source: https://github.com/Rabbit-Company/Passky-Website

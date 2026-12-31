@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "bitaxe-sentry",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "63371351d6bf3dfa68317ca4dfafbf3ff5f333beb1a74cc67d4fcb18f4fe3627"
+      "sha256": "81b8bb6f858578316a2db035a8ee37e4b396e6243221339cf3d2d36fa8762828"
     },
     "compose.yaml": {
       "sha256": "fe2e4d00fc95392b331684cd624a63801efa12dc2e1741435141b1bfd1f1fe7b"
     },
     "README.md": {
-      "sha256": "a5c9ed3c102f1bd9c6b1893b05d21c083ef30354210234afca08627838f9c5f4"
+      "sha256": "6d012d68f4fda9eee5b20369ce285cba9e8769264a0b7e23a4d3e60521e3da10"
     }
   },
   "images": {

@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: picoclaw
   name: PicoClaw
-  description: Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity
+  description: "A small personal AI assistant that you talk to in the browser or in a chat app. You need a key from an AI provider. The makers call it early work and warn of possible security problems."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.3.1-patch.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open PicoClaw and set the dashboard password right away: the first person to open it chooses it. Then add your AI provider's key."
 storage:
   - id: data
     composeVolume: data
@@ -34,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Ultra-lightweight personal AI assistant
+  tagline: "A small AI helper of your own"
+  keywords: ["ai assistant", "chatbot", "agent", "telegram bot", "personal assistant", "automation"]
+  sizeHint: "About 28 MB to download"
   category: ai
   developer: Sipeed
   website: https://picoclaw.io
+  source: https://github.com/sipeed/picoclaw

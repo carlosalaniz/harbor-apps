@@ -4,10 +4,18 @@ metadata:
   id: crossbar
   name: Crossbar
   description: Your own browser, lent to your agents over MCP, with you in the loop for logins, captchas and anything with consequences.
+defaultCredentials:
+  username: admin
+  password: admin
+  note: "Change it in Settings right after the first sign-in: Crossbar can act on websites as you."
 release:
-  revision: "6"
+  revision: "7"
   version: "0.1.5"
-  minHarbor: "0.46.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: false
@@ -31,14 +39,17 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Sign in as admin with the password admin and change that password in Settings first. Then open Connect to give your AI agent its token."
 storage:
   - id: app-data
     composeVolume: app-data
-    purpose: Database, master key and activity log at /data (app). Back this up.
+    purpose: "Accounts, agent tokens, keys and the activity log. Back this up"
     retention: retain
   - id: profiles
     composeVolume: profiles
-    purpose: Browser profiles with your logins at /profiles (browser)
+    purpose: "Browser profiles with your website sign-ins"
     retention: retain
 secrets:
   - id: browser-secret
@@ -114,7 +125,7 @@ network:
 presentation:
   icon: icon.svg
   tagline: Lend your browser to your agents, with you in the loop
+  sizeHint: "About 700 MB to download, plus your browser profiles"
   category: ai
+  keywords: [ai agent, browser, mcp, automation, claude code, web]
   developer: Carlos Alaniz
-  website: https://github.com/carlosalaniz/crossbar-browser
-  source: https://github.com/carlosalaniz/crossbar-browser

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "rotki",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "958b10d25364c8bc43947a734ca75f78368392501c04550c56ee1f991ef760c0"
+      "sha256": "488ed87ae9bc90ec248b665d841b963e048fbd27bd8a9bdbbd0c65956ad28f17"
     },
     "compose.yaml": {
       "sha256": "ef8ca30d1017e7dfa6643cb677a9da6623a8babdef194e71bc20216b02dda7ff"
     },
     "README.md": {
-      "sha256": "29dbdca17e84a9ba4ff3467ebc4e4cfe28ebf22229280f72d227982afea8b5c9"
+      "sha256": "b35083ca82b733bb64606a289280cc413b43049286259dcc4495a5463f533219"
     }
   },
   "images": {

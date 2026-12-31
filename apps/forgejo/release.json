@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "forgejo",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "bd27d9a29982d5d8b1308affe65749ed0ea4266c0f5404340fa3c8ec7ca476d8"
+      "sha256": "ca8a1d8de9a067d7001e0e0dca9d23291cdfe82305eb94e29ccf066df4a32014"
     },
     "compose.yaml": {
       "sha256": "23932f98d4bacd0150329f9a40d25b5f6ebc7ba342b6332c3751c9730ad643d3"
     },
     "README.md": {
-      "sha256": "4fb816b7fa568b6b2c43d1b3a0ea7f7280b101d6e4f373a80fd8239a3f694b7a"
+      "sha256": "7691495756c66c42c7d40e968b155a545060f218e1222b0449575c512cbf7a20"
     }
   },
   "images": {

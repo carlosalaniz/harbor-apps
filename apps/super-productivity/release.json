@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "super-productivity",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "13ebffdc27637fb85c443caf2c7f9fea1bf9d753d851e5d648315428010ba401"
+      "sha256": "6641a2138877d7efc092b1377fc374a28a61af82dfbdcd85abf917339ef7b400"
     },
     "compose.yaml": {
       "sha256": "63999d8229e672faf6b6409d71e817e111f032e0ab5f8c47ca91af8da0ee74d5"
     },
     "README.md": {
-      "sha256": "7ecb6e5da363004d9abc56b2d2804f1de984d8f0183b18dbabe7281121ec6948"
+      "sha256": "21ac9df508782fe224cf052c987eb3a66c6eed727f6b8129a1b75b8fc9d723a3"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "flatnotes",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "222818eab2d15c6036379b69831f79e074e287fb181d103818a56df5ebd5e9b2"
+      "sha256": "c3970ef249eea16fb454be4e4ffe6d832a8b4bbedd3a0909b7868cd07dc8067a"
     },
     "compose.yaml": {
       "sha256": "2af2484b3b242d81f2e0598178400e92e1516cf5f40f212a27e0704ba22a3895"
     },
     "README.md": {
-      "sha256": "40fc5d0026e2c05a20f35f7031f92f04a9bc7bae4334e0dad878219a69c03fbd"
+      "sha256": "bb95267a2ed509c0adefb5b3c6a6dda6219d7a878e855de5110f6b78ec3a7e36"
     }
   },
   "images": {

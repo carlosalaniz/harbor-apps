@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: changedetection-io
   name: changedetection.io
-  description: Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring—all for free or enjoy our SaaS plan!
+  description: "Watches web pages and tells you when something changes: a price, a product back in stock, a new job, a changed text."
 release:
-  revision: "4"
+  revision: "5"
   version: "0.60.10"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: optional
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,10 +32,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Paste the address of a page at the top and press Watch. To get messages, add an email address or a chat service under Settings, Notifications."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /datastore (app)
+    purpose: "The pages you watch, their history and the settings"
     retention: retain
 configuration:
   - service: app
@@ -39,7 +47,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: Website change detection and alerts
+  tagline: "Get a message when a web page changes"
+  sizeHint: "About 400 MB to download"
   category: automation
+  keywords: [price alert, website monitor, restock, price drop, notifications, watch page, back in stock]
   developer: dgtlmoon
   website: https://changedetection.io/
+  source: https://github.com/dgtlmoon/changedetection.io

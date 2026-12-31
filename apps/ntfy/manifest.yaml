@@ -5,8 +5,8 @@ metadata:
   name: "ntfy"
   description: "Your own push-notification server. Scripts, servers and other apps send a message with one HTTP request, and it pops up on your phone (the ntfy app for Android and iOS) or in your browser."
 release:
-  revision: "8"
-  minHarbor: "0.30.0"
+  revision: "9"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,8 @@ health:
   deadlineSeconds: 120
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: account
 setup:
   endpoint: web
   instructions: "Sign in as admin with the password Harbor showed after the install, and keep that login for yourself: it, and every access token made from it, can also add, remove and change users. Give scripts and phones their own users with limited rights (this app's README, More people and scripts, has the commands) and make their tokens while signed in as them (Account, Access tokens). Topics are private: phones need a login or a token (in the ntfy app, Settings, Manage users). On an iPhone, add the server with exactly ntfy's main address (README, iPhones)."
@@ -76,6 +78,7 @@ configuration:
   - {service: app, environment: NTFY_BASE_URL, endpoint: web, format: origin}
 presentation:
   tagline: "Push notifications to your phone, from anything"
+  keywords: ["notifications", "push", "alerts", "phone notifications", "pushover alternative", "messages", "scripts"]
   sizeHint: "About 100 MB, plus recent messages and attachments"
   category: automation
   icon: icon.png

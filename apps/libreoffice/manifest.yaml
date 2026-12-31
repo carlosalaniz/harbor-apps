@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: libreoffice
   name: LibreOffice
-  description: Do more - easier, quicker, smarter
+  description: "The LibreOffice programs (Writer, Calc, Impress) on this machine, used through your browser. Good for opening an office file on any device."
 release:
-  revision: "2"
+  revision: "3"
   version: 7.6.7-patch.1
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -30,11 +35,14 @@ ui:
 storage:
   - id: config
     composeVolume: config
-    purpose: Data at /config (server)
+    purpose: "Your documents and settings"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Do more - easier, quicker, smarter
+  tagline: "Write, calculate and present, from any browser"
+  sizeHint: "About 930 MB to download"
   category: files
+  keywords: ["type: documents", office, word, excel, powerpoint, documents, spreadsheet, writer]
   developer: The Document Foundation
   website: https://www.libreoffice.org/
+  source: https://github.com/linuxserver/docker-libreoffice

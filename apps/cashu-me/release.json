@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "cashu-me",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0e5e60267b73054d7a4c2ae77c4407782d7fb62a927a34988ceb39538606f8d0"
+      "sha256": "c2b9ff041f057015af242f91a7b1ac0e901224fdf509e752254efafe6293d20a"
     },
     "compose.yaml": {
       "sha256": "a80651f2d16b490fd6a408f2a068d8cf42dc352be6fd1aed01b044cfda82efb0"
     },
     "README.md": {
-      "sha256": "62895583b894942bf89b935135b8f1259e2c13c3c8f1934f42cdd35edadb0fbb"
+      "sha256": "6ef7f5686313d8d30f11397ad6f7167e0bfbeebeb1afa0bfdf820b70df6613a9"
     }
   },
   "images": {

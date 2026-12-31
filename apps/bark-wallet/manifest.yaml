@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: bark-wallet
   name: Bark Wallet
-  description: One wallet for Lightning, Ark, and on-chain
+  description: "A Bitcoin wallet in your browser. It pays over Lightning, over Ark (a newer way to make cheap Bitcoin payments) and directly on the Bitcoin network."
 release:
-  revision: "3"
+  revision: "4"
   version: "0.11.0-patch.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -32,11 +37,14 @@ ui:
 storage:
   - id: wallet
     composeVolume: wallet
-    purpose: Data at /wallet-data (api)
+    purpose: "The wallet itself: lose it and the money in it can be gone"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: One wallet for Lightning, Ark, and on-chain
+  tagline: "A Bitcoin wallet in your browser, with Lightning and Ark"
+  sizeHint: "About 160 MB to download"
   category: finance
+  keywords: ["type: bitcoin", bitcoin, wallet, lightning, ark, payments, crypto]
   developer: Second
   website: https://second.tech
+  source: https://gitlab.com/ark-bitcoin/bark-web

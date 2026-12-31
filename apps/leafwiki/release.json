@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "leafwiki",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e03c35138fac2749ed3f9bdc8bb9487cb0775cc1801fea907682331019b746d1"
+      "sha256": "ac70e50c2599af6fe1415791415cc433ab2737e36afb603a707b8bb1e35be6e1"
     },
     "compose.yaml": {
       "sha256": "ea72f25ec28bb5c0a8bcafc31d1b49f9245a29fb69c5ff44047f9f950cf62b8d"
     },
     "README.md": {
-      "sha256": "525ab688668e4a17d6c0e9e5d8fe996e1161e2522bf45521c87f364ada165617"
+      "sha256": "e75abbad4b00934e4bf5a5e66ddf61261abd9cc2fbc5611fa5e58fbb43cd94a7"
     }
   },
   "images": {

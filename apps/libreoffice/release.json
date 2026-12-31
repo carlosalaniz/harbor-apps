@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "libreoffice",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "29666272817035e0bec318ef16fb9ffe68316da4dece76d2961c258656ab7727"
+      "sha256": "7c0f16961d78f8a9b146db1f3f743eb46ca4f88bc0e8aaeb7902d6ab03912b7c"
     },
     "compose.yaml": {
       "sha256": "1477ce57313c794fecf24e42dddcc707e342b799059bd110102e1b21d94d0906"
     },
     "README.md": {
-      "sha256": "5e576bc80c0210412cfc16312b7770bd2836c4fffdd1afbb8c6109d011cbd1e0"
+      "sha256": "3300d68663ef2c17ea3c695eae6448d19bd6f5345e7f4b02ef0fd328e4cd4fce"
     }
   },
   "images": {

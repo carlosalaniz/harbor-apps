@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "termix",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "462ac08af7d0f58cc5898939604b567f27350aa2f2790f5d60b8a867424908cd"
+      "sha256": "d0e3cf3f812b4b64e0f0643444f4b7b83cda024400065bb3e1472ef6bb6575ab"
     },
     "compose.yaml": {
       "sha256": "9d520b98a39e9464b05b37a415fa274d17b95879cb2a7872bd3e346f75ad2861"
     },
     "README.md": {
-      "sha256": "b04adb3222baeafac79876fc161870c28cc3457cbb92e76dba37321711532702"
+      "sha256": "aadb5e75bf039648b64547911f09241b0184e44224b128e2ba25629d6f6c6331"
     }
   },
   "images": {

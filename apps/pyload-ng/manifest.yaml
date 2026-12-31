@@ -3,14 +3,15 @@ kind: Application
 metadata:
   id: pyload-ng
   name: pyload-ng
-  description: The free and open-source Download Manager written in pure Python
+  description: "Downloads long lists of files for you, one after the other, also from file-hosting sites. Add links in the browser and let it run at night."
 defaultCredentials:
   username: pyload
   password: pyload
   note: Change it after the first login.
 release:
-  revision: "2"
+  revision: "3"
   version: 0.5.0-patch.1
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -31,6 +32,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: account
+setup:
+  endpoint: web
+  instructions: "Sign in with pyload / pyload and change the password straight away. Then add links to the queue."
 storage:
   - id: config
     composeVolume: config
@@ -45,7 +51,10 @@ storage:
       required: false
 presentation:
   icon: icon.png
-  tagline: The free and open-source Download Manager
+  tagline: "Queue downloads and let them run"
+  keywords: ["download manager", "downloads", "jdownloader alternative", "file hoster", "download links"]
+  sizeHint: "About 150 MB to download, plus your downloads"
   category: files
   developer: pyload
   website: https://pyload.net/
+  source: https://github.com/pyload/pyload

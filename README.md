@@ -122,7 +122,8 @@ offline box has apps from the start.
    in `release.version` and the release notes; `catalog:verify` checks it; `catalog:smoke` runs Harbor's own engine
    on the runner's Docker: it installs the current revision, updates it to the new one (no rollback, still healthy a
    minute later), then installs the new one from nothing. A pass becomes the app's qualification.
-3. **land**, the only job that writes (it runs no package or Harbor code):
+3. **report** keeps one open issue (label `major-waiting`) with the newer major versions nobody took, and why.
+4. **land**, the only job that writes to the repository (it runs no package or Harbor code):
    - patch and minor updates that passed are committed to `main`, and the catalog workflow is started for it
      (pushes made by a workflow start no workflow by themselves);
    - major updates (a new major version, and 0.x minor versions such as 0.11 → 0.12) that passed go to a pull
@@ -163,3 +164,12 @@ that does not validate, and keeps the one it has.
 What goes into a release rests on this repository's reviewed commits and on published Harbor releases (the
 latest one, plus the ones apps declare), each checked out at its tag commit on Harbor's `main` and installed
 from its lockfile with the toolchain it names.
+
+## Licence
+
+The packages and scripts in this repository are under the [AGPL-3.0-or-later](LICENSE). A pull request goes in under the
+same licence.
+
+That covers what is written here, not the apps: each app and its images keep the licence of their own project. Names,
+logos and screenshots belong to their owners and are only used to show which app a package installs; the README of each
+package says where its pictures come from.

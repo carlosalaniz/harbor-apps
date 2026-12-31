@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "webcheck",
-    "revision": "19"
+    "revision": "20"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "337a38be3e9a6c67f56130b1e505f7ccd2f174703636cbf6edd9193bd94151c7"
+      "sha256": "c45a174a6009ffea153b90c8ce039db88e38dc0fa2209d03a75547bfc1a3d14a"
     },
     "compose.yaml": {
       "sha256": "a8e20f1875c2c255675fd821744ba0f6b4ed4713035b51e0b7f627763a6e48a9"
     },
     "README.md": {
-      "sha256": "7e3435de6d2e22b5efd78ce8417bc131a77cd5fd082d066e2f92945572fe06ac"
+      "sha256": "cc56bf1d4f54339d75492c8d1bcf6c8c0fec9a075fb10e7cd7a1646e292d1b79"
     }
   },
   "images": {

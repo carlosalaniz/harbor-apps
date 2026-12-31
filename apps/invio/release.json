@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "invio",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1d8948601874db817204f33ddcae4a77674c7ec2b5e09b449de3adac71f071ad"
+      "sha256": "1fd006c676968739d2639a2d809b43f2e0796385e0e3ab4a3a44eb1a8b04c3d3"
     },
     "compose.yaml": {
       "sha256": "e62d049f606f0454525ae2c659c4b3586b7cea844ead354d875cbb5d2b07bf87"
     },
     "README.md": {
-      "sha256": "7e421446aa09af2af5eba950db88c3ac65eb9c4f56f658910b75e8ffde9b1413"
+      "sha256": "a5258f5f91fb18b5252cc6e5968ab819d73739451683dfc384109627c5e9a8e1"
     }
   },
   "images": {

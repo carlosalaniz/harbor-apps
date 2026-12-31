@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: ersatztv-legacy
   name: ErsatzTV Legacy
-  description: Open-source platform that transforms your personal media library into live, custom TV channels.
+  description: "Turns your own films and series into TV channels with a program guide, so you can switch on a channel instead of choosing something."
 release:
-  revision: "12"
+  revision: "13"
   version: "26.17.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,26 +32,32 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Add your media under Media Sources (your folder is /media, or connect Jellyfin, Emby or Plex). Then make a channel, a schedule and a playout for it."
 storage:
   - id: config
     composeVolume: config
-    purpose: Data at /config (web)
+    purpose: "Channels, schedules and settings"
     retention: retain
   - id: transcode
     composeVolume: transcode
-    purpose: Data at /transcode (web)
+    purpose: "Short-lived video pieces made while a channel plays"
     retention: retain
   - id: downloads
     composeVolume: downloads
-    purpose: Data at /media (web)
+    purpose: "Your films and series (ErsatzTV only reads them)"
     retention: retain
     external:
-      hint: "Optional: a folder on this machine to use for /media, such as a folder on a large drive"
+      hint: "Optional: the folder with your films and series. Inside ErsatzTV it is called /media, and it is read-only."
       required: false
       readOnly: true
 presentation:
   icon: icon.png
-  tagline: Build your own live TV channels
+  tagline: "Your own TV channels, made from your own videos"
+  sizeHint: "About 840 MB to download"
   category: media
+  keywords: [tv channels, iptv, live tv, epg, plex, jellyfin, movies]
   developer: ErsatzTV
   website: https://ersatztv.org
+  source: https://github.com/ErsatzTV/legacy

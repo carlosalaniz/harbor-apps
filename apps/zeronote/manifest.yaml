@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: zeronote
   name: ZeroNote
-  description: ZeroNote is an open-source, offline-first unified app that replaces your password manager, bookmark manager, notes app, and 2FA authenticator with a single encrypted note-taking system powered by smart tags, where everything is stored locally on your device with zero-knowledge en
+  description: "Notes, passwords, bookmarks and two-step login codes in one app. The project's page has disappeared, so nobody can check or fix it: do not trust it with real passwords."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.0.12
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -29,7 +30,7 @@ ui:
   primaryEndpoint: web
 presentation:
   icon: icon.png
-  tagline: All your notes, passwords, bookmarks, and 2FA in one secure, offline-first app
+  tagline: "Notes and passwords in one app"
+  keywords: ["type: security", "bookmarks", "2fa", "authenticator"]
   category: files
   developer: besoeasy
-  website: https://github.com/besoeasy/zeronote

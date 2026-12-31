@@ -2,7 +2,7 @@ services:
   app:
     image: ghcr.io/danielbrendel/hortusfox-web@sha256:4dfdf520be39231a186be5eb0a5027f183dc7e26b2634d0d7d646136226904c6 # tag: v6.6
     environment:
-      APP_ADMIN_EMAIL: umbrel@umbrel.local
+      APP_ADMIN_EMAIL: admin@hortusfox.local
       DB_HOST: db
       DB_PORT: "3306"
       DB_DATABASE: hortusfox

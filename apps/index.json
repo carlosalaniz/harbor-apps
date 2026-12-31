@@ -2,660 +2,659 @@
   "schemaVersion": 1,
   "packages": {
     "actual": {
-      "revision": "5",
+      "revision": "6",
       "dir": "actual"
     },
     "akaunting": {
-      "revision": "9",
+      "revision": "10",
       "dir": "akaunting"
     },
     "android-link": {
-      "revision": "4",
+      "revision": "5",
       "dir": "android-link"
     },
     "anythingllm": {
-      "revision": "6",
+      "revision": "7",
       "dir": "anythingllm"
     },
     "audiobookshelf": {
-      "revision": "6",
+      "revision": "7",
       "dir": "audiobookshelf"
     },
     "autobrr": {
-      "revision": "9",
+      "revision": "10",
       "dir": "autobrr"
     },
     "baikal": {
-      "revision": "7",
+      "revision": "8",
       "dir": "baikal"
     },
     "bark-wallet": {
-      "revision": "3",
+      "revision": "4",
       "dir": "bark-wallet"
     },
     "bazarr": {
-      "revision": "3",
+      "revision": "4",
       "dir": "bazarr"
     },
     "bentopdf": {
-      "revision": "4",
+      "revision": "5",
       "dir": "bentopdf"
     },
     "bitaxe-sentry": {
-      "revision": "2",
+      "revision": "3",
       "dir": "bitaxe-sentry"
     },
     "bitwatch": {
-      "revision": "2",
+      "revision": "3",
       "dir": "bitwatch"
     },
     "blinko": {
-      "revision": "5",
+      "revision": "6",
       "dir": "blinko"
     },
     "booklore": {
-      "revision": "3",
+      "revision": "4",
       "dir": "booklore"
     },
     "btctracker": {
-      "revision": "2",
+      "revision": "3",
       "dir": "btctracker"
     },
     "budibase": {
-      "revision": "2",
+      "revision": "3",
       "dir": "budibase"
     },
     "cashu-me": {
-      "revision": "2",
+      "revision": "3",
       "dir": "cashu-me"
     },
     "changedetection-io": {
-      "revision": "4",
+      "revision": "5",
       "dir": "changedetection-io"
     },
     "chatbot-ui": {
-      "revision": "2",
+      "revision": "3",
       "dir": "chatbot-ui"
     },
     "chatpad-ai": {
-      "revision": "2",
+      "revision": "3",
       "dir": "chatpad-ai"
     },
     "code-server": {
-      "revision": "4",
+      "revision": "5",
       "dir": "code-server"
     },
     "comfyui": {
-      "revision": "12",
+      "revision": "13",
       "dir": "comfyui"
     },
     "convertx": {
-      "revision": "2",
+      "revision": "3",
       "dir": "convertx"
     },
     "crossbar": {
-      "revision": "6",
+      "revision": "7",
       "dir": "crossbar"
     },
     "databag": {
-      "revision": "3",
+      "revision": "4",
       "dir": "databag"
     },
     "docmost": {
-      "revision": "5",
+      "revision": "6",
       "dir": "docmost"
     },
     "docuseal": {
-      "revision": "16",
+      "revision": "17",
       "dir": "docuseal"
     },
     "downtify": {
-      "revision": "14",
+      "revision": "15",
       "dir": "downtify"
     },
     "drawio": {
-      "revision": "11",
+      "revision": "12",
       "dir": "drawio"
     },
     "dropgate-server": {
-      "revision": "2",
+      "revision": "3",
       "dir": "dropgate-server"
     },
     "dumbpad": {
-      "revision": "3",
+      "revision": "4",
       "dir": "dumbpad"
     },
     "duplicati": {
-      "revision": "5",
+      "revision": "6",
       "dir": "duplicati"
     },
     "element": {
-      "revision": "10",
+      "revision": "11",
       "dir": "element"
     },
     "emby": {
-      "revision": "4",
+      "revision": "5",
       "dir": "emby"
     },
     "enclosed": {
-      "revision": "3",
+      "revision": "4",
       "dir": "enclosed"
     },
     "ersatztv-legacy": {
-      "revision": "12",
+      "revision": "13",
       "dir": "ersatztv-legacy"
     },
     "etherpad": {
-      "revision": "25",
+      "revision": "26",
       "dir": "etherpad"
     },
     "excalidraw": {
-      "revision": "1",
+      "revision": "2",
       "dir": "excalidraw"
     },
     "fizzy": {
-      "revision": "2",
+      "revision": "3",
       "dir": "fizzy"
     },
     "flaresolverr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "flaresolverr"
     },
     "flatnotes": {
-      "revision": "2",
+      "revision": "3",
       "dir": "flatnotes"
     },
     "foldergram": {
-      "revision": "8",
+      "revision": "9",
       "dir": "foldergram"
     },
     "forgejo": {
-      "revision": "4",
+      "revision": "5",
       "dir": "forgejo"
     },
     "fossflow": {
-      "revision": "2",
+      "revision": "3",
       "dir": "fossflow"
     },
     "freshrss": {
-      "revision": "6",
+      "revision": "7",
       "dir": "freshrss"
     },
     "ghost": {
-      "revision": "21",
+      "revision": "22",
       "dir": "ghost"
     },
     "ghostfolio": {
-      "revision": "22",
+      "revision": "23",
       "dir": "ghostfolio"
     },
     "gitea": {
-      "revision": "2",
+      "revision": "3",
       "dir": "gitea"
     },
     "gitea-mirror": {
-      "revision": "34",
+      "revision": "35",
       "dir": "gitea-mirror"
     },
     "grafana": {
-      "revision": "9",
+      "revision": "10",
       "dir": "grafana"
     },
     "grocy": {
-      "revision": "4",
+      "revision": "5",
       "dir": "grocy"
     },
     "gupt": {
-      "revision": "5",
+      "revision": "6",
       "dir": "gupt"
     },
     "heimdall": {
-      "revision": "9",
+      "revision": "10",
       "dir": "heimdall"
     },
     "hermes-agent": {
-      "revision": "2",
+      "revision": "3",
       "dir": "hermes-agent"
     },
     "homarr": {
-      "revision": "15",
+      "revision": "16",
       "dir": "homarr"
     },
     "home-assistant": {
-      "revision": "9",
+      "revision": "10",
       "dir": "home-assistant"
     },
     "homebox": {
-      "revision": "3",
+      "revision": "4",
       "dir": "homebox"
     },
     "hortusfox": {
-      "revision": "7",
+      "revision": "8",
       "dir": "hortusfox"
     },
     "idrive": {
-      "revision": "3",
+      "revision": "4",
       "dir": "idrive"
     },
     "immich": {
-      "revision": "11",
+      "revision": "12",
       "dir": "immich"
     },
     "influxdb": {
-      "revision": "7",
+      "revision": "8",
       "dir": "influxdb"
     },
     "influxdb2": {
-      "revision": "4",
+      "revision": "5",
       "dir": "influxdb2"
     },
     "invio": {
-      "revision": "9",
+      "revision": "10",
       "dir": "invio"
     },
     "ip-lookup": {
-      "revision": "1",
+      "revision": "2",
       "dir": "ip-lookup"
     },
     "jackett": {
-      "revision": "26",
+      "revision": "27",
       "dir": "jackett"
     },
     "jellyfin": {
-      "revision": "2",
+      "revision": "3",
       "dir": "jellyfin"
     },
     "jotty": {
-      "revision": "7",
+      "revision": "8",
       "dir": "jotty"
     },
     "karakeep": {
-      "revision": "1",
+      "revision": "2",
       "dir": "karakeep"
     },
     "kavita": {
-      "revision": "2",
+      "revision": "3",
       "dir": "kavita"
     },
     "khoj": {
-      "revision": "2",
+      "revision": "3",
       "dir": "khoj"
     },
     "kiwix": {
-      "revision": "2",
+      "revision": "3",
       "dir": "kiwix"
     },
     "kt-stores": {
-      "revision": "17",
+      "revision": "18",
       "dir": "kt-stores"
     },
     "langflow": {
-      "revision": "14",
+      "revision": "15",
       "dir": "langflow"
     },
     "leafwiki": {
-      "revision": "3",
+      "revision": "4",
       "dir": "leafwiki"
     },
     "libreoffice": {
-      "revision": "2",
+      "revision": "3",
       "dir": "libreoffice"
     },
     "librephotos": {
-      "revision": "3",
+      "revision": "4",
       "dir": "librephotos"
     },
     "librespeed": {
-      "revision": "5",
+      "revision": "6",
       "dir": "librespeed"
     },
     "llama-gpt": {
-      "revision": "2",
+      "revision": "3",
       "dir": "llama-gpt"
     },
     "localai": {
-      "revision": "3",
+      "revision": "4",
       "dir": "localai"
     },
     "lubelogger": {
-      "revision": "4",
+      "revision": "5",
       "dir": "lubelogger"
     },
     "mealie": {
-      "revision": "8",
+      "revision": "9",
       "dir": "mealie"
     },
     "memos": {
-      "revision": "2",
+      "revision": "3",
       "dir": "memos"
     },
     "metube": {
-      "revision": "21",
+      "revision": "22",
       "dir": "metube"
     },
     "morphos": {
-      "revision": "2",
+      "revision": "3",
       "dir": "morphos"
     },
     "mqttx-web": {
-      "revision": "6",
+      "revision": "7",
       "dir": "mqttx-web"
     },
     "mstream": {
-      "revision": "10",
+      "revision": "11",
       "dir": "mstream"
     },
     "myspeed": {
-      "revision": "2",
+      "revision": "3",
       "dir": "myspeed"
     },
     "n8n": {
-      "revision": "9",
+      "revision": "10",
       "dir": "n8n"
     },
     "navidrome": {
-      "revision": "3",
+      "revision": "4",
       "dir": "navidrome"
     },
     "networkingtoolbox": {
-      "revision": "2",
+      "revision": "3",
       "dir": "networkingtoolbox"
     },
     "nextcloud": {
-      "revision": "8",
+      "revision": "9",
       "dir": "nextcloud"
     },
     "nitter": {
-      "revision": "3",
+      "revision": "4",
       "dir": "nitter"
     },
     "nostrudel": {
-      "revision": "2",
+      "revision": "3",
       "dir": "nostrudel"
     },
     "notediscovery": {
-      "revision": "2",
+      "revision": "3",
       "dir": "notediscovery"
     },
     "ntfy": {
-      "revision": "8",
+      "revision": "9",
       "dir": "ntfy"
     },
     "nutstash-wallet": {
-      "revision": "3",
+      "revision": "4",
       "dir": "nutstash-wallet"
     },
     "ollama": {
-      "revision": "16",
+      "revision": "17",
       "dir": "ollama"
     },
     "omnitools": {
-      "revision": "2",
+      "revision": "3",
       "dir": "omnitools"
     },
     "open-webui": {
-      "revision": "9",
+      "revision": "10",
       "dir": "open-webui"
     },
     "open-webui-shared": {
-      "revision": "4",
+      "revision": "5",
       "dir": "open-webui-shared"
     },
     "opencode": {
-      "revision": "3",
+      "revision": "4",
       "dir": "opencode"
     },
     "overseerr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "overseerr"
     },
     "palmr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "palmr"
     },
     "paperless": {
-      "revision": "3",
+      "revision": "4",
       "dir": "paperless"
     },
     "papra": {
-      "revision": "5",
+      "revision": "6",
       "dir": "papra"
     },
     "passky-client": {
-      "revision": "2",
+      "revision": "3",
       "dir": "passky-client"
     },
     "passky-server": {
-      "revision": "3",
+      "revision": "4",
       "dir": "passky-server"
     },
     "pastefy": {
-      "revision": "6",
+      "revision": "7",
       "dir": "pastefy"
     },
     "pearcircle-seeder": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pearcircle-seeder"
     },
     "perplexica": {
-      "revision": "3",
+      "revision": "4",
       "dir": "perplexica"
     },
     "picoclaw": {
-      "revision": "2",
+      "revision": "3",
       "dir": "picoclaw"
     },
     "pinchflat": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pinchflat"
     },
     "pingvin-share": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pingvin-share"
     },
     "plane": {
-      "revision": "7",
+      "revision": "8",
       "dir": "plane"
     },
     "pyload-ng": {
-      "revision": "2",
+      "revision": "3",
       "dir": "pyload-ng"
     },
     "qbittorrent": {
-      "revision": "4",
+      "revision": "5",
       "dir": "qbittorrent"
     },
     "remmina": {
-      "revision": "3",
+      "revision": "4",
       "dir": "remmina"
     },
     "romm": {
-      "revision": "3",
+      "revision": "4",
       "dir": "romm"
     },
     "rotki": {
-      "revision": "4",
+      "revision": "5",
       "dir": "rotki"
     },
     "satoshi-dashboard": {
-      "revision": "2",
+      "revision": "3",
       "dir": "satoshi-dashboard"
     },
     "seedtool": {
-      "revision": "2",
+      "revision": "3",
       "dir": "seedtool"
     },
     "shopstr": {
-      "revision": "2",
+      "revision": "3",
       "dir": "shopstr"
     },
     "skybro": {
-      "revision": "2",
+      "revision": "3",
       "dir": "skybro"
     },
     "slink": {
-      "revision": "10",
+      "revision": "11",
       "dir": "slink"
     },
     "snapdrop": {
-      "revision": "3",
+      "revision": "4",
       "dir": "snapdrop"
     },
     "snort": {
-      "revision": "3",
+      "revision": "4",
       "dir": "snort"
     },
     "spacebot": {
-      "revision": "2",
+      "revision": "3",
       "dir": "spacebot"
     },
     "sqlitebrowser": {
-      "revision": "2",
+      "revision": "3",
       "dir": "sqlitebrowser"
     },
     "stash": {
-      "revision": "3",
+      "revision": "4",
       "dir": "stash"
     },
     "stirling-pdf": {
-      "revision": "12",
+      "revision": "13",
       "dir": "stirling-pdf"
     },
     "strix": {
-      "revision": "2",
+      "revision": "3",
       "dir": "strix"
     },
     "super-productivity": {
-      "revision": "2",
+      "revision": "3",
       "dir": "super-productivity"
     },
     "sure": {
-      "revision": "7",
+      "revision": "8",
       "dir": "sure"
     },
     "swingmusic": {
-      "revision": "3",
+      "revision": "4",
       "dir": "swingmusic"
     },
     "syncthing": {
-      "revision": "3",
+      "revision": "4",
       "dir": "syncthing"
     },
     "tautulli": {
-      "revision": "4",
+      "revision": "5",
       "dir": "tautulli"
     },
     "telegrapho": {
-      "revision": "2",
+      "revision": "3",
       "dir": "telegrapho"
     },
     "termix": {
-      "revision": "2",
+      "revision": "3",
       "dir": "termix"
     },
     "thinkdashboard": {
-      "revision": "2",
+      "revision": "3",
       "dir": "thinkdashboard"
     },
     "threema": {
-      "revision": "2",
+      "revision": "3",
       "dir": "threema"
     },
     "torbrowser": {
-      "revision": "2",
+      "revision": "3",
       "dir": "torbrowser"
     },
     "transmute": {
-      "revision": "6",
+      "revision": "7",
       "dir": "transmute"
     },
     "trilium": {
-      "revision": "2",
+      "revision": "3",
       "dir": "trilium"
     },
     "trip": {
-      "revision": "2",
+      "revision": "3",
       "dir": "trip"
     },
     "uptime-kuma": {
-      "revision": "9",
+      "revision": "10",
       "dir": "uptime-kuma"
     },
     "valorgrid": {
-      "revision": "3",
+      "revision": "4",
       "dir": "valorgrid"
     },
     "vaultwarden": {
-      "revision": "4",
+      "revision": "5",
       "dir": "vaultwarden"
     },
     "vert": {
-      "revision": "2",
+      "revision": "3",
       "dir": "vert"
     },
     "virtual-machine": {
-      "revision": "3",
-      "dir": "virtual-machine",
-      "minHarbor": "0.53.0"
+      "revision": "4",
+      "dir": "virtual-machine"
     },
     "waha": {
-      "revision": "4",
+      "revision": "5",
       "dir": "waha"
     },
     "waha-team": {
-      "revision": "50",
+      "revision": "51",
       "dir": "waha-team"
     },
     "wallos": {
-      "revision": "12",
+      "revision": "13",
       "dir": "wallos"
     },
     "wavelog": {
-      "revision": "7",
+      "revision": "8",
       "dir": "wavelog"
     },
     "webcheck": {
-      "revision": "19",
+      "revision": "20",
       "dir": "webcheck"
     },
     "whoogle-search": {
-      "revision": "2",
+      "revision": "3",
       "dir": "whoogle-search"
     },
     "wikijs": {
-      "revision": "5",
+      "revision": "6",
       "dir": "wikijs"
     },
     "wingfit": {
-      "revision": "2",
+      "revision": "3",
       "dir": "wingfit"
     },
     "wireguard": {
-      "revision": "4",
+      "revision": "5",
       "dir": "wireguard"
     },
     "wizarr": {
-      "revision": "6",
+      "revision": "7",
       "dir": "wizarr"
     },
     "wordpress": {
-      "revision": "8",
+      "revision": "9",
       "dir": "wordpress"
     },
     "yamtrack": {
-      "revision": "6",
+      "revision": "7",
       "dir": "yamtrack"
     },
     "yuvomi": {
-      "revision": "17",
+      "revision": "18",
       "dir": "yuvomi"
     },
     "zen": {
-      "revision": "2",
+      "revision": "3",
       "dir": "zen"
     },
     "zeronote": {
-      "revision": "2",
+      "revision": "3",
       "dir": "zeronote"
     }
   }

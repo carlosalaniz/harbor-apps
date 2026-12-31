@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "immich",
-    "revision": "11"
+    "revision": "12"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "b2bd550bb7e6a33769184d75a9ab7d7c70e1f544f8c8c325e094d5b11e7d278a"
+      "sha256": "a58e494361cf3f6d7f5fdbbabca3a08f6b4beae2c38351db5cbcc95ae04bd510"
     },
     "compose.yaml": {
       "sha256": "9c2d15be12faf1a3fa3d0ef5b100ecc73da0357e1d0cc9e9d3f95ec08da024de"
     },
     "README.md": {
-      "sha256": "981c11b41469cde611fc14aa0a4e22fb0cc210763c0ee9c6589bd77c144fc256"
+      "sha256": "00792354af6859aebc4062d0e26355d41990ebf060ba1552c766ddffd18ec7fd"
     }
   },
   "images": {

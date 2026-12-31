@@ -86,3 +86,7 @@ Advanced access, leave out `sudo`):
   autobrr (Sonarr and Radarr later) would reach it through its LAN address with the admin login, which needs
   Harbor in LAN mode (the default localhost-only address is not reachable from another app). Not tested yet.
 - Only download what you have the right to share.
+
+## Pictures
+
+The icon is the app's logo. Which file it was made from was not recorded. Names and logos belong to their owners.

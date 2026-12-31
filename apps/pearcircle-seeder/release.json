@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "pearcircle-seeder",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "e7fc01e96cceb034e32d41a1d962e7914bd0a846751ee4d6e0e8c387592a264a"
+      "sha256": "498f1846af3f777d86f3d0fb5bbb124a537b20ca1f715a3a734031018d76811f"
     },
     "compose.yaml": {
       "sha256": "a120a1919bad168e42933c601eace08e4729044bff84020b1654d68a63aa7cf8"
     },
     "README.md": {
-      "sha256": "d70a274a082ad6fafdedaa091e035200a828e8aba3e8997943b300ed5f89a43e"
+      "sha256": "dd320a582502cfa6a749a09c05b8ed1df4e106102c8c0c6c000c621f22cb2c6d"
     }
   },
   "images": {

@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: convertx
   name: ConvertX
-  description: 💾 Self-hosted online file converter. Supports 1000+ formats ⚙️
+  description: "Turn a file into another format: pictures, videos, sound, documents and e-books. More than a thousand formats."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.19.0
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,14 +32,20 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open ConvertX and create your account. Then drop in a file and choose the new format."
 storage:
   - id: app
     composeVolume: app
-    purpose: Data at /app/data (server)
+    purpose: "Accounts, and your files for one day"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Self-hosted online file converter
+  tagline: "Turn almost any file into another format"
+  sizeHint: "About 1.5 GB to download"
   category: files
+  keywords: ["type: documents", convert, file converter, heic to jpg, video converter, pdf, docx, mp4, images]
   developer: Emrik Östling
   website: https://github.com/C4illin/ConvertX
+  source: https://github.com/C4illin/ConvertX

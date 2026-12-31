@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: wordpress
   name: WordPress
-  description: WordPress, Git-ified. This repository is just a mirror of the WordPress subversion repository. Please do not send pull requests. Submit pull requests to https://github.com/WordPress/wordpress-develop and patches to https://core.trac.wordpress.org/ instead.
+  description: "Make your own website or blog without writing code. Pick a design, write pages in the browser and add extras with plugins."
 release:
-  revision: "8"
+  revision: "9"
   version: "7.2.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +29,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open WordPress at the address you want to keep: it remembers it. Choose a language, then a site title, a username, a strong password and your email."
 storage:
   - id: wordpress
     composeVolume: wordpress
@@ -39,7 +45,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: The open source publishing platform of choice for millions of websites worldwide
+  tagline: "Your own website or blog"
+  keywords: ["type: work", "website", "blog", "cms", "homepage", "web page", "woocommerce", "site builder", "publish"]
+  sizeHint: "About 390 MB to download, plus your pictures and plugins"
   category: other
   developer: WordPress
   website: https://wordpress.org/
+  source: https://github.com/WordPress/WordPress

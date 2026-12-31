@@ -56,3 +56,11 @@ ready-made config. Add this to any MCP client, using this app's MCP address from
   }
 }
 ```
+
+## Source code
+
+KT Stores is made by the maintainer of Harbor. Its source code is not public yet.
+
+## Pictures
+
+- The icon is the project's own.

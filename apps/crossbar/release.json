@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "crossbar",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2f72ef39cf0b3387bc538a1a815cea1b77d529092c996c9c2e310f8f0169262d"
+      "sha256": "f71c59a4a28d8c4d0391401847c280a833fadba5b110ae9838dc0226d75e846f"
     },
     "compose.yaml": {
       "sha256": "ac2e1862d2e60f5f3f9df2e9fc4e8033bf12ac1f42031b41b9f5d44926cc9f4f"
     },
     "README.md": {
-      "sha256": "adb692edc29eeff9848c39eb7e6db0525268eb73279d556644804382df61a197"
+      "sha256": "c5d81eabb4f552fca7406ca0df05604b05149d21f09c9fa558f58e3a971a9bf4"
     }
   },
   "images": {

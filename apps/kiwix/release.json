@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "kiwix",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0e8c09cbd3a45ac891a8138b825444281fd11ce9b6daa2629d44cc4d27d5b808"
+      "sha256": "1181941ecefc7eb104e860288b9f90f838db2dc0b42856ddbfaae2219777a35b"
     },
     "compose.yaml": {
       "sha256": "c90edcd5555e6e21a408419a5faf28f99e70d26a0b77cd668dc1787b8f104c79"
     },
     "README.md": {
-      "sha256": "d2b268fdd9f5067a07c0cad325b13e6d9de60437c793a1640bc2c773591d7deb"
+      "sha256": "2ff7f3cd00caea3ecf74c94fa4d8638c9201d85ab35c27ee65a9b090569a77eb"
     }
   },
   "images": {

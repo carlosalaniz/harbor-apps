@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "wireguard",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c05949a9b2996d73fcca4d645081d9091c5f4db40c61f928c64577011a4ff511"
+      "sha256": "c43b8b7a35187c8b884dec0907f3eeb6fe57eacd3ed21632d9bede1d0e07d7ce"
     },
     "compose.yaml": {
       "sha256": "d21ab00322fa07bc81caf1d217565f8ba97019e1f180fc0b9d9b902b7210f9de"
     },
     "README.md": {
-      "sha256": "5801cdbf510bf4281cf2ac2e7e35e9cc38e947d2189060abdb8fd62490d7b3b1"
+      "sha256": "80f9d7f51398405444061b2880c7782554108b430ce8adfb3231d352200bc5bd"
     }
   },
   "images": {

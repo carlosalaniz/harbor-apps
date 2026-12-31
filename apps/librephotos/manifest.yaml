@@ -3,14 +3,19 @@ kind: Application
 metadata:
   id: librephotos
   name: LibrePhotos
-  description: You can find here the Dockerfiles for the automated build process of LibrePhotos.
+  description: "A photo library that sorts your pictures by people, places and dates, and finds them when you describe what is in them."
 provisionedCredentials:
   service: backend
   passwordEnv: ADMIN_PASSWORD
   username: admin
 release:
-  revision: "3"
+  revision: "4"
   version: "2026w25-patch.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -34,26 +39,29 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Sign in as admin with the password Harbor showed after install. Then upload some photos and start a scan in the settings."
 storage:
   - id: photos
     composeVolume: photos
-    purpose: Data at /data (proxy)
+    purpose: "Your original photos"
     retention: retain
   - id: protected-media
     composeVolume: protected-media
-    purpose: Data at /protected_media (proxy)
+    purpose: "Small versions of your photos and face pictures"
     retention: retain
   - id: db
     composeVolume: db
-    purpose: Data at /var/lib/postgresql/data (db)
+    purpose: "People, albums, places and settings"
     retention: retain
   - id: logs
     composeVolume: logs
-    purpose: Data at /logs (backend)
+    purpose: "Log files"
     retention: retain
   - id: cache
     composeVolume: cache
-    purpose: Data at /root/.cache (backend)
+    purpose: "Downloaded recognition models (downloaded again when missing)"
     retention: retain
 secrets:
   - id: app-seed
@@ -65,7 +73,10 @@ secrets:
         environment: SECRET_KEY
 presentation:
   icon: icon.png
-  tagline: A photo management service
+  tagline: "Your photos, sorted by people and places"
+  sizeHint: "About 1.5 GB to download, plus your photos"
   category: files
+  keywords: ["type: photos", photos, google photos, faces, gallery, pictures, album, backup]
   developer: LibrePhotos
   website: https://docs.librephotos.com/
+  source: https://github.com/LibrePhotos/librephotos

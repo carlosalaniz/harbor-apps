@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: seedtool
   name: Bitcoin Seed Tool
-  description: A toolkit for generating, verifying, and recovering Bitcoin seeds
+  description: "Learn how the secret words of a Bitcoin wallet work. Only for learning and testing: never type the words of a real wallet into a page that is on a network."
 release:
-  revision: "2"
+  revision: "3"
   version: 2.3.0
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: A toolkit for generating, verifying, and recovering Bitcoin seeds
+  tagline: "Learn how Bitcoin wallet words work"
+  keywords: ["type: bitcoin", "bitcoin", "seed", "recovery phrase", "wallet words", "bip39", "crypto", "mnemonic"]
+  sizeHint: "About 29 MB to download"
   category: finance
   developer: BitcoinQnA
   website: https://bitcoiner.guide/seed/
+  source: https://github.com/BitcoinQnA/seedtool

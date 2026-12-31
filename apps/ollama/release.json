@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "ollama",
-    "revision": "16"
+    "revision": "17"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "a05835b1d92626888aeb564f595631358b9b1479d190e37a57e544d87126a2c7"
+      "sha256": "5686395b2fe1b522d431dd65a6d296c2d4d35805797414b2f7fca1af2f78dc72"
     },
     "compose.yaml": {
       "sha256": "3519ab209a2781f19b3cb14cb290c47eb49c9bc9f965c54980dac04830ff6129"
     },
     "README.md": {
-      "sha256": "b63c27547ec63e7b809eb1694f46868d87738c61040d407f2316f3d792caddac"
+      "sha256": "14951878e7df84a3fd922109546a6f4c6760c6707da5669812c224e33fdf5ba8"
     }
   },
   "images": {

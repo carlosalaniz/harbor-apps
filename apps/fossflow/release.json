@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "fossflow",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2831c63c28c4028a9b6638e1d3c7caad176a9f75433f9b3bc9546794f3bc5e64"
+      "sha256": "4abae1565b424b59057e02cab8de64d7fe0f78694b8340627f743b991671a304"
     },
     "compose.yaml": {
       "sha256": "58f375d7149e3d72a334dee923c7b4a8a0f65252951fdeeda5ac93dd618481b5"
     },
     "README.md": {
-      "sha256": "07a73cd1125369704451e175f02a1b5a7f7710901fb221c3b17fdae8c3afe4ce"
+      "sha256": "78be6bf09fbbc992bba28ec615a4df5bff791815a7aa1852280ee8d40af5e8dc"
     }
   },
   "images": {

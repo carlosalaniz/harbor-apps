@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "wizarr",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "fb830a5d9fa9df9da5e210fea42f9e3c47edd2d87e62b667ccf4733ac3fe0e3d"
+      "sha256": "d3760605fb9ce2dd43841bc852c8c9baed10d3fc9157eb7483535b4562943b1c"
     },
     "compose.yaml": {
       "sha256": "798aa035ca29db0def56a0e8a155fdc18f1b296c40aa9300f48d8eb84fc466a4"
     },
     "README.md": {
-      "sha256": "c3ae3122ae75461b41d8f47c901bf0f791861b835079a04b79ce3dcc0c1659b4"
+      "sha256": "09ecb9790155523dcfda9383b5fb569fad83a14aa487244a2c0e7890c2409f99"
     }
   },
   "images": {

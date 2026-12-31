@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "whoogle-search",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1cc02d1e4ab9497d64b8f0cb50179308cfc5e594b50fb9286cc5a290646af8f3"
+      "sha256": "bbb2d4de96cf2b170aa4e1551d4aee96de09efb6439b2960340940b0f59522c9"
     },
     "compose.yaml": {
       "sha256": "bab66199b0c0a9bbb674d6d6392c3716b09ad0eff50d318861763b97dd9d9f88"
     },
     "README.md": {
-      "sha256": "d66a6918dfeea63b40f8ba88cc5d5edf7c0b85d6432209902eab4cdf8625cffb"
+      "sha256": "4ed8a779f7de357ecc3c8d26641a390a5060f200dc82a159d9a2c82398423ec2"
     }
   },
   "images": {

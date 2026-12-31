@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "qbittorrent",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "870f4f5d3cdab2f7b3c04a27afe8e6f37bc904595af9278bd27e19add4bd7f8e"
+      "sha256": "07ed835d0f582cf3e1015305f8d053ab13d5c8de1a8698d77a0041272b464ea3"
     },
     "compose.yaml": {
       "sha256": "ee593fe58220ee4261606929238f0bc290a495f358e8d9461251bc68ddcae93e"
     },
     "README.md": {
-      "sha256": "b2fbe0f50e4a881d4dd1d881f5b92a53cf043f6f5d4d967fe388db859efd4954"
+      "sha256": "c212d6fa086af99bee3c2c182270d4b43fb2bf0db51c572cd49ff1f6ce3c5247"
     }
   },
   "images": {

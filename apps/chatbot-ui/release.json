@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "chatbot-ui",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "51bcefe344d96579eaac74cf0a70d514799cd9893adef3b8e14b1af3484ae7ea"
+      "sha256": "40c07528d2da75add8945113aa45c711298b2af522d55b7bd33ff037068d7bbb"
     },
     "compose.yaml": {
       "sha256": "f609433ba62a259cbe40a928091085b124ce0804490c9344efa14f9b25d3e089"
     },
     "README.md": {
-      "sha256": "0622130cdf8882efef0f63f1811944d853e855de1c6165fd66cb82f9429e325a"
+      "sha256": "e42fc6f0f07afcd6891e90f629678612529e80892c0b4529f26bd0b86ed72393"
     }
   },
   "images": {

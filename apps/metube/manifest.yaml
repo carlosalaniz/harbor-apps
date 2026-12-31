@@ -3,11 +3,15 @@ kind: Application
 metadata:
   id: metube
   name: MeTube
-  description: Self-hosted video downloader for YouTube and other sites (web UI for yt-dlp)
+  description: "Paste a link from YouTube or hundreds of other sites and the video or its sound is saved on this machine."
 release:
-  revision: "21"
+  revision: "22"
   version: "2026.12.25"
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -31,14 +35,17 @@ ui:
 storage:
   - id: downloads-metube
     composeVolume: downloads-metube
-    purpose: Data at /downloads (metube)
+    purpose: "Your downloaded videos and music"
     retention: retain
     external:
-      hint: "Optional: a folder on this machine to use for /downloads, such as a folder on a large drive"
+      hint: "Optional: the folder where your videos should go. Inside MeTube it is called /downloads."
       required: false
 presentation:
   icon: icon.png
-  tagline: Download videos from YouTube
+  tagline: "Paste a link, keep the video"
+  sizeHint: "About 300 MB to download, plus your videos"
   category: media
+  keywords: [youtube, video, download, mp3, yt-dlp, playlist, music]
   developer: Alex Shnitman
   website: https://github.com/alexta69/metube
+  source: https://github.com/alexta69/metube

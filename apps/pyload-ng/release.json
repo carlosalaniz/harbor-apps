@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "pyload-ng",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cc2436a7b3f5c9ebc38ac2f7aa607957caafa8229d03236bd958374c64e36c03"
+      "sha256": "c3cacdaefe394ca68a49318615b9cb6f86659ddf236210594ade804a25af0c5c"
     },
     "compose.yaml": {
       "sha256": "e12e23581f387cfef47556392c0d8e231a0806aa7ca9c2740bef3c2bd16f9464"
     },
     "README.md": {
-      "sha256": "c7d92af2db18b389a421db788cbaeb2941230ced85797fe5b329b5631ae6989e"
+      "sha256": "e5a45b2843c54f3b391c4b225f92ea4715f10c6ba9540f99746d31f748d1c69d"
     }
   },
   "images": {

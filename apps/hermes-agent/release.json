@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "hermes-agent",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "05394ccb0113563bf582e459120e367728be27a8fd034c99ded3594c4a932932"
+      "sha256": "1ab13a1483dd597561ecf13296069c1168db7d9c96115c9c8ee501aa27def2a7"
     },
     "compose.yaml": {
       "sha256": "f8e7ec56fc17aa5ebecc49e6a7cbc3c2d47e30fe919bdd2181ceeb26cb050217"
     },
     "README.md": {
-      "sha256": "ab1db74181cba971b339416432d60980143a4ba44a61637122a2a897052fb399"
+      "sha256": "4266008630bcadef906c509fc4f19c6651aaebbb3dcb4b33a75cefb11af118f7"
     }
   },
   "images": {

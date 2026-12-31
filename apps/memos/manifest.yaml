@@ -5,7 +5,12 @@ metadata:
   name: "Memos"
   description: "Lightweight, privacy-first note-taking: quick markdown memos with tags, search and a clean timeline."
 release:
-  revision: "2"
+  revision: "3"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,7 +33,7 @@ ui:
   primaryEndpoint: web
 setup:
   endpoint: web
-  instructions: "Open Memos and create the first account (it becomes the host/admin)."
+  instructions: "Open Memos and create the first account: it becomes the administrator. Then turn on Disallow user registration in the settings, or anyone who can open the page can sign up."
 storage:
   - id: data
     composeVolume: data
@@ -39,6 +44,7 @@ presentation:
   tagline: "Quick notes that stay yours"
   sizeHint: "About 100 MB, plus your attachments"
   category: productivity
+  keywords: ["type: notes", notes, journal, diary, memo, quick notes, twitter]
   developer: "usememos"
   website: https://usememos.com
   releaseNotes: "Memos 0.30.0 with SQLite."

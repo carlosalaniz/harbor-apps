@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: wikijs
   name: WikiJS
-  description: Wiki.js | Next Generation Open Source Wiki
+  description: "A wiki for your family, club or team: write pages in the browser, link them together and find them with search."
 release:
-  revision: "5"
+  revision: "6"
   version: "2.5.318"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,9 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Fill in the first page: your email, a password and the address you will use for the wiki (Site URL). This makes the administrator account. Untick the telemetry box if you do not want to send usage data."
 storage:
   - id: data
     composeVolume: data
@@ -42,7 +46,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Make documentation a joy to write
+  tagline: "A wiki for your family or team"
+  keywords: ["type: notes", "wiki", "knowledge base", "documentation", "manual", "confluence alternative", "notes", "pages"]
+  sizeHint: "About 140 MB to download, plus your pages"
   category: developer
   developer: Requarks
   website: https://js.wiki/
+  source: https://github.com/requarks/wiki

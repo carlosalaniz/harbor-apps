@@ -4,8 +4,6 @@ Your own browser, lent to your AI agents. Agents (Claude Code, OpenCode, anythin
 websites through a real Chromium on this machine, signed in as you, at a human pace. You stay in the loop from your
 phone for anything a person should decide.
 
-- Source code: https://github.com/carlosalaniz/crossbar-browser
-
 **What it does.**
 
 - **Agents connect over MCP.** The app's Connect page gives each agent its own token: *Read* (look, never change
@@ -49,4 +47,10 @@ the app to anyone else.
 
 Back up the first one.
 
-Needs Harbor 0.46.0 or newer and an x86-64 machine.
+Needs an x86-64 machine.
+
+Crossbar is made by the maintainer of Harbor. Its license is the AGPL-3.0. Its source code is not public yet.
+
+## Pictures
+
+- The icon is the project's own.

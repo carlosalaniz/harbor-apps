@@ -1,9 +1,24 @@
 # flatnotes
 
-A self-hosted, database-less note taking web app that utilises a flat folder of markdown files for storage.
+flatnotes has no folders and no notebooks: only notes, tags and a fast search. Each note is a Markdown file.
+
+## First start
+
+1. Sign in as `admin` with the password Harbor showed after install.
+2. Press **New Note**. To find one later, press `/` and type.
+
+## What is kept
+
+- `data`: Your notes, one file each.
+
+Harbor keeps this when you update the app, and when you remove it unless you choose **Delete everything**. It never deletes a folder of your own.
+
+## Links
 
 - Website: https://github.com/dullage/flatnotes
-- Source code: https://github.com/dullage/flatnotes
 - Help: https://github.com/dullage/flatnotes/issues
 
-Harbor creates the `admin` login at install and shows its password once.
+## Pictures
+
+- The icon is the same picture as `flatnotes.png` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

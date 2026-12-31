@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "autobrr",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c592efc38fd908e1b1828e505eb36e8b221bcb240fd4a2518d849059d0023f8e"
+      "sha256": "44b33ebe73e3300918d25cd94ee7de9e3ad7e066c11d071af65f2eb3da5b7035"
     },
     "compose.yaml": {
       "sha256": "4c4b3247ed39d789363dd956657ba213df78125fb93efa8ebc97a74b41a670cd"
     },
     "README.md": {
-      "sha256": "13befe0837d06a486b0523e5dbd17128b1464620c4c591a8a6b2b43d2f0b920f"
+      "sha256": "f43ac94df910d1b17195b8e31fd23a03413aa5d35d8f236d38872ef5864c53e8"
     }
   },
   "images": {
@@ -29,7 +29,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-24",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -39,7 +39,8 @@
     },
     "notes": [
       "Digest of web resolved 2026-12-24 via registry API (scripts/catalog-pin.mjs; ghcr.io/autobrr/autobrr:v1.94.0); image config: ExposedPorts 7474/tcp, Volumes /config, User root.",
-      "Smoke run 2026-12-24T12:43:31.277Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (1.93.0) healthy after 2 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 2 s, still healthy 60 s later; fresh install of revision 9 healthy after 1 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T17:43:56.121Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (1.94.0) healthy after 1 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 10 healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {

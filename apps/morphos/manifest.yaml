@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: morphos
   name: Morphos server
-  description: Self-hosted file converter server
+  description: "Changes pictures from one format to another, for example PNG to JPG or WebP. The file goes to this machine, not to an online converter."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.6.0
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: Self-hosted file converter
+  tagline: "Convert pictures without an online service"
+  keywords: ["type: documents", "convert image", "png to jpg", "webp", "image converter", "picture format", "photo converter"]
+  sizeHint: "About 780 MB to download"
   category: files
   developer: Dan Vergara
   website: https://github.com/danvergara/morphos
+  source: https://github.com/danvergara/morphos

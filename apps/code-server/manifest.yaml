@@ -5,10 +5,13 @@ metadata:
   name: code-server
   description: "Visual Studio Code in your browser, running on your own machine. It has its own files, a real Linux terminal and extensions, so you can write code, run programs and use coding agents such as Claude Code."
 release:
-  revision: "4"
+  revision: "5"
   version: "4.151.0"
-  # 0.41.0 is the first Harbor that accepts an endpoint's `login` (decision 194)
-  minHarbor: "0.41.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -44,6 +47,7 @@ presentation:
   tagline: "VS Code in your browser, with a terminal for coding agents"
   sizeHint: "About 2 GB with Claude Code, plus your projects"
   category: developer
+  keywords: [vs code, editor, programming, terminal, claude code, coding, ide]
   icon: icon.png
   developer: Coder
   website: https://coder.com/docs/code-server

@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: wizarr
   name: Wizarr
-  description: Wizarr is an advanced user invitation and management system for Jellyfin, Plex, Emby etc.
+  description: "Invite friends to your Plex, Jellyfin or Emby server with one link. It makes their account and shows them how to start watching."
 release:
-  revision: "6"
+  revision: "7"
   version: "2026.12.2-patch.1"
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Wizarr and create the administrator account. Then connect your media server, choose its libraries and make your first invitation."
 storage:
   - id: data
     composeVolume: data
@@ -35,7 +40,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: An advanced invitation and management system for media servers
+  tagline: "Invite friends to your media server"
+  keywords: ["plex invite", "jellyfin", "emby", "invitations", "friends", "media server", "user accounts"]
+  sizeHint: "About 91 MB to download"
   category: media
   developer: Wizarr
   website: https://github.com/wizarrrr/wizarr
+  source: https://github.com/wizarrrr/wizarr

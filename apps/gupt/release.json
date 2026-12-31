@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "gupt",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "cda34936a93c33bc8b672269e03f29bdd64b4b635e7cbb2b7ae5124c9c7ba63a"
+      "sha256": "89ef33b0ba520c9daa8df6cffc1418464fadc7ae2998f4f51765b76795353084"
     },
     "compose.yaml": {
       "sha256": "fe9ef9477e037bb6c9aa243f7fdc36166e2d3293ec43879dbd5c7508714d5d32"
     },
     "README.md": {
-      "sha256": "8e5da33410944d0e77f5def5945d217802afa3fa025b74f1600d81a88678066e"
+      "sha256": "5aeee3618cafe2653839527a331edad284a5fd961b978b8a8ac393838c483bcb"
     }
   },
   "images": {

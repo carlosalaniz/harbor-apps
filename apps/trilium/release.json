@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "trilium",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "7204833c3ae6040e5e05c37f5a23a998b3ce66b650bd691c5bd5607b6307e5ea"
+      "sha256": "d529ecd5185da1957381c82690175609ac2e2594de15d94c8729d87dee26d80e"
     },
     "compose.yaml": {
       "sha256": "3560608663dc019830a2d8a4a61646c3e9f486b2a17a45f99adc17b9e9944c2f"
     },
     "README.md": {
-      "sha256": "b41eb26534f6da430e1cf040cfb1b1c7140e641fce42c75fe2b9155d9e459c64"
+      "sha256": "d8b36ee781cd91c819cf1377aaa6fd25999d403a82e39a326aca3a2288fc6115"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "jackett",
-    "revision": "26"
+    "revision": "27"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c0661caf1175664f51d20cb3b0f16b41451eec990a6b1b8fbe69cf3e79d889c0"
+      "sha256": "bf68cbebb4e00a50b6cb3cac108a35e8803e4e9a9354d51ec6e76d1ee2e6b88b"
     },
     "compose.yaml": {
       "sha256": "61cb5926679c022556174018584412f916e27def022e6ee13e13f9f731e9bc74"
     },
     "README.md": {
-      "sha256": "c3a6e7420380727548782b025fb11392c9fd15617ebaf5c120e92af92ad8fb0f"
+      "sha256": "cb3b25498a6dd1ee8cbeabc55f1b79ddc9d5e0cdb77d3817f445627e2344fdad"
     }
   },
   "images": {

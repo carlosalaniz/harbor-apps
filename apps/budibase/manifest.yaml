@@ -3,11 +3,15 @@ kind: Application
 metadata:
   id: budibase
   name: Budibase
-  description: AI agents, automations and apps that run your operations. Model agnostic.
+  description: "Build small apps for your home or team without much code: forms, lists, approvals and automatic jobs on top of a table or a database."
 release:
-  revision: "2"
+  revision: "3"
   version: 3.41.3-patch.1
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,10 +32,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Budibase and create the administrator account right after the install: whoever does this first owns it."
 storage:
   - id: budibase
     composeVolume: budibase
-    purpose: Data at /data (budibase)
+    purpose: "Your apps, their data, users and settings"
     retention: retain
 secrets:
   - id: app-seed
@@ -43,7 +50,10 @@ secrets:
         environment: JWT_SECRET
 presentation:
   icon: icon.png
-  tagline: The low code platform you'll enjoy using
+  tagline: "Build your own small apps without much code"
+  sizeHint: "About 1.2 GB to download"
   category: developer
+  keywords: ["type: work", no code, low code, forms, database, internal tools, airtable, automation]
   developer: Budibase
   website: https://budibase.com
+  source: https://github.com/Budibase/budibase

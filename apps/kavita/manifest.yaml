@@ -5,9 +5,12 @@ metadata:
   name: "Kavita"
   description: "Reading server for your manga, comics and ebooks: read in the browser, keep progress per person, and sync with e-readers over OPDS and KOReader."
 release:
-  revision: "2"
-  # presentation.source needs Harbor 0.30.0 (decision 164).
-  minHarbor: "0.30.0"
+  revision: "3"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -50,6 +53,7 @@ presentation:
   tagline: "Read your manga, comics and ebooks anywhere"
   sizeHint: "About 700 MB, plus a cover cache that grows with your library"
   category: media
+  keywords: [manga, comics, ebooks, books, reading, epub, library, kindle]
   icon: icon.svg
   developer: "Kavita contributors"
   website: https://www.kavitareader.com

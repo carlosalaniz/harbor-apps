@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "nextcloud",
-    "revision": "8"
+    "revision": "9"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "9997aa213823d2ad3413b6bdfb2ddb3dc858832e0c9968037b4eb84b35d3e556"
+      "sha256": "d8addb385f52b6e33fe90295f71be183f40a24998c8785d8fe363d584d5d04dd"
     },
     "compose.yaml": {
       "sha256": "127db6e478f9bd5c889483be700798eb244ecec9f7de41f4321ed05cc83e0dd3"
     },
     "README.md": {
-      "sha256": "db4570ec4613f20860f01a33d228e8039cf30bb7083a3a91e8f59580c2e07daf"
+      "sha256": "d718c8995ca913459de3f20434b256a2ad7ad4e400d124bead406c4d4eba9801"
     }
   },
   "images": {

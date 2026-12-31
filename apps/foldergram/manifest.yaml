@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: foldergram
   name: Foldergram
-  description: Self-hosted folder-based Instagram-style photo and video gallery app.
+  description: "Shows your photos and videos like a social feed that only you can see. Each folder gets its own profile page."
 release:
-  revision: "8"
+  revision: "9"
   version: "1.4.2-patch.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: optional
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,26 +32,32 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Connect your Immich in Foldergram's settings. This package has no place to upload photos, so Immich is where its pictures come from."
 storage:
   - id: gallery
     composeVolume: gallery
-    purpose: Data at /app/data/gallery (web)
+    purpose: "Foldergram's own photo folder"
     retention: retain
   - id: db
     composeVolume: db
-    purpose: Data at /app/data/db (web)
+    purpose: "Likes, collections and settings"
     retention: retain
   - id: thumbnails
     composeVolume: thumbnails
-    purpose: Data at /app/data/thumbnails (web)
+    purpose: "Small versions of your photos (made again when missing)"
     retention: retain
   - id: previews
     composeVolume: previews
-    purpose: Data at /app/data/previews (web)
+    purpose: "Medium-size versions of your photos (made again when missing)"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A private Instagram-style feed for your memories
+  tagline: "Your photos as a private feed"
+  sizeHint: "About 350 MB to download, plus your photos"
   category: files
+  keywords: ["type: photos", photos, gallery, instagram, videos, pictures, album, immich]
   developer: Sajjad Ali
-  website: https://foldergram.github.io/
+  website: https://foldergram.app
+  source: https://github.com/foldergram/foldergram

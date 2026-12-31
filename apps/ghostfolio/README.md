@@ -36,3 +36,8 @@ Track your stocks, ETFs and crypto in one private dashboard: net worth, allocati
 - Website: https://ghostfol.io
 - Source code: https://github.com/ghostfolio/ghostfolio
 - Self-hosting FAQ: https://ghostfol.io/en/faq/self-hosting
+
+## Pictures
+
+- The icon is the same drawing as `ghostfolio.svg` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

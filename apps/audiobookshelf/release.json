@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "audiobookshelf",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "562d28e576262c2d28c3f2bf5e6d77d9a92eaeb64e737b12f9f8892ee5d50133"
+      "sha256": "f2c18463ff4583782bae9b34759310bd367c0314faaf9a8ff6cb8f380333f5a3"
     },
     "compose.yaml": {
       "sha256": "45ec7a83a6d2bc1c0e7b1b3a800b4ac85125a48d6a137c084a26db622f1cb871"
     },
     "README.md": {
-      "sha256": "11c658f3678e8751d31f755eb4ed4a1165587db55ef9fe7cda91bc347652f691"
+      "sha256": "bfdaff071a2b12811c5137a5f304899e7a0252a3c0bc920bbee51a0aaff5de56"
     }
   },
   "images": {
@@ -29,7 +29,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-16",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -39,7 +39,8 @@
     },
     "notes": [
       "Digest of web resolved 2026-12-16 via registry API (scripts/catalog-pin.mjs; ghcr.io/advplyr/audiobookshelf:2.39.0); image config: ExposedPorts 80/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-16T01:28:36.972Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (2.38.0) healthy after 4 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 4 s, still healthy 60 s later; fresh install of revision 6 healthy after 3 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T17:38:36.934Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (2.39.0) healthy after 4 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 7 healthy after 3 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {

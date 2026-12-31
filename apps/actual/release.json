@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "actual",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "733922a61b9ebfee4782e9114ff8fd3aac99167adc9da2ec0b98e1b5a5ae1197"
+      "sha256": "c5566821252ab498ce9652831d3449af6edcd0632ae3d3a38eff04c8266b8cf7"
     },
     "compose.yaml": {
       "sha256": "2c71414888453fd4b9cd0899a4e79229b799ff64600459a53eb6899287b02b7a"
     },
     "README.md": {
-      "sha256": "417bc15ec6341c7aa1c7132f5ac880d161d3f1a8fb6fd9842d7790d8c43d5439"
+      "sha256": "284cbeb07976d3fdd71d52f80342e3355ef8a8bca8ea44a3d8a7a1d312e570ae"
     }
   },
   "images": {
@@ -29,7 +29,7 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-04",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
@@ -39,7 +39,8 @@
     },
     "notes": [
       "Digest of web resolved 2026-12-04 via registry API (scripts/catalog-pin.mjs; actualbudget/actual-server:26.12.0); image config: ExposedPorts 5006/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-04T06:14:08.388Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (26.11.0) healthy after 4 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 3 s, still healthy 60 s later; fresh install of revision 5 healthy after 3 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T17:38:36.642Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (26.12.0) healthy after 5 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 3 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 6 healthy after 3 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {

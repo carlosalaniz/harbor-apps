@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: baikal
   name: Baikal
-  description: Baïkal is a Calendar+Contacts server
+  description: "Keeps your calendar and contacts on your own machine and in step on every phone and computer, instead of with Google or Apple."
 release:
-  revision: "7"
+  revision: "8"
   version: "0.13.1-r2-nginx"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,18 +32,24 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Baikal and follow its setup right after the install: it asks you for an administrator password. Then sign in at /admin as admin and add a user for each person."
 storage:
   - id: config
     composeVolume: config
-    purpose: Data at /var/www/baikal/config (web)
+    purpose: "Settings"
     retention: retain
   - id: specific
     composeVolume: specific
-    purpose: Data at /var/www/baikal/Specific (web)
+    purpose: "Calendars, contacts and users"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A lightweight calendar and contacts server
+  tagline: "Your calendar and contacts, without Google or Apple"
+  sizeHint: "About 92 MB to download"
   category: network
+  keywords: ["type: household", calendar, contacts, caldav, carddav, sync, google calendar, icloud, address book]
   developer: fruux GmbH
   website: https://sabre.io/baikal/
+  source: https://github.com/sabre-io/Baikal

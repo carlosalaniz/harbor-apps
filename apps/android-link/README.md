@@ -47,3 +47,11 @@ use *Can't see your phone? Enter its address yourself*.
   change it.
 - Android Link keeps its phones, scripts and the key the phones trust on its data volume: if you remove the app with
   its data, pair the phones again.
+
+## Source code
+
+Android Link is made by the maintainer of Harbor. Its source code is not public yet. The phone screen uses [scrcpy](https://github.com/Genymobile/scrcpy) (Apache-2.0).
+
+## Pictures
+
+- The icon is the project's own.

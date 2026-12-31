@@ -5,11 +5,13 @@ metadata:
   name: KT Stores
   description: "Separate knowledge stores any AI agent can discover and search through MCP. Drop in your documents, and KT Stores indexes them in the background, describes each store, and lets agents pick the right one."
 release:
-  revision: "17"
+  revision: "18"
   version: 0.4.4
-  # 0.47.0 is the first Harbor that accepts `cpus` in compose (decision 205); it already serves an app whose health
-  # path answers before any account (0.41.1, decision 194)
-  minHarbor: "0.47.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: false
@@ -83,6 +85,7 @@ presentation:
   tagline: "Knowledge stores for your AI agents"
   sizeHint: "About 2 GB, plus your files"
   category: ai
+  keywords: [documents, ai agent, mcp, search, knowledge base, rag, pdf]
   icon: icon.svg
   developer: "Carlos Alaniz"
   website: https://github.com/carlosalaniz/kt-stores

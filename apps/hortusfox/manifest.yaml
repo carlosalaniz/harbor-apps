@@ -3,14 +3,19 @@ kind: Application
 metadata:
   id: hortusfox
   name: HortusFox
-  description: Self-hosted collaborative plant management and tracking system for plant enthusiasts
+  description: "A diary for your house and garden plants: photos, notes, where each one stands and when to water it. The whole house can help."
 provisionedCredentials:
   service: app
   passwordEnv: APP_ADMIN_PASSWORD
-  username: umbrel@umbrel.local
+  username: admin@hortusfox.local
 release:
-  revision: "7"
+  revision: "8"
   version: "6.6"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -32,38 +37,44 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Sign in with the email admin@hortusfox.local and the password Harbor showed after install. Then add your rooms and your first plant."
 storage:
   - id: images
     composeVolume: images
-    purpose: Data at /var/www/html/public/img (app)
+    purpose: "Photos of your plants"
     retention: retain
   - id: attachments
     composeVolume: attachments
-    purpose: Data at /var/www/html/public/attachments (app)
+    purpose: "Files you attached"
     retention: retain
   - id: logs
     composeVolume: logs
-    purpose: Data at /var/www/html/app/logs (app)
+    purpose: "Log files"
     retention: retain
   - id: backup
     composeVolume: backup
-    purpose: Data at /var/www/html/public/backup (app)
+    purpose: "HortusFox's own backups"
     retention: retain
   - id: themes
     composeVolume: themes
-    purpose: Data at /var/www/html/public/themes (app)
+    purpose: "Themes you added"
     retention: retain
   - id: migrate
     composeVolume: migrate
-    purpose: Data at /var/www/html/app/migrations (app)
+    purpose: "HortusFox's record of database changes"
     retention: retain
   - id: db-data
     composeVolume: db-data
-    purpose: Data at /var/lib/mysql (db)
+    purpose: "Plants, tasks, calendar and users"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A collaborative plant tracking and management application
+  tagline: "Look after your plants together"
+  sizeHint: "About 430 MB to download"
   category: files
+  keywords: ["type: household", plants, garden, watering, houseplants, reminder, flowers]
   developer: Daniel Brendel
   website: https://www.hortusfox.com/
+  source: https://github.com/danielbrendel/hortusfox-web

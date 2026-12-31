@@ -5,9 +5,9 @@ metadata:
   name: Syncthing
   description: "Keeps folders in step between your computers, phones and this machine, straight from device to device: no cloud account and no central server."
 release:
-  revision: "3"
+  revision: "4"
   # ports (0.29.0) and presentation.source (0.30.0)
-  minHarbor: "0.30.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   # one fixed UDP port on the machine: a second copy could not have it
@@ -39,6 +39,8 @@ health:
   deadlineSeconds: 180
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: account
 # Syncthing's page is open to anyone who reaches it until it has a login. Syncthing does not read these
 # variables itself: the hook below hands them to it.
 provisionedCredentials:
@@ -98,6 +100,8 @@ secrets:
       - {service: app, environment: STGUIAPIKEY}
 presentation:
   tagline: "Sync folders between your devices, no cloud in between"
+  keywords: ["sync", "backup", "file sync", "dropbox alternative", "phone photos", "folders", "resilio alternative"]
+  recommended: true
   category: files
   icon: icon.svg
   developer: "The Syncthing Foundation"

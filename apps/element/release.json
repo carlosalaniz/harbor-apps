@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "element",
-    "revision": "10"
+    "revision": "11"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "c0f9eed9182f0cdf9771579053f700dd174e256c751ce4403053123a4c09b8a5"
+      "sha256": "0690556fa27ff6e87a75e5282684bddcd475d688d065d15a88e57f871019c89a"
     },
     "compose.yaml": {
       "sha256": "0cd7a9f08123d29302db418855b679a5548b3fe213a03e659d734cf8daa3bf99"
     },
     "README.md": {
-      "sha256": "ca82cf2e8d7c018eb49d7c3b8788734b47f9acaccdd0668e5fb368145768e1b3"
+      "sha256": "50b64f8787fa1989b0c5c66aff562c8ebdb8c4b8281e2378b152987160f57beb"
     }
   },
   "images": {

@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: shopstr
   name: Shopstr
-  description: A global, permissionless Nostr marketplace for Bitcoin commerce
+  description: "Buy and sell for Bitcoin on Nostr, a network without a company in the middle. This is your own copy of the shop page; the offers come from the public network."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.7.5
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,9 +28,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: Shop freely
+  tagline: "A Bitcoin marketplace without a middleman"
+  keywords: ["type: bitcoin", "marketplace", "bitcoin", "nostr", "shop", "sell", "buy", "lightning", "cashu"]
+  sizeHint: "About 500 MB to download"
   category: finance
   developer: calvadev
-  website: https://calva.dev
+  website: https://shopstr.store
+  source: https://github.com/shopstr-eng/shopstr

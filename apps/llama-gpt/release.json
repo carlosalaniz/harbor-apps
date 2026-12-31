@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "llama-gpt",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "2dc399ddb682976c63ceb01201afa73c6fdbfcd0f87ea656b12db9d39fdb9050"
+      "sha256": "30824eb57b6068c726592f875169849e7940f352cea2389b46da8270dd244f9b"
     },
     "compose.yaml": {
       "sha256": "278f67f3ce1287cfbd5c9f0e1a2f14be159b3b6ff1296041ad785719d398ff9b"
     },
     "README.md": {
-      "sha256": "b6f31f8ffd4e4f86837418777602e8940147b167820cc00acd7ca33dca14ce54"
+      "sha256": "546f5044bea5dbe50b1dd292b96df7a70ca17f1129e90fafc54079ac9e9186ed"
     }
   },
   "images": {

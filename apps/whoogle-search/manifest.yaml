@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: whoogle-search
   name: Whoogle Search
-  description: A self-hosted, ad-free, privacy-respecting metasearch engine
+  description: "Google search without ads or tracking. It no longer works: since July 2026 Google blocks it, and the project has ended. Do not install it for a new start."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.2.4
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,9 +28,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: A self-hosted, ad-free, privacy-respecting metasearch engine
+  tagline: "Google without tracking (stopped working)"
+  keywords: ["whoogle"]
+  sizeHint: "About 58 MB to download"
   category: network
   developer: Ben Busby
-  website: https://github.com/benbusby
+  website: https://github.com/benbusby/whoogle-search
+  source: https://github.com/benbusby/whoogle-search

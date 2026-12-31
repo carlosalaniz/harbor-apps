@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: skybro
   name: SkyBro
-  description: SkyBro is a real-time sky tracker for your home. It runs silently in the   background 24/7 and alerts you the moment something interesting is overhead.
+  description: "Shows the planes, satellites, weather and night sky above your home, and can send an alert to your phone when something interesting passes."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.6.2-patch.1
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -29,6 +29,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "SkyBro guesses your place from the time zone. Open Settings and set your home location. Planes need a free OpenSky account and satellites a free n2yo.com key; weather and stars work without one."
 storage:
   - id: data
     composeVolume: data
@@ -36,7 +41,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Live aircraft, satellite, weather & astronomy tracker
+  tagline: "See what is flying over your home"
+  keywords: ["type: household", "planes", "flight tracker", "flightradar", "satellite", "iss", "starlink", "astronomy", "weather", "night sky", "stars"]
+  sizeHint: "About 110 MB to download"
   category: network
   developer: xDeeKay
   website: https://github.com/xDeeKay/SkyBro
+  source: https://github.com/xDeeKay/SkyBro

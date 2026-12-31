@@ -3,14 +3,19 @@ kind: Application
 metadata:
   id: invio
   name: Invio
-  description: Self-hosted invoicing without the bloat.
+  description: "Write invoices, send them and see which ones are paid. It can also make the electronic invoice files that Germany, France and Italy use."
 provisionedCredentials:
   service: backend
   passwordEnv: ADMIN_PASS
   username: admin
 release:
-  revision: "9"
+  revision: "10"
   version: "2.7.2-patch.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: account
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -32,10 +37,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Sign in as admin with the password Harbor showed after install. Then fill in your company details in the settings: they go on every invoice."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /app/data (backend)
+    purpose: "Invoices, customers, products and settings"
     retention: retain
 secrets:
   - id: app-seed
@@ -52,7 +60,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: Invio is a self-hosted invoicing app without the bloat
+  tagline: "Simple invoices, without a big accounting program"
+  sizeHint: "About 570 MB to download"
   category: finance
+  keywords: [invoice, billing, e-invoice, zugferd, small business, freelancer, accounting]
   developer: kittendevv
-  website: https://github.com/kittendevv/invio
+  website: https://invio.codingkitten.dev
+  source: https://github.com/kittendevv/invio

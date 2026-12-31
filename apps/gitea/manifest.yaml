@@ -5,7 +5,12 @@ metadata:
   name: "Gitea"
   description: "Painless self-hosted Git service with issues, pull requests, wikis, packages and CI."
 release:
-  revision: "2"
+  revision: "3"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -41,6 +46,7 @@ presentation:
   tagline: "Your own Git hosting, painless"
   sizeHint: "About 200 MB, plus your repositories"
   category: developer
+  keywords: [git, code, github, repositories, programming, source code]
   icon: icon.svg
   developer: "The Gitea Authors"
   website: https://about.gitea.com

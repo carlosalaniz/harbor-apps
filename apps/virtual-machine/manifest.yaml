@@ -3,12 +3,15 @@ kind: Application
 metadata:
   id: virtual-machine
   name: Virtual Machine
-  description: A full computer inside Harbor. Pick an operating system, then use its desktop in your browser (QEMU with hardware acceleration).
+  description: "A second computer that runs inside this one. Pick a system, for now Kali Linux, and use its desktop in your browser. What you do in it stays apart from your other apps."
 release:
-  revision: "3"
+  revision: "4"
   version: "7.50.1"
-  # the kvm permission (Harbor decision 223)
-  minHarbor: "0.53.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   # one copy per virtual machine: install it again for a second one
@@ -37,10 +40,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open it and type its password (shown after install). The page shows the download; then Kali starts, already installed. Sign in as kali with the password kali, open a terminal and run passwd to choose your own."
 storage:
   - id: storage
     composeVolume: storage
-    purpose: "The machine's disk, firmware settings and downloaded system image at /storage. Back this up."
+    purpose: "The machine's whole disk: its system, programs and files"
     retention: retain
 settings:
   - id: os
@@ -82,8 +88,10 @@ settings:
       - {service: vm, environment: DISK_SIZE, template: "{{value}}G"}
 presentation:
   icon: icon.svg
-  tagline: Run a full operating system in your browser, starting with Kali Linux
+  tagline: "A full Linux computer in your browser"
+  sizeHint: "About 20 GB (a 3 GB download), plus what the machine saves"
   category: developer
+  keywords: [virtual machine, vm, kali, linux, desktop, qemu, operating system, security testing]
   developer: QEMU in Docker (qemus)
   website: https://github.com/qemus/qemu
   source: https://github.com/qemus/qemu

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "jellyfin",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f2f11cbaf00864ba957ef044d63e220af6290cb4f3c5e228fdba052d4d9e85bd"
+      "sha256": "996602d4515c621522a54c145927d9f50dc3fbb4119900a6c8c972862505fbf2"
     },
     "compose.yaml": {
       "sha256": "288318e62cf235c1845fa83f28fd0eb3f1c1c8cb433803945bf4c4f309ffda08"
     },
     "README.md": {
-      "sha256": "3213ae301825805cd90ec10537f50e312274f196570da23a9d0e58e257b0f045"
+      "sha256": "f3c9dad41bab66db9ee6038fe33866794b8e061a7646956bd69f959fcf1cc2da"
     }
   },
   "images": {

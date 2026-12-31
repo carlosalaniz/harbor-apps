@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: mqttx-web
   name: MQTTX Web
-  description: A Powerful and All-in-One MQTT 5.0 client toolbox for Desktop, CLI and WebSocket.
+  description: "A test tool for MQTT, the messages many smart-home devices use. Connect to your MQTT server from the browser, watch what devices send and send messages yourself."
 release:
-  revision: "6"
+  revision: "7"
   version: "1.14.1"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,17 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
+setup:
+  endpoint: web
+  instructions: "You need an MQTT server first. Open the app, press New Connection and enter its address. The browser connects by WebSocket, so the server must offer that (often port 8083 or 9001)."
 presentation:
   icon: icon.png
-  tagline: Your All-in-One MQTT Client Toolbox
+  tagline: "Watch and send smart-home (MQTT) messages"
+  keywords: ["mqtt", "smart home", "mosquitto", "zigbee2mqtt", "home assistant", "iot", "message broker", "test messages"]
+  sizeHint: "About 56 MB to download"
   category: automation
   developer: EMQ
   website: https://mqttx.app/
+  source: https://github.com/emqx/MQTTX

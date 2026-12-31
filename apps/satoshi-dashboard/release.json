@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "satoshi-dashboard",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "fe47a49b6b7c3906849b1652ff90f57f04dffe136c52bcb99e9f588c8ef68602"
+      "sha256": "81df4ebc514126645fc5a6d90f80b4dc989d5e8fbec939aab6efb715b43f40ac"
     },
     "compose.yaml": {
       "sha256": "f7992b76c2c5bb034fc5f84ee6cbf1a0809109958eb2ad977c8b3ca8b32946ba"
     },
     "README.md": {
-      "sha256": "a2c1570cbd3abe44bcc58b916b6f09475071b4a25ba7c89873a858759ace2a23"
+      "sha256": "169247719949da2d3e52ccaf9582f11fc5e53ca24f932d8abc9c0bd264579b6a"
     }
   },
   "images": {

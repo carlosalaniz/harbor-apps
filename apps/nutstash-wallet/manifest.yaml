@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: nutstash-wallet
   name: Nutstash Wallet
-  description: Cashu Wallet with multi-mint and send-to-nostr-key functionality
+  description: "A browser wallet for Cashu, a kind of digital cash based on Bitcoin. The authors say it is unmaintained and may lose money: use it only to try Cashu with tiny amounts."
 release:
-  revision: "3"
+  revision: "4"
   version: "0.1.12"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +28,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: Nutstash is a Cashu wallet for your browser
+  tagline: "Try Cashu digital cash in the browser"
+  keywords: ["type: bitcoin", "cashu", "bitcoin", "ecash", "wallet", "lightning", "sats", "crypto"]
+  sizeHint: "About 82 MB to download"
   category: finance
   developer: gandlafbtc
-  website: https://nutstash.app/
+  website: https://www.nutstash.app/
+  source: https://github.com/gandlafbtc/nutstash-wallet

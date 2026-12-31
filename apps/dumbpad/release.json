@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "dumbpad",
-    "revision": "3"
+    "revision": "4"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "a54891bf485510730841acf7bd0b191f48afe7cc70a8319a4821f6e750e75838"
+      "sha256": "5ea3657898dda2ceb36dd66f2f3f0fb1c117dd91cdf2e5cd83df3c82a9d05efe"
     },
     "compose.yaml": {
       "sha256": "4ad22e2dba7cc502ad08f68cf6f82f14d8e80b3024976108472c61ecad5b1d5f"
     },
     "README.md": {
-      "sha256": "97754d52a6b9eba1da1a76a027224145b2cff943b6e3c78b8fa5754d9462ec0f"
+      "sha256": "fbd09db3bcfc6125b88e907fde8c10d32177b34cce024aea1b9bfa0e8810c58c"
     }
   },
   "images": {

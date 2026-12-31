@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: thinkdashboard
   name: ThinkDashboard
-  description: A lightweight, self-hosted bookmark dashboard with keyboard shortcuts.
+  description: "A plain start page with your favourite links in groups. Open a link by pressing a key."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.7.6-patch.1
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,8 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 storage:
   - id: data
     composeVolume: data
@@ -35,7 +37,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: A lightweight, bookmark dashboard with keyboard shortcuts
+  tagline: "A fast start page for your links"
+  keywords: ["type: start-pages", "bookmarks", "start page", "homepage", "dashboard", "links", "favourites", "shortcuts"]
+  sizeHint: "About 13 MB to download"
   category: files
   developer: MatiasDesuu
   website: https://github.com/MatiasDesuu/ThinkDashboard
+  source: https://github.com/MatiasDesuu/ThinkDashboard

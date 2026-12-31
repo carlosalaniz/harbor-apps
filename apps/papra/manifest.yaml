@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: papra
   name: Papra
-  description: The minimalistic document archiving platform.
+  description: "A simple home for documents you must keep: receipts, warranties, contracts. Upload them, add tags and find them later with search."
 release:
-  revision: "5"
+  revision: "6"
   version: "26.8.0-patch.1"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Papra and create your account: the first one is the administrator. Then create an organization, the place your documents live in."
 storage:
   - id: data
     composeVolume: data
@@ -47,7 +53,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: The minimalistic document archiving platform
+  tagline: "Keep receipts and contracts, find them later"
+  keywords: ["type: documents", "documents", "receipts", "warranty", "contracts", "archive", "scan", "paperwork", "pdf"]
+  sizeHint: "About 310 MB to download, plus your documents"
   category: files
   developer: Papra
-  website: https://papra.app
+  website: https://papra.app/en/
+  source: https://github.com/papra-hq/papra

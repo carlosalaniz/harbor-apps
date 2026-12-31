@@ -39,3 +39,7 @@ and Harbor shows *Backups of another Harbor are here*: open them with your recov
 - Checks and restores download from IDrive, so they take as long as your connection needs.
 
 Source: [carlosalaniz/harbor `images/idrive`](https://github.com/carlosalaniz/harbor/tree/main/images/idrive).
+
+## Pictures
+
+- The icon was drawn for Harbor. It is not the logo of IDrive, and IDrive did not make this app.

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "librespeed",
-    "revision": "5"
+    "revision": "6"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "04f3734af17207e01bb3bd08fe9a5eab1970ee3fdd0d601b1fd35df0cb1f3a06"
+      "sha256": "47c5d0e15f71e471e36a67f5a9925dfa8e229c34a56eccb3076bcaa690499b26"
     },
     "compose.yaml": {
       "sha256": "c18891cd568add1413437be9974c0f7fe9344139e98d152ba0ef6a90cdf489a8"
     },
     "README.md": {
-      "sha256": "67e8bedf80d73a3f3f7f1bdcfa4dc7656199514d06c545ec9806c8cc00e53740"
+      "sha256": "cf760672e04659e14756788242b70e4019f7be42fc6d6784a28552de37d4dc6a"
     }
   },
   "images": {

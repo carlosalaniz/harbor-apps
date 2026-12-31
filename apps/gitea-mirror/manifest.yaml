@@ -3,11 +3,15 @@ kind: Application
 metadata:
   id: gitea-mirror
   name: Gitea Mirror
-  description: Gitea Mirror auto-syncs GitHub repos to your self-hosted Gitea/Forgejo, with a sleek Web UI and easy Docker deployment.
+  description: "Keeps a copy of your GitHub projects on your own Gitea or Forgejo, and updates it by itself."
 release:
-  revision: "34"
+  revision: "35"
   version: "3.102.0"
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,10 +32,13 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Gitea Mirror and create your account: the first one is the administrator. Then connect GitHub and your Gitea or Forgejo on the Configuration page."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /app/data (web)
+    purpose: "Your account, the connections and the list of projects"
     retention: retain
 secrets:
   - id: app-seed
@@ -52,7 +59,10 @@ configuration:
     format: origin
 presentation:
   icon: icon.png
-  tagline: Mirror your GitHub repositories to a Gitea instance automatically
+  tagline: "A living copy of your GitHub projects at home"
+  sizeHint: "About 130 MB to download"
   category: developer
+  keywords: [github, git, backup, mirror, repositories, forgejo, gitea]
   developer: RayLabs HQ
-  website: https://github.com/raylabshq/gitea-mirror
+  website: https://gitea-mirror.raylabs.io
+  source: https://github.com/RayLabsHQ/gitea-mirror

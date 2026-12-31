@@ -3,11 +3,15 @@ kind: Application
 metadata:
   id: localai
   name: LocalAI
-  description: LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+  description: "Runs AI models on this machine: chat, pictures, speech to text and more. Other programs can use it in place of OpenAI. It works without a graphics card, only slower."
 release:
-  revision: "3"
+  revision: "4"
   version: "4.12.1"
-  minHarbor: 0.28.4
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,30 +32,36 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open the model gallery in LocalAI and install a model first. Small ones are quickest without a graphics card. Then open Chat and pick it."
 storage:
   - id: models
     composeVolume: models
-    purpose: Data at /models (api)
+    purpose: "The AI models you downloaded"
     retention: retain
   - id: backends
     composeVolume: backends
-    purpose: Data at /backends (api)
+    purpose: "The programs that run the models"
     retention: retain
   - id: data
     composeVolume: data
-    purpose: Data at /data (api)
+    purpose: "LocalAI's own data"
     retention: retain
   - id: configuration
     composeVolume: configuration
-    purpose: Data at /configuration (api)
+    purpose: "Settings"
     retention: retain
   - id: images
     composeVolume: images
-    purpose: Data at /tmp/generated/images (api)
+    purpose: "Pictures it made"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Drop-in OpenAI replacement
+  tagline: "AI models on your own machine, for you and your apps"
+  sizeHint: "About 300 MB to download, plus the models you add (often several GB each)"
   category: ai
+  keywords: [local ai, chatgpt, openai, llm, speech to text, image generation, models]
   developer: Ettore Di Giacinto
   website: https://localai.io/
+  source: https://github.com/mudler/LocalAI

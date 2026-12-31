@@ -3,10 +3,11 @@ kind: Application
 metadata:
   id: nostrudel
   name: noStrudel
-  description: A sandbox for exploring nostr
+  description: "A web app for Nostr, a social network with no company behind it. It shows posts, profiles and the raw data underneath, so it suits curious users more than beginners."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.1.0
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,9 +29,14 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: none
 presentation:
   icon: icon.png
-  tagline: A sandbox for exploring nostr
+  tagline: "Explore Nostr, the network nobody owns"
+  keywords: ["type: chat", "nostr", "social network", "twitter alternative", "decentralized", "nostr client", "relay"]
+  sizeHint: "About 60 MB to download"
   category: other
   developer: hzrd149
   website: https://github.com/hzrd149/nostrudel
+  source: https://github.com/hzrd149/nostrudel

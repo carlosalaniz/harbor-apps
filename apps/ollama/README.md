@@ -1,6 +1,6 @@
 # Ollama
 
-Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Runs AI models such as Llama, Qwen and Gemma on this machine. Your other AI apps use it, so each model is downloaded only once. It has no chat page of its own.
 
 Install Ollama once and let your other AI apps use it: models are downloaded once, into this app, and every app
 that links to it shares them. Download and manage models from **Open WebUI for Ollama** (Admin Panel, Settings,
@@ -48,6 +48,10 @@ AnythingLLM, Vane and Langflow. Harbor joins just the two apps on a private netw
 app the address `http://ollama-link:11434`. Ollama is not restarted for that. Its own address (the app's page) also
 works for programs on your network: anything that speaks the Ollama API, such as `OLLAMA_HOST=<address> ollama run`.
 
+Ollama has no login, so Harbor asks for its own password in front of new installs. Linked apps are not affected: they
+use the private network. Other programs on your network cannot type that password; if you need them, turn it off on the
+app page. Then anyone on that network can use your models.
+
 ## Storage
 
 - `data`: Downloaded models. You may point it at a folder of your own at install time (optional): models are large
@@ -56,3 +60,7 @@ works for programs on your network: anything that speaks the Ollama API, such as
 - Website: https://ollama.com/
 - Source code: https://github.com/ollama/ollama
 - Help: https://github.com/ollama/ollama/issues
+
+## Pictures
+
+The icon matches `ollama` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0), on a plain background. Names and logos belong to their owners.

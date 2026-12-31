@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "seedtool",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "83df640d261e13af0c87f49e649e920e9d816b7440e422fe75ff59ae75ce5a08"
+      "sha256": "846b5417d46def9d320db796ab05d6cab8897d31645eb396c57966cd6c3637b6"
     },
     "compose.yaml": {
       "sha256": "46f55a4c0746ead9c5589fbcadc6a09141de21e3b61ea62f8e2e147d37e035fc"
     },
     "README.md": {
-      "sha256": "f793ec42e6119b150b19a13f18d74246f1186fa1eece014da28be8b99e8caf74"
+      "sha256": "6fcd0bebd8708006f656cd8fd9fa269dac0db54b0233b19a5bffdc0c30985600"
     }
   },
   "images": {

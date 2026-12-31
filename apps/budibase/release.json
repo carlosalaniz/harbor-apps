@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "budibase",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "d41707df8c82692ed93c6c1239a03e31c3259c85f3d4448566e5c60a16105c94"
+      "sha256": "8efa41686f96ad0a59b3a73ba640c52327ba854b6d60a2a168c67f3824373e92"
     },
     "compose.yaml": {
       "sha256": "4d2c7178963443ff0159d010ceaa5c7dc2533b7758a06980b24a42c081b7f556"
     },
     "README.md": {
-      "sha256": "ce29a3da5f494f04b8d7a4f6dd4f166c37f9ece0728b83a480515decba65b949"
+      "sha256": "551ff9fd05343aff11cb645bf12435ba592dcdebf32c8d94231118ae6f1ff1ec"
     }
   },
   "images": {

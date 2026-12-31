@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "myspeed",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "88aa819d5107f0a2d374e5126d2aff13aa7351e9f34b07bbd2f067ba61ae3e8e"
+      "sha256": "56d3552cb3c561c59b4524c57a7cefc68ac0ea75461fe04b76f1dcafcafd71f2"
     },
     "compose.yaml": {
       "sha256": "681a5f81a6fc3792b2fa287ba3eebd1f8c5e5169aa0644821f9e4330a2a23e25"
     },
     "README.md": {
-      "sha256": "13ab3697bce43d2b04f048196683a5a8f05697abbc92986852a057f9e69adb76"
+      "sha256": "7b9bef0dfcfa45cf2e48316e07098dcb6ea6f80164ad20d1f364281a18e96f49"
     }
   },
   "images": {

@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "kavita",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "1dc9e8c7b2b1944d89f54b048206ad2717733ea5799c9ec20a593d0bc4e7dea3"
+      "sha256": "af002e7aea3df713edaabee80bd5ea8dbb0e51eeab7ebd2bba1aaf4c9b1a5a8f"
     },
     "compose.yaml": {
       "sha256": "bb2ceac01e9f7abed073d7987fb3fcf0a3a7f2f9114ef5c16d633c68959f3c91"
     },
     "README.md": {
-      "sha256": "b018afdba9e7bc736f774f80ef9d44bff13537f0608d7754f214aae0c1571ac9"
+      "sha256": "360d165079de8982a0ed9ba5442623b87f26c6fe41a7332b3f7c70a1c27850c3"
     }
   },
   "images": {

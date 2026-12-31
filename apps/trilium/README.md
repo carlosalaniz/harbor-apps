@@ -45,3 +45,7 @@ Away from home, give the desktop a Tailscale or domain address of this app.
 - Documentation: https://docs.triliumnotes.org
 - Source code: https://github.com/TriliumNext/Trilium
 - Help: https://github.com/TriliumNext/Trilium/discussions
+
+## Pictures
+
+The icon is the app's logo. Which file it was made from was not recorded. Names and logos belong to their owners.

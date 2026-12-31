@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "wavelog",
-    "revision": "7"
+    "revision": "8"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "af48d00ca0d28ffd384714773a8bc28414648f50b3bd6b84f5d93efa4bb0d2f5"
+      "sha256": "bd71aea4e60877e38b15f6ff8100ac85a71f529d8c459b483b6dfcead502ffcb"
     },
     "compose.yaml": {
       "sha256": "dce9985451987535a9d79d1aa2d6bb3705758af419ab7e37ba6667eb3b52ce22"
     },
     "README.md": {
-      "sha256": "0c81a2538d34ed081ccfda80dc29f42a59e31af03d7e35232429e0bae8eacbe1"
+      "sha256": "497d782ecd8b73992f9d44f660b5720f31d76273923c1270b3052ae4faf404d0"
     }
   },
   "images": {

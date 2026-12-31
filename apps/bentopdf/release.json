@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "bentopdf",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "f92bda0489954932ff80317d53c8866b3651df34eeb2a89fa75bfbb8d12079c8"
+      "sha256": "70fb6b1d8c96ae62585bb2f5b10585b32c26e3512d46764608b9593d92253fec"
     },
     "compose.yaml": {
       "sha256": "3676418a2a596a1161dc000c07f1d64c8a568b0fa55c0cc4246273317e608917"
     },
     "README.md": {
-      "sha256": "05598a69f4eeb010d2ede042084ed2b8a38866ce680ce4284a59fb847f4a518d"
+      "sha256": "0478b261a963da86ca9d1753fa16f08b9ff31085c34d65f08113adb82e7557a0"
     }
   },
   "images": {
@@ -29,17 +29,18 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-11-22",
+    "date": "2026-12-29",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.8.0",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
       "web": "2.8.12"
     },
     "notes": [
       "Digest of web resolved 2026-11-22 via registry API (scripts/catalog-pin.mjs; ghcr.io/alam00000/bentopdf-simple:v2.8.12); image config: ExposedPorts 8080/tcp, Volumes none, User nginx.",
-      "Smoke run 2026-11-22T13:30:33.623Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 3 (2.8.11) healthy after 3 s, still healthy 60 s later; updated to revision 4 without a rollback, healthy after 1 s, still healthy 60 s later; fresh install of revision 4 healthy after 1 s, still healthy 60 s later."
+      "Smoke run 2026-12-29T17:44:50.583Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (2.8.12) healthy after 2 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.58.0"
     ]
   },
   "assets": {

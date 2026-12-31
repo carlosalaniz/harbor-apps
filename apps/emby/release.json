@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "emby",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ee9c6e4b133de73186dbc9e65d3ab9e2df18ffbfa87c2d34a80b106bb98062bd"
+      "sha256": "538ee0681997ee560adca956e874481b2f2483e03753bc27bb7852ce642c8766"
     },
     "compose.yaml": {
       "sha256": "5a0a51b55a13af69294515099400dc6d63e0be916e6a1da73262c84ad6bfb913"
     },
     "README.md": {
-      "sha256": "6eed9267add018cb5d6c9e9072cfcb8f62ffbc6d3e3c224288291443256134ed"
+      "sha256": "af5904d1035085f115f50eec1871fce0d1ab5fb9c403b899ca33809db3024445"
     }
   },
   "images": {

@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: gupt
   name: Gupt
-  description: Self-hosted, end-to-end encrypted messenger. A privacy-first alternative to Telegram, Signal, WhatsApp & Discord.
+  description: "Private chat, notes, passwords and bookmarks in your browser. Everything is locked on your device; there is no account and no phone number."
 release:
-  revision: "5"
+  revision: "6"
   version: "5.2.1"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +32,15 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Gupt and choose a secret phrase and a PIN. Write both down and keep them safe: they are the only way back to your data, also on another device."
 presentation:
   icon: icon.png
-  tagline: Encrypted chat, passwords, notes, bookmarks, and ephemeral sharing
+  tagline: "Private chat and notes, with no account"
+  sizeHint: "About 25 MB to download"
   category: other
+  keywords: ["type: chat", chat, encrypted, messenger, notes, passwords, bookmarks, private]
   developer: besoeasy
-  website: https://github.com/besoeasy/gupt
+  website: https://gupt.app
+  source: https://github.com/besoeasy/gupt

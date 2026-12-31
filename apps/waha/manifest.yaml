@@ -5,10 +5,10 @@ metadata:
   name: "WAHA"
   description: "WhatsApp HTTP API: link a WhatsApp number once, then send and receive messages from n8n, scripts and your own apps through a REST API and webhooks."
 release:
-  revision: "4"
+  revision: "5"
   version: "gows-2026.11.1"
   # endpoint `login: never` (decision 194), secret `revealable` (decision 199)
-  minHarbor: "0.43.0"
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -33,6 +33,8 @@ health:
   deadlineSeconds: 180
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: account
 setup:
   endpoint: web
   instructions: "Open WAHA and sign in as admin with the password shown after install, then open the Dashboard (/dashboard). Connect it to this server with the API key shown after install, start the session \"default\" and scan its QR code in WhatsApp on your phone (Settings → Linked devices → Link a device)."
@@ -70,9 +72,11 @@ configuration:
   - {service: api, environment: WAHA_BASE_URL, endpoint: web, format: origin}
 presentation:
   tagline: "WhatsApp for your automations, from your own machine"
+  keywords: ["type: chat", "whatsapp", "whatsapp api", "messages", "bot", "webhook", "n8n", "send whatsapp"]
   sizeHint: "About 800 MB, plus received files"
   category: automation
   icon: icon.png
   developer: "devlike.pro"
   website: https://waha.devlike.pro
+  source: https://github.com/devlikeapro/waha
   releaseNotes: "WAHA Core 2026.10.1 with the GOWS engine, set up with the session \"default\" (WAHA Core includes several sessions since 2026.6.1). Revision 3: the README no longer says several sessions need WAHA Plus, and points to WAHA Team. An unofficial API on top of WhatsApp Web; use a number you can afford to lose."

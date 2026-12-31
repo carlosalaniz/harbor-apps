@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: cashu-me
   name: Cashu.me Wallet
-  description: Cashu wallet PWA
+  description: "A Bitcoin wallet in your browser for ecash: small digital coins you can send to someone as a text or a QR code."
 release:
-  revision: "2"
+  revision: "3"
   version: 0.1.1
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,9 +32,15 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Cashu.me and follow its welcome steps. Find your recovery words (the seed phrase) there or in its settings, and write them down on paper before you put money in."
 presentation:
   icon: icon.png
-  tagline: An open-source Bitcoin ecash wallet
+  tagline: "Send and receive Bitcoin as digital cash"
+  sizeHint: "About 68 MB to download"
   category: finance
+  keywords: ["type: bitcoin", bitcoin, ecash, cashu, wallet, lightning, payments]
   developer: cashubtc
-  website: https://cashu.space
+  website: https://cashu.me
+  source: https://github.com/cashubtc/cashu.me

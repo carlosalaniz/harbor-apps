@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "metube",
-    "revision": "21"
+    "revision": "22"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "aa109f9ada1f0dfd71d1214fd828a6beb0cfbf8f0c25586ee8aefe93ab27abb8"
+      "sha256": "17cb06db2d32cdf2b40b675ed431cf8101a4782996901c7c77295f232c37a180"
     },
     "compose.yaml": {
       "sha256": "58e16c5e9c3247e3b2b1bd515a606f36c2e137551ed1c408aa4ad0b85519e215"
     },
     "README.md": {
-      "sha256": "80a53bfa1a03186b84aa129feb178f30255b8050f15cb908507654e61bbab5e3"
+      "sha256": "31d3798f3f6e36f3022417cf91659662a1a93009e89af51ecbfc8453438331da"
     }
   },
   "images": {

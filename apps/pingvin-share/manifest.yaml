@@ -3,11 +3,11 @@ kind: Application
 metadata:
   id: pingvin-share
   name: Pingvin Share
-  description: A self-hosted file sharing platform that combines lightness and beauty, perfect for seamless and efficient file sharing.
+  description: "Send files with a link, with an end date, a password or a limit on visits. The project is archived and gets no more updates."
 release:
-  revision: "2"
+  revision: "3"
   version: 1.13.0
-  minHarbor: 0.28.4
+  minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -28,6 +28,11 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+access:
+  ownLogin: first-visitor
+setup:
+  endpoint: web
+  instructions: "Open Pingvin Share and create your account: the first one is the administrator. Then turn off sign-up in the administration settings if nobody else should make an account."
 storage:
   - id: backend
     composeVolume: backend
@@ -39,7 +44,10 @@ storage:
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Self-hosted file sharing platform
+  tagline: "Share files with a link that expires"
+  keywords: ["wetransfer alternative", "send files", "share files", "file transfer", "upload link"]
+  sizeHint: "About 190 MB to download, plus your files"
   category: files
   developer: Elias Schneider
-  website: https://stonith404.github.io/pingvin-share/introduction
+  website: https://github.com/stonith404/pingvin-share
+  source: https://github.com/stonith404/pingvin-share

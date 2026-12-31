@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "transmute",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0d868b18d832a2346ae34e43b1d408ccfc4a098dda8ed91b9ad4ee35ebfef8fb"
+      "sha256": "5e87e59a03b3764b0884be224665af72e930cc843731759515f8da338639be43"
     },
     "compose.yaml": {
       "sha256": "580ed3172c2f7b0939041e789fb23fe3abbbd144d7b9c0e27a27a7ab079f9715"
     },
     "README.md": {
-      "sha256": "c7064c2ebd8109756c6ab10269f925e2a7d5fb4d38d606812fa5d17a7d66c9eb"
+      "sha256": "cbc6c81800402fee5ad187295bcdac1c24c39b682300e5e04a557dc53739895c"
     }
   },
   "images": {

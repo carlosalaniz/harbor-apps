@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: autobrr
   name: autobrr
-  description: Modern, easy to use download automation for torrents and usenet.
+  description: "Watches torrent and Usenet sites and starts a download the moment something you want is released. It hands it to your download program."
 release:
-  revision: "9"
+  revision: "10"
   version: "1.94.0"
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: first-visitor
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,14 +32,20 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open autobrr and create your account. Whoever does this first owns it, so do it right after the install."
 storage:
   - id: data
     composeVolume: data
-    purpose: Data at /config (web)
+    purpose: "Your account, filters, sites and history"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: Modern, easy to use download automation for torrents and usenet
+  tagline: "Starts your downloads the moment they are released"
+  sizeHint: "About 32 MB to download"
   category: media
+  keywords: [torrent, usenet, automation, download, irc, rss, releases]
   developer: autobrr
   website: https://autobrr.com/
+  source: https://github.com/autobrr/autobrr

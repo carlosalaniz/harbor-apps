@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "package": {
     "id": "shopstr",
-    "revision": "2"
+    "revision": "3"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "eaea75d673f276728411db5fc70edc9005aa6416d72e1ec9dd0569ba3fd004b0"
+      "sha256": "4c874a59b2fb069bf96a185b933528eb8684f9e22bde90a0206be74ce63cb667"
     },
     "compose.yaml": {
       "sha256": "4dda05f77341124a822719643e77d9908f7249ab44430cf851c1d8eb0d1173d3"
     },
     "README.md": {
-      "sha256": "399e4943178b6c7f0647c7145ce00768f5d070da1d0dec1af7d57f5dd061c189"
+      "sha256": "463e630c50396f405c314b3dbbc582dc25330ec0782c4a17f210388a41754378"
     }
   },
   "images": {

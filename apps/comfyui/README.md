@@ -13,12 +13,12 @@ its own.
 ## No accounts: keep it private
 
 ComfyUI has no login. Anyone who can open its address can make images, download models and install custom nodes
-(code that runs in this app). Keep it on this machine, your network or your tailnet. If you give it a public domain,
-keep the basic-auth protection Harbor puts in front of it by default.
+(code that runs in this app). Harbor puts its own password in front of new installs: keep it on. Keep ComfyUI on this
+machine, your network or your tailnet.
 
 ## Graphics card (GPU)
 
-ComfyUI asks for Harbor's **gpu** permission (needs Harbor 0.34.0 or newer). The install review says what this
+ComfyUI asks for Harbor's **gpu** permission. The install review says what this
 machine has:
 
 - **NVIDIA card**: ComfyUI gets every NVIDIA card when the NVIDIA container toolkit is installed (commands in the
@@ -73,7 +73,7 @@ Then pick the model, set the size to `1024x1024` and the steps to `25` (SDXL), s
 
 The built-in workflow is a plain checkpoint workflow: it suits SD 1.5 and SDXL checkpoints. For FLUX and other
 models, export your workflow in ComfyUI (**Workflow**, **Export (API)**), paste it under *ComfyUI Workflow* and map
-its nodes ([Open WebUI's guide](https://docs.openwebui.com/features/image-generation-and-editing/comfyui)).
+its nodes.
 
 **Sharing the card.** ComfyUI and Ollama use the same graphics memory. While Ollama keeps a large model loaded,
 ComfyUI moves parts of its model in and out and gets slower (on a 24 GB card next to a 16 GB chat model: about
@@ -96,3 +96,8 @@ ComfyUI itself is not kept: every update brings the ComfyUI in the new image. Up
 - Source code: https://github.com/Comfy-Org/ComfyUI
 - Image: https://github.com/YanWenKun/ComfyUI-Docker
 - Help: https://github.com/Comfy-Org/ComfyUI/issues
+
+## Pictures
+
+- The icon is the same drawing as `comfyui.svg` in [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0).
+- Names and logos belong to their owners. This package is not made or endorsed by the project.

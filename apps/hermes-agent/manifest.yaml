@@ -3,10 +3,15 @@ kind: Application
 metadata:
   id: hermes-agent
   name: Hermes Agent
-  description: The agent that grows with you
+  description: "An AI assistant that can work on its own: it remembers what you tell it, runs commands, does jobs on a schedule and answers on Telegram, Discord or WhatsApp."
 release:
-  revision: "2"
+  revision: "3"
   version: 2026.9.24
+  # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
+  minHarbor: "0.58.0"
+# who can get in: what the app itself asks for
+access:
+  ownLogin: none
 deployment:
   compose: compose.yaml
   multiInstance: true
@@ -27,14 +32,20 @@ health:
   deadlineSeconds: 300
 ui:
   primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Hermes and connect an AI service first (for example OpenRouter or OpenAI, with your own key). It cannot answer without one."
 storage:
   - id: hermes
     composeVolume: hermes
-    purpose: Data at /opt/data (web)
+    purpose: "The agent's memory, skills, keys and files"
     retention: retain
 presentation:
   icon: icon.png
-  tagline: The AI agent that grows with you
+  tagline: "An AI assistant that remembers and gets things done"
+  sizeHint: "About 970 MB to download"
   category: ai
+  keywords: [ai agent, assistant, automation, telegram, chat, scheduled tasks, openrouter]
   developer: Nous Research
-  website: https://hermes-agent.nousresearch.com
+  website: https://hermesagent.com
+  source: https://github.com/NousResearch/hermes-agent
