@@ -35,12 +35,12 @@
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "vm": "7.50.1"
+      "vm": "7.50.2"
     },
     "notes": [
-      "Smoke run 2026-12-31T17:03:45.251Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): fresh install of revision 3 healthy after 4 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.59.3",
-      "Digest of vm resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-vm-image:7.50.2); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root."
+      "Digest of vm resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-vm-image:7.50.2); image config: ExposedPorts 22/tcp,5900/tcp,8006/tcp, Volumes /storage, User root.",
+      "Smoke run 2026-12-31T19:59:26.235Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (7.50.1) healthy after 6 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 34 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.5"
     ]
   },
   "assets": {
