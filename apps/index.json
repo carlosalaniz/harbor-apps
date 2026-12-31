@@ -594,7 +594,7 @@
       "dir": "vert"
     },
     "virtual-machine": {
-      "revision": "4",
+      "revision": "5",
       "dir": "virtual-machine"
     },
     "waha": {
