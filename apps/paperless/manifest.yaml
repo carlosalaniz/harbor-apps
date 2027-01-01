@@ -9,8 +9,8 @@ provisionedCredentials:
   passwordEnv: PAPERLESS_ADMIN_PASSWORD
   username: admin
 release:
-  revision: "4"
-  version: 3.3.0
+  revision: "5"
+  version: "3.6.3"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml

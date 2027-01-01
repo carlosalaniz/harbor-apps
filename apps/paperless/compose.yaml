@@ -1,10 +1,10 @@
 services:
   broker:
-    image: redis@sha256:d6ecc832969a4827645a083da38345327b3447772fe907e7d4311c79b4e3a06e # tag: 7
+    image: redis@sha256:19f8c410eb398a34e767a57c9fd37cb9fb6e8c7b34439db8e8b856d861c10669 # tag: 7
     volumes:
       - {type: volume, source: redisdata, target: "/data"}
   db:
-    image: postgres@sha256:46aa2ee5d664b275f05d1a963b30fff60fb422b4b594d509765c42db46d48881 # tag: 16
+    image: postgres@sha256:8c56a5f8982cf54400049fdfa1887ac6c3894f9a3c2e1c96646a69a7b9751084 # tag: 16
     environment:
       POSTGRES_DB: paperless
       POSTGRES_USER: paperless
@@ -12,7 +12,7 @@ services:
     volumes:
       - {type: volume, source: pgdata, target: "/var/lib/postgresql/data"}
   webserver:
-    image: ghcr.io/paperless-ngx/paperless-ngx@sha256:6b94799bc769a063b3340cc5847402e626d4d91d29a295a8e747f8e9bead4207 # tag: 3.3.0
+    image: ghcr.io/paperless-ngx/paperless-ngx@sha256:51992fd0d2b070a52c55b389025ee13d80991f05828f3c07b360e15d6a58b517 # tag: 3.6.3
     environment:
       PAPERLESS_REDIS: redis://broker:6379
       PAPERLESS_DBHOST: db
@@ -43,7 +43,7 @@ services:
       - --chromium-disable-javascript=true
       - --chromium-allow-list=file:///tmp/.*
   tika:
-    image: apache/tika@sha256:90b7fa1dc018434075fce9e1d9b88b1e3d0ea6979d0cf86e116c79a8073ae973 # tag: 3.3.1.0
+    image: apache/tika@sha256:9f3e5bb9da4229a971a4839416b3204499f20668ee834fa741a6a7504bbea7bf # tag: 3.4.0.0
 volumes:
   redisdata: {}
   pgdata: {}
