@@ -357,6 +357,10 @@
       "revision": "4",
       "dir": "navidrome"
     },
+    "network-drive": {
+      "revision": "1",
+      "dir": "network-drive"
+    },
     "networkingtoolbox": {
       "revision": "3",
       "dir": "networkingtoolbox"

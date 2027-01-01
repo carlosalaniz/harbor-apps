@@ -1,0 +1,13 @@
+services:
+  app:
+    image: ghcr.io/carlosalaniz/harbor-network-drive:0.1.0
+    environment:
+      PORT: "8080"
+      CONFIG_DIR: /config
+      FILES_DIR: /files
+    volumes:
+      - {type: volume, source: files, target: /files}
+      - {type: volume, source: config, target: /config}
+volumes:
+  files: {}
+  config: {}

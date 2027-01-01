@@ -1,0 +1,67 @@
+apiVersion: harbor/v1alpha1
+kind: Application
+metadata:
+  id: network-drive
+  name: "Network Drive"
+  description: "Turn this machine into a network drive. Make folders, give each person a password, choose who can open or change what, and set a size limit per folder. Works with Finder, File Explorer and the Files app of a phone."
+release:
+  revision: "1"
+  version: "0.1.0"
+  # a fixed TCP port is accepted from Harbor 0.60.0 on
+  minHarbor: "0.60.0"
+access:
+  # the page has no login of its own, so Harbor's stands in front of it (endpoints.web.login); the folders ask for a
+  # person's own password, and answer only to private networks and Tailscale
+  ownLogin: none
+  keepPrivate: true
+deployment:
+  compose: compose.yaml
+  multiInstance: false
+  services:
+    app: application
+endpoints:
+  web:
+    service: app
+    containerPort: 8080
+    scheme: http
+    exposure: direct
+    browserContext: ordinary
+    login: required
+ports:
+  smb:
+    service: app
+    containerPort: 445
+    hostPort: 445
+    protocol: tcp
+    purpose: The network drive (SMB)
+health:
+  endpoint: web
+  path: /healthz
+  expectedStatus: [200]
+  timeoutSeconds: 5
+  deadlineSeconds: 60
+ui:
+  primaryEndpoint: web
+setup:
+  endpoint: web
+  instructions: "Open Network Drive, add a person, then make a folder and choose who can use it. The page shows the steps for Mac, Windows and phones."
+storage:
+  - id: files
+    composeVolume: files
+    purpose: "The files of every folder"
+    retention: retain
+    external: {hint: "A folder on the disk that should hold the files, for example /mnt/disk/drive. Folders that are in it already can be shared too."}
+  - id: config
+    composeVolume: config
+    purpose: "The list of folders and people, and their passwords (scrambled)"
+    retention: retain
+presentation:
+  tagline: "Folders for every computer and phone at home"
+  sizeHint: "About 230 MB, plus your files"
+  category: files
+  keywords: ["type: sharing", network drive, nas, samba, smb, file server, shared folder, windows share, time machine, storage, files]
+  icon: icon.svg
+  developer: "Harbor"
+  website: https://github.com/carlosalaniz/harbor/tree/main/images/network-drive
+  source: https://github.com/carlosalaniz/harbor/tree/main/images/network-drive
+  releaseNotes: "First version."
