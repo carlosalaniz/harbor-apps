@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "nextcloud",
-    "revision": "9"
+    "revision": "10"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "d8addb385f52b6e33fe90295f71be183f40a24998c8785d8fe363d584d5d04dd"
+      "sha256": "334b85b2549ca71a6d7eda22715f2be0734907c6a744911c25c3eaecbf5f5157"
     },
     "compose.yaml": {
-      "sha256": "127db6e478f9bd5c889483be700798eb244ecec9f7de41f4321ed05cc83e0dd3"
+      "sha256": "e931d210a02ff0ad22e7b5d3c5a137a208cb847864c0fd7aa9f8697c8128b9fb"
     },
     "README.md": {
       "sha256": "d718c8995ca913459de3f20434b256a2ad7ad4e400d124bead406c4d4eba9801"
@@ -17,53 +17,54 @@
   },
   "images": {
     "db": {
-      "reference": "postgres@sha256:31ba9c94a03ada9988f2bb493a22a75eef3a185884533e5cdbcd498ea835b08f",
+      "reference": "postgres@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57",
       "repository": "postgres",
-      "tag": "17.11",
+      "tag": "17.12",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:0b81cec82228160abfa753aeaad0609b709eb26eeb950f2e404ad2326e1cc370",
-      "appVersion": "17.11",
-      "imageCreated": "2026-10-28T01:31:27Z",
+      "platformDigest": "sha256:6114b760ee2297b648beb51c25a7beb32c5096e4a7c20d9f74191a58f6206934",
+      "appVersion": "17.12",
+      "imageCreated": "2026-12-19T02:31:45Z",
       "source": "https://hub.docker.com/_/postgres"
     },
     "redis": {
-      "reference": "redis@sha256:21090af93f8324db2f0f0f4f38a7c60369d47d917e000c3423d89d2ae2883537",
+      "reference": "redis@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2",
       "repository": "redis",
-      "tag": "8.10.3-alpine",
+      "tag": "8.12.2-alpine",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:be7c1cada5a6eb1656adfa2635b99296af725881301b21f84f35a71fac072c7f",
-      "appVersion": "8.10.3-alpine",
-      "imageCreated": "2026-10-26T16:42:40Z",
+      "platformDigest": "sha256:784c64a831a6005c2f37c2a3442beb9713360aa91f4c8c89e85af2a0e8428c1d",
+      "appVersion": "8.12.2-alpine",
+      "imageCreated": "2026-12-08T18:21:30Z",
       "source": "https://hub.docker.com/_/redis"
     },
     "app": {
-      "reference": "nextcloud@sha256:393d46e80fc241374a1b69064408cf0d54476580d7a00eb74cae3f4f2b2bb8a0",
+      "reference": "nextcloud@sha256:7a66d41166645d1927cae821f9261c4c0f07e5a9faa3a1d8bd8857bd5a930169",
       "repository": "nextcloud",
-      "tag": "34.0.5-apache",
+      "tag": "34.0.7-apache",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:e881320833451d8320727d7e20386c39021d51ba03bbb1e153ddfeb114ce6145",
-      "appVersion": "34.0.5-apache",
-      "imageCreated": "2026-10-28T02:39:03Z",
+      "platformDigest": "sha256:e9e1548eef5cdd5d978925ef6181d9625d66a95ea893e8a0b2b1602299bfdd60",
+      "appVersion": "34.0.7-apache",
+      "imageCreated": "2026-12-19T03:43:12Z",
       "source": "https://hub.docker.com/_/nextcloud"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-10-29",
-    "node": "v24.22.1",
+    "date": "2027-01-01",
+    "node": "v24.22.3",
     "dockerEngine": "28.0.4",
-    "dockerCompose": "5.6.1",
+    "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "db": "17.11",
-      "redis": "8.10.3-alpine",
-      "app": "34.0.5-apache"
+      "db": "17.12",
+      "redis": "8.12.2-alpine",
+      "app": "34.0.7-apache"
     },
     "notes": [
-      "Digest of db resolved 2026-10-29 via registry API (scripts/catalog-pin.mjs; postgres:17.11); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-10-29 via registry API (scripts/catalog-pin.mjs; redis:8.10.3-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Digest of app resolved 2026-10-29 via registry API (scripts/catalog-pin.mjs; nextcloud:34.0.5-apache); image config: ExposedPorts 80/tcp, Volumes /var/www/html, User root.",
-      "Smoke run 2026-10-29T05:33:12.280Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 7 (34.0.5) healthy after 40 s, still healthy 60 s later; updated to revision 8 without a rollback, healthy after 14 s, still healthy 60 s later; fresh install of revision 8 healthy after 38 s, still healthy 60 s later."
+      "Digest of db resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; redis:8.12.2-alpine); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Digest of app resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; nextcloud:34.0.7-apache); image config: ExposedPorts 80/tcp, Volumes /var/www/html, User root.",
+      "Smoke run 2027-01-01T13:49:53.642Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (34.0.5) healthy after 41 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 30 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 10 healthy after 37 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.5"
     ]
   },
   "assets": {

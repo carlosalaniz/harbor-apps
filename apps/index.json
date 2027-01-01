@@ -362,7 +362,7 @@
       "dir": "networkingtoolbox"
     },
     "nextcloud": {
-      "revision": "9",
+      "revision": "10",
       "dir": "nextcloud"
     },
     "nitter": {
