@@ -5,8 +5,8 @@ metadata:
   name: Super Productivity
   description: "A to-do list that plans your day and tracks the time you spend. Can also show your tasks from Jira, GitHub and GitLab. Your tasks are kept in your browser."
 release:
-  revision: "3"
-  version: 19.2.0
+  revision: "4"
+  version: "19.3.1"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
