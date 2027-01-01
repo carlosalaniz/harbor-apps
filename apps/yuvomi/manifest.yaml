@@ -5,8 +5,8 @@ metadata:
   name: Yuvomi
   description: "One place for the whole family: calendar, tasks, shopping list, meals and budget. Everyone gets an account, and it works on phones and on a kitchen tablet."
 release:
-  revision: "18"
-  version: "2.103.0"
+  revision: "19"
+  version: "2.104.0"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
