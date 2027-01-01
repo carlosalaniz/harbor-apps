@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "docmost",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "53c986c4b3ec2065f4f2251ad93e4ca57b5772a4feccee70bdbb3433ba02e543"
+      "sha256": "38c2df8bdac31994a73692c49f0a64ff663e30fb4e40a672af1cd53eee516314"
     },
     "compose.yaml": {
-      "sha256": "bb79e66150bfe6b9d082340727c75042e947eef01224e3914196f8986ae75a5b"
+      "sha256": "d26695be67c0ff990e16ae07af478421d961ddc28d534845b330d51b6f54c16f"
     },
     "README.md": {
       "sha256": "ab48a3178639e46a6cbdb4e3c8d18b5b66b18e59495de2bff8edd27848e40f9d"
@@ -17,13 +17,13 @@
   },
   "images": {
     "web": {
-      "reference": "docmost/docmost@sha256:b56947fcfd08aab8fae12a377e1792784786adbf8b96e4281f14ef4fc072685a",
+      "reference": "docmost/docmost@sha256:a1cb9a3350daeed0929217df75801962f60ad6552f471f03184eb1e5e5a438e5",
       "repository": "docmost/docmost",
-      "tag": "0.96.0",
+      "tag": "0.98.2",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:17946a58951d8fd31a1b12db03f0d9fff362432c0778e5e19b4c78909b0000d4",
-      "appVersion": "0.96.0",
-      "imageCreated": "2026-09-08T15:49:25Z",
+      "platformDigest": "sha256:ce9729e5da0b074670014b9874d0fd9981e803bb0400538cbb1de26b90f68c23",
+      "appVersion": "0.98.2",
+      "imageCreated": "2026-12-19T10:25:24Z",
       "source": "https://hub.docker.com/r/docmost/docmost"
     },
     "db": {
@@ -49,22 +49,22 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-30",
+    "date": "2027-01-01",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.96.0",
+      "web": "0.98.2",
       "db": "17.12",
       "redis": "8.12.2"
     },
     "notes": [
-      "Digest of web resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; docmost/docmost:0.96.0); image config: ExposedPorts 3000/tcp, Volumes /app/data/storage, User node.",
-      "Digest of db resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of redis resolved 2026-12-30 via registry API (scripts/catalog-pin.mjs; redis:8.12.2); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-30T13:05:18.515Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.96.0-patch.1) healthy after 11 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 6 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 5 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.59.1"
+      "Digest of web resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; docmost/docmost:0.98.2); image config: ExposedPorts 3000/tcp, Volumes /app/data/storage, User 1000.",
+      "Digest of db resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; postgres:17.12); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of redis resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; redis:8.12.2); image config: ExposedPorts 6379/tcp, Volumes none, User root.",
+      "Smoke run 2027-01-01T13:59:44.599Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (0.96.0-patch.1) healthy after 6 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 7 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 7 healthy after 6 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.5"
     ]
   },
   "assets": {

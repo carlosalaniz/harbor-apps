@@ -5,8 +5,8 @@ metadata:
   name: Docmost
   description: "A shared notebook for your family or team: pages inside pages, tables, drawings and comments, and several people can write at the same time."
 release:
-  revision: "6"
-  version: 0.96.0-patch.1
+  revision: "7"
+  version: "0.98.2-patch.1"
   # `access`, and `keywords` in the store, are accepted from Harbor 0.58.0 on
   minHarbor: "0.58.0"
 # who can get in: what the app itself asks for

@@ -1,6 +1,6 @@
 services:
   web:
-    image: docmost/docmost@sha256:b56947fcfd08aab8fae12a377e1792784786adbf8b96e4281f14ef4fc072685a # tag: 0.96.0
+    image: docmost/docmost@sha256:a1cb9a3350daeed0929217df75801962f60ad6552f471f03184eb1e5e5a438e5 # tag: 0.98.2
     environment:
       DATABASE_URL: postgresql://docmostuser:docmostpass@db:5432/docmost?sslmode=disable
       REDIS_URL: redis://redis:6379
