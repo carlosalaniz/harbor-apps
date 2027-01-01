@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "id": "network-drive",
+    "revision": "1"
+  },
+  "files": {
+    "manifest.yaml": {
+      "sha256": "86ed7faf226e7520c047da2fc0ae65e42d329b65f30ad65669f28b4cb72672db"
+    },
+    "compose.yaml": {
+      "sha256": "566063822d5c3ea55f41c4d28b39777b9f7e6cd2fb9a453e236987a69d8efecf"
+    },
+    "README.md": {
+      "sha256": "2d768fb6e5c5978ef2851330396ce0f5b3d967107d108743957c203ccdda9e33"
+    }
+  },
+  "images": {
+    "app": {
+      "reference": "ghcr.io/carlosalaniz/harbor-network-drive@sha256:41135ef67231fb5524998a15434e432dd238314e6c1d107b0c0f51c7d1b3f852",
+      "repository": "ghcr.io/carlosalaniz/harbor-network-drive",
+      "tag": "0.1.0",
+      "platform": "linux/amd64",
+      "platformDigest": "sha256:f76f638847c8e5538379d4939f8fb8282487ca6a48403b6edcabaf45cc0fc7d8",
+      "appVersion": "0.1.0",
+      "imageCreated": "2027-01-01T20:54:11Z",
+      "source": "https://ghcr.io/carlosalaniz/harbor-network-drive"
+    }
+  },
+  "qualification": {
+    "status": "pending",
+    "date": "2027-01-01",
+    "notes": [
+      "Digest of app resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; ghcr.io/carlosalaniz/harbor-network-drive:0.1.0); image config: ExposedPorts 445/tcp,8080/tcp, Volumes /config,/files, User root."
+    ]
+  },
+  "assets": {
+    "icon.svg": {
+      "sha256": "1a37ac5f1fd09be78078c8640f4dc5b83ff0c95cbad049eb0db648f123bd1266"
+    }
+  }
+}
