@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "n8n",
-    "revision": "10"
+    "revision": "11"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "0f1136333d57fa3a34f6c0431f29d1a6a58cfc895fa97fab497f346ffe3fbd36"
+      "sha256": "054413cf5b451c30fb282db8ab3ac8e42a5f1bfb70f7e311f73f82c0f0dcf6ad"
     },
     "compose.yaml": {
-      "sha256": "f9970f586ed9608bb60ec3b68a9b80ec94813ce7b94e727ff821ae6e40ae191b"
+      "sha256": "a8b4c5ec0f44034b5a14241ecf9205237323c99f6dd31594f0c6e0073e90e801"
     },
     "README.md": {
       "sha256": "71c54987c92a5f935f0e84213e68142df1fac23b3848bd457c51c65de44c523e"
@@ -17,13 +17,13 @@
   },
   "images": {
     "web": {
-      "reference": "n8nio/n8n@sha256:6883eff5bdbad2c821ee7be3bde9098a5f54e9b37cfd75548e4391a5d0d428dc",
+      "reference": "n8nio/n8n@sha256:a5f07a6d11c071294a9b54e1401e9247b603bf554b077b14b78c13c49445f25b",
       "repository": "n8nio/n8n",
-      "tag": "2.50.21",
+      "tag": "2.50.22",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:4f503cbcebf85faeffdd7172f4ba6d1eef6a64aa08eb5524bcfd4f16c1b9dc67",
-      "appVersion": "2.50.21",
-      "imageCreated": "2026-12-29T08:10:30Z",
+      "platformDigest": "sha256:58227e83666a106f8eeea8e762990ecc40e6e511598cde062442e4f8b4793551",
+      "appVersion": "2.50.22",
+      "imageCreated": "2026-12-30T08:10:50Z",
       "source": "https://hub.docker.com/r/n8nio/n8n"
     },
     "postgres": {
@@ -39,20 +39,20 @@
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "2.50.21",
+      "web": "2.50.22",
       "postgres": "16.16"
     },
     "notes": [
-      "Digest of postgres resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
-      "Digest of web resolved 2026-12-31 via registry API (scripts/catalog-pin.mjs; n8nio/n8n:2.50.21); image config: ExposedPorts 5678/tcp, Volumes none, User node.",
-      "Smoke run 2026-12-31T13:27:36.147Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 8 (2.45.3) healthy after 20 s, still healthy 60 s later; updated to revision 9 without a rollback, healthy after 23 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 9 healthy after 22 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.59.3"
+      "Digest of postgres resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; postgres:16.16); image config: ExposedPorts 5432/tcp, Volumes /var/lib/postgresql/data, User root.",
+      "Digest of web resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; n8nio/n8n:2.50.22); image config: ExposedPorts 5678/tcp, Volumes none, User node.",
+      "Smoke run 2027-01-01T13:48:12.133Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 10 (2.50.21) healthy after 17 s, still healthy 60 s later; updated to revision 11 without a rollback, healthy after 19 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 11 healthy after 15 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.59.5"
     ]
   },
   "assets": {
