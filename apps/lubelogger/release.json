@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "lubelogger",
-    "revision": "6"
+    "revision": "7"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "7900fb3bb40ad83d3b18be547983d126e00183c4168b91a36574312cd34857bc"
+      "sha256": "1512581a5861a8f0383ea432739fa9f605153aa60c09be6d1f5727664415dc16"
     },
     "compose.yaml": {
-      "sha256": "f14db47fae9a406c123739246f30fb3767cfa4f96128fcd8bbf6be6af30fc1b4"
+      "sha256": "87d638095b6c00a663291da5219c85f247d117fc78c2488f8fcdc92b7ce3a228"
     },
     "README.md": {
       "sha256": "8badd6d050926a317368409e5e8129a441d99f27c74ff2ce6ef5fcc41fe9b071"
@@ -17,30 +17,30 @@
   },
   "images": {
     "app": {
-      "reference": "ghcr.io/hargata/lubelogger@sha256:3cae94c009e150f2d9a60d1c9b9a7ef6eaf6bac50c73a8fd598d55d6b9210c78",
+      "reference": "ghcr.io/hargata/lubelogger@sha256:a1404f04f00cb1fe9deafeb3129b021c5131b1c8ea5cb989b978a015f11f3998",
       "repository": "ghcr.io/hargata/lubelogger",
-      "tag": "v1.7.6",
+      "tag": "v1.7.7",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:5fb1a9fc98ba0ee32e80050af1848c8ca03811774ad79bd3cab75611be65ef3f",
-      "appVersion": "1.7.6",
-      "imageCreated": "2026-12-29T16:35:20Z",
+      "platformDigest": "sha256:caae6c0480911a30d6f3ade3d48aec8830483381b940c6b98df73b126e6af337",
+      "appVersion": "1.7.7",
+      "imageCreated": "2026-12-30T15:30:10Z",
       "source": "https://ghcr.io/hargata/lubelogger"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "1.7.6"
+      "app": "1.7.7"
     },
     "notes": [
-      "Digest of app resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; ghcr.io/hargata/lubelogger:v1.7.6); image config: ExposedPorts 8080/tcp, Volumes none, User root.",
-      "Smoke run 2027-01-01T13:48:03.034Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 5 (1.7.5-patch.1) healthy after 2 s, still healthy 60 s later; updated to revision 6 without a rollback, healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 6 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.59.5"
+      "Digest of app resolved 2027-01-02 via registry API (scripts/catalog-pin.mjs; ghcr.io/hargata/lubelogger:v1.7.7); image config: ExposedPorts 8080/tcp, Volumes none, User root.",
+      "Smoke run 2027-01-02T12:25:39.112Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 6 (1.7.6-patch.1) healthy after 2 s, still healthy 60 s later; updated to revision 7 without a rollback, healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 7 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.60.1"
     ]
   },
   "assets": {
