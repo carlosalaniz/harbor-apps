@@ -5,7 +5,7 @@ metadata:
   name: "Uptime Kuma"
   description: "Self-hosted monitoring: watch websites, ports and services and get notified when they go down."
 release:
-  revision: "10"
+  revision: "11"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
@@ -50,4 +50,4 @@ presentation:
   developer: "Louis Lam"
   website: https://uptime.kuma.pet
   source: https://github.com/louislam/uptime-kuma
-  releaseNotes: "Uptime Kuma 2.5.13."
+  releaseNotes: "Uptime Kuma 2.5.14."
