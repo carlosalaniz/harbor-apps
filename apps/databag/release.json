@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "databag",
-    "revision": "4"
+    "revision": "5"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "fa3d145547b93001a8552bf0666666e6f40a19e2e2121124f770c48b54871f18"
+      "sha256": "fc6bba01a047fcf11138a87d6f3c1add0e35526d39257c829a74987d311fc037"
     },
     "compose.yaml": {
-      "sha256": "ffcd29b2c73cb64f937cd96e9c4792ef2a4cae24415947af8926461f89e1d906"
+      "sha256": "d94a6cd36e36e7460aa6545aa854e8afa96aa6e9650f421d793d1eb2c90d49ca"
     },
     "README.md": {
       "sha256": "cfd862ed87757ed14e3307c33dc97a9aef280f4a8feaf0cce84f2ebbf7082dec"
@@ -17,29 +17,30 @@
   },
   "images": {
     "web": {
-      "reference": "balzack/databag@sha256:9fd14c493277a29ed751d6ad0c83a4adffc9d84b4d49ea528426ba05fb6bef98",
+      "reference": "balzack/databag@sha256:0892d9d4b95407aa3eef7dde562999077cada2416c18d6d8d8dc94f9f2a1c04a",
       "repository": "balzack/databag",
-      "tag": "0.1.19",
+      "tag": "0.1.20",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:d791754d651cfe469ac50cc01cd350c0ada52cb6f3eb636e0eb59c681fe1e390",
-      "appVersion": "0.1.19",
-      "imageCreated": "2026-12-25T05:39:31Z",
+      "platformDigest": "sha256:df6b6fb3aae0d0247a983728cf80281504bb540a11371bf18dcfbea25db08430",
+      "appVersion": "0.1.20",
+      "imageCreated": "2026-12-31T01:33:30Z",
       "source": "https://hub.docker.com/r/balzack/databag"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2026-12-27",
+    "date": "2027-01-02",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "web": "0.1.19"
+      "web": "0.1.20"
     },
     "notes": [
-      "Digest of web resolved 2026-12-27 via registry API (scripts/catalog-pin.mjs; balzack/databag:0.1.19); image config: ExposedPorts 7000/tcp, Volumes none, User root.",
-      "Smoke run 2026-12-27T12:02:55.197Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 2 (0.1.18-patch.1) healthy after 1 s, still healthy 60 s later; updated to revision 3 without a rollback, healthy after 16 s, still healthy 60 s later; fresh install of revision 3 healthy after 1 s, still healthy 60 s later."
+      "Digest of web resolved 2027-01-02 via registry API (scripts/catalog-pin.mjs; balzack/databag:0.1.20); image config: ExposedPorts 7000/tcp, Volumes none, User root.",
+      "Smoke run 2027-01-02T12:31:22.435Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 4 (0.1.19-patch.1) healthy after 5 s, still healthy 60 s later; updated to revision 5 without a rollback, healthy after 16 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 5 healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.60.1"
     ]
   },
   "assets": {
