@@ -12,7 +12,7 @@ services:
     volumes:
       - {type: volume, source: database, target: /var/lib/postgresql/data}
   web:
-    image: n8nio/n8n@sha256:a5f07a6d11c071294a9b54e1401e9247b603bf554b077b14b78c13c49445f25b # tag: 2.50.22
+    image: n8nio/n8n@sha256:12af36fbd980376988d0e39d7cc047a60de844bcdc7463744442e4a5596163c4 # tag: 2.50.23
     environment:
       DB_TYPE: postgresdb
       DB_POSTGRESDB_HOST: postgres

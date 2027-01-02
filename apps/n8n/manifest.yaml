@@ -5,7 +5,7 @@ metadata:
   name: n8n
   description: "Connects your apps and services so that boring jobs run by themselves, for example: save every email attachment, or send yourself a message when something changes."
 release:
-  revision: "11"
+  revision: "12"
   minHarbor: "0.58.0"
 deployment:
   compose: compose.yaml
@@ -73,4 +73,4 @@ presentation:
   developer: n8n GmbH
   website: https://n8n.io
   source: https://github.com/n8n-io/n8n
-  releaseNotes: n8n 2.50.22 (upstream stable) with PostgreSQL 16.16; telemetry disabled.
+  releaseNotes: n8n 2.50.23 (upstream stable) with PostgreSQL 16.16; telemetry disabled.
