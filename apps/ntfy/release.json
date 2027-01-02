@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "package": {
     "id": "ntfy",
-    "revision": "10"
+    "revision": "11"
   },
   "files": {
     "manifest.yaml": {
-      "sha256": "ec38790d12c6310314883c080dd9910ca472da5dc91ecc7e2144aed8ac603249"
+      "sha256": "55ab9ca6a42c29e5ee4cb9b12be40a008971c16086d2efa5ebd111fa365b53c1"
     },
     "compose.yaml": {
-      "sha256": "ad089c745f2d0ee63f6340efd8f8dbaf61cdf4048a8c4b137de24319b9798740"
+      "sha256": "b3ae794d0bfc4e746117d6a1ea9a4dc376b13312130400cac2de800290a35f82"
     },
     "README.md": {
       "sha256": "442c99177994ebe65e24bdc3b43dcda3d0150c5433aa25af8de1a15da884695c"
@@ -17,30 +17,30 @@
   },
   "images": {
     "app": {
-      "reference": "binwiederhier/ntfy@sha256:d8d5029228fea8cbb61feb0b1e1cc83d4efbf883912adf2c89faeb76cc8ea757",
+      "reference": "binwiederhier/ntfy@sha256:08ef0c00ff7d0d6b2bbd706944fdd3e0da30f317905426ffbc76c3d73d33cb90",
       "repository": "binwiederhier/ntfy",
-      "tag": "v2.40.0",
+      "tag": "v2.41.0",
       "platform": "linux/amd64",
-      "platformDigest": "sha256:5c2e339f0a1f5903e3703279f2ffdbec86b21cd60c50e0ef626db40f2897f02b",
-      "appVersion": "2.40.0",
-      "imageCreated": "2026-12-28T16:43:48Z",
+      "platformDigest": "sha256:fee28ac45a419f1eee3729a2d6028dffd35a3b524170a7fdc1ca15375410198e",
+      "appVersion": "2.41.0",
+      "imageCreated": "2026-12-30T13:58:22Z",
       "source": "https://hub.docker.com/r/binwiederhier/ntfy"
     }
   },
   "qualification": {
     "status": "passed",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "node": "v24.22.3",
     "dockerEngine": "28.0.4",
     "dockerCompose": "5.8.1",
     "hostOs": "Ubuntu 24.04.5 LTS x86_64",
     "appVersions": {
-      "app": "2.40.0"
+      "app": "2.41.0"
     },
     "notes": [
-      "Digest of app resolved 2027-01-01 via registry API (scripts/catalog-pin.mjs; binwiederhier/ntfy:v2.40.0); image config: ExposedPorts 80/tcp, Volumes none, User root.",
-      "Smoke run 2027-01-01T13:47:46.000Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 9 (2.39.0) healthy after 2 s, still healthy 60 s later; updated to revision 10 without a rollback, healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 10 healthy after 1 s, still healthy 60 s later, its page opens in a browser without errors.",
-      "Install tested with Harbor 0.59.5"
+      "Digest of app resolved 2027-01-02 via registry API (scripts/catalog-pin.mjs; binwiederhier/ntfy:v2.41.0); image config: ExposedPorts 80/tcp, Volumes none, User root.",
+      "Smoke run 2027-01-02T12:32:18.440Z (pnpm catalog:smoke, Harbor's engine on a real Docker host): installed revision 10 (2.40.0) healthy after 2 s, still healthy 60 s later; updated to revision 11 without a rollback, healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors; fresh install of revision 11 healthy after 2 s, still healthy 60 s later, its page opens in a browser without errors.",
+      "Install tested with Harbor 0.60.1"
     ]
   },
   "assets": {

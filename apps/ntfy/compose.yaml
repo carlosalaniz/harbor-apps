@@ -1,6 +1,6 @@
 services:
   app:
-    image: binwiederhier/ntfy@sha256:d8d5029228fea8cbb61feb0b1e1cc83d4efbf883912adf2c89faeb76cc8ea757 # tag: v2.40.0
+    image: binwiederhier/ntfy@sha256:08ef0c00ff7d0d6b2bbd706944fdd3e0da30f317905426ffbc76c3d73d33cb90 # tag: v2.41.0
     # The image's entrypoint is `ntfy`; `serve` starts the server on port 80. Everything is configured
     # through NTFY_* variables, so no server.yml is needed.
     command: [serve]
